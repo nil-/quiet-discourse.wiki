@@ -27,8 +27,9 @@
 * Content
 
 ### other topics
-* the single weekly "Poll" topic and the formula content there
-* the three weekly discussion topics and the formula content there
+* the single weekly nomination topic
+* the three weekly discussion topics
+* the single weekly voting topic
 
 ### programming
 * Automate mass messaging weekly, with the ability to write text before sending it out.
