@@ -26,7 +26,7 @@
 * where to put these, or even call it something as the third rule thread
 * Content
 
-### "Archived Discussions" sticky
+### "Archive" sticky
 * Decide on title.
 * Decide on formatting: should this be simply linked to a table from an external website? Deal with it ugily/GameFAQs style?
 
