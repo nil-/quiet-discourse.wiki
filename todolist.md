@@ -12,24 +12,31 @@
     * If image-based, use segmented parts instead of one big infographic, depending on what portions of the image you'd like to link to different topics.
 * Items to place in front page.
 
-### "Club Outline" topic
+### "Club Outline" sticky
 * Decide on title.
 * Decide on formatting.
 * Content
 
-### "Entry Guidelines" topic
+### "Entry Guidelines" sticky
 * Decide on title.
 * Decide on formatting.
 * Content
 
-### "misc" topic
+### "misc" sticky
 * where to put these, or even call it something as the third rule thread
 * Content
 
-### other topics
-* the single weekly nomination topic
-* the three weekly discussion topics
-* the single weekly voting topic
+### "Archived Discussions" sticky
+* Decide on title.
+* Decide on formatting: should this be simply linked to a table from an external website? Deal with it ugily/GameFAQs style?
+
+### weekly threads
+* Nominations
+* Individual Title discussion
+* Topic discussion
+* Polls
+
+### other stuff
 * entry acceptance/denial responses
 
 ### programming
