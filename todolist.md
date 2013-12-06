@@ -26,6 +26,10 @@
 * where to put these, or even call it something as the third rule thread
 * Content
 
+### other topics
+* the single weekly "Poll" topic and the formula content there
+* the three weekly discussion topics and the formula content there
+
 ### programming
 * Automate mass messaging weekly, with the ability to write text before sending it out.
 * Automate how to process votes, or at least remove as most human menial labor as possible.
