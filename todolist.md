@@ -18,7 +18,6 @@
 * Content
 
 ### "Entry Guidelines" sticky
-* Decide on title.
 * Decide on formatting.
 * Content
 
