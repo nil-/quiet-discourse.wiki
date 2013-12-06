@@ -15,11 +15,32 @@
 ### rules
 * Which sticky threads to have, i.e., which sections of info should be given their own thread.
 * **Club Outline**: title and formatting
-* Voting:
+* Club purpose
+* Activity policy
+* Voting
     * What to vote on?
     * How should it be processed? PM a dumm account bot? Google forms? Posting on a topic a la C&C style (but improved in that there's only 1 topic instead of 3-4)?
 * A policy giving small privileges to members as they become more active/regular:
     * One idea: the ability to invite and bypass the writing sample req for those people they invite.
+* Discussion
+    * What to discuss (that allows voting for later on)?
+        * Individual anime work
+        * Individual manga/light novel work
+        * Compilation/list of several titles belonging to a certain group, e.g., a franchise, or some form of "best of 2013" to be voted upon
+        * Individual components of one work: story, characters, visuals, audio, themes.
+    * What to discuss (in general)?
+        * Some prompt/question given as the main topic, then people discuss in relation to that topic, e.g., "do you think all genres are born equal?", "how should one evaluate comedy", "what do you think about subjective/objective debate"
+        * Seasonal impressions, and yearly impressions around December-January.
+        * Some particular theme, and discuss works that effectively or do not effectively apply this theme in their narrative.
+    * What to discuss (as casual forever-long topics)?
+        * Club improvements/suggestions
+        * Industry and/or industry news
+        * Anime community
+        * garbage topic for all talk related to the current season
+* Nominations: maybe 3 things per week
+    * individual anime work
+    * individual manga/light novel work
+    * more general prompt/question (see above)
 * **Entry Guidelines**: title, formatting, refine phrasing
 
 ### programming
