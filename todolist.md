@@ -26,4 +26,6 @@
 ### other
 * Automate mass messaging weekly, with the ability to write text before sending it out.
 
+Have this ready to go, i.e., make public, and start advertising by the middle of winter break. Winter break will be the best chance to get the club started off well.
+
 WOW EDITING POSTS TYRANNY!
