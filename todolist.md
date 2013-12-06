@@ -1,4 +1,5 @@
-[size=150][color=purple]frontpage[/color][/size]
+# frontpage
+
 [list][*] Club name: catchy, short, abbreviates well
 [*] Club picture:
 [list][*] Must be better than C&C's (not hard to accomplish).
