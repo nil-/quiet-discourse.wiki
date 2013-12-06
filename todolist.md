@@ -1,4 +1,4 @@
-# frontpage
+## frontpage
 
 [list][*] Club name: catchy, short, abbreviates well
 [*] Club picture:
