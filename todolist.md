@@ -13,7 +13,6 @@
 * Items to place in front page.
 
 ### rules
-* Which sticky threads to have, i.e., which sections of info should be given their own thread.
 * **Club Outline**: title and formatting
 * Club purpose
 * Nominations: maybe 3 things per week
@@ -39,9 +38,10 @@
     * What to vote on?
     * How should it be processed? PM a dumm account bot? Google forms? Posting on a topic a la C&C style (but improved in that there's only 1 topic instead of 3-4)?
 * **Entry Guidelines**: title, formatting, refine phrasing
+* **misc**: where to put these, or even call it something as the third rule thread
 * Activity policy
 * Public writing and advertising
-* A policy giving small privileges to members as they become more active/regular:
+* Member privileges: giving small privileges to members as they become more active/regular
     * One idea: the ability to invite and bypass the writing sample req for those people they invite.
 
 ### programming
