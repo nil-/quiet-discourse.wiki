@@ -41,6 +41,7 @@
     * individual anime work
     * individual manga/light novel work
     * more general prompt/question (see above)
+* Public writing and advertising
 * **Entry Guidelines**: title, formatting, refine phrasing
 
 ### programming
