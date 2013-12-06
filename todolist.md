@@ -12,12 +12,17 @@
 * Items to place in front page.
 
 ### rules
-* Title of all official stickied threads, and which ones to have as different threads versus combined into the same thread.
-* Formatting on all official stickied threads.
-* (Re)write Entry Guidelines.
-* Write club rules.
+* Which sticky threads to have, i.e., which sections of info should be given their own thread.
+* Club Outline:
+    * Title
+    * Formatting
+    * Write rules
+* Entry Guidelines:
+    * Title
+    * Formatting
+    * Rewrite
 * A policy giving small privileges to members as they become more active/regular:
-One idea: the ability to invite and bypass the writing sample req for those people they invite.
+    * One idea: the ability to invite and bypass the writing sample req for those people they invite.
 * Voting:
     * What to vote on?
     * How should it be processed? PM a dumm account bot? Google forms? Posting on a topic a la C&C style (but improved in that there's only 1 topic instead of 3-4)?
