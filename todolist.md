@@ -12,8 +12,8 @@
     * If image-based, use segmented parts instead of one big infographic, depending on what portions of the image you'd like to link to different topics.
 * Items to place in front page.
 
-### rules
-* **Club Outline**: title and formatting
+### "Club Outline" topic
+* title and formatting
 * Club purpose
 * Nominations: maybe 3 things per week
     * individual anime work
@@ -37,8 +37,12 @@
 * Voting
     * What to vote on?
     * How should it be processed? PM a dumm account bot? Google forms? Posting on a topic a la C&C style (but improved in that there's only 1 topic instead of 3-4)?
-* **Entry Guidelines**: title, formatting, refine phrasing
-* **misc**: where to put these, or even call it something as the third rule thread
+
+### "Entry Guidelines" topic
+* title, formatting, refine phrasing
+
+### "misc" topic
+* where to put these, or even call it something as the third rule thread
 * Activity policy
 * Public writing and advertising
 * Member privileges: giving small privileges to members as they become more active/regular
