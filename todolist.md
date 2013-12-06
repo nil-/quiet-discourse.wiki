@@ -1,7 +1,9 @@
 ### frontpage
 
-[list][*] Club name: catchy, short, abbreviates well
-[*] Club picture:
+* Club name: catchy, short, abbreviates well
+* Club picture:
+
+
 [list][*] Must be better than C&C's (not hard to accomplish).
 [*] Must be portrait-sized in order to scale well with MAL format.
 [*] Preferably not simply a screenshot, and is more artistic based while marginally anime-related.
