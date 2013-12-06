@@ -31,8 +31,7 @@
 
 ### weekly threads
 * Nominations
-* Individual Title discussion
-* Topic discussion
+* Discussion
 * Polls
 
 ### other stuff
