@@ -30,6 +30,7 @@
 * the single weekly nomination topic
 * the three weekly discussion topics
 * the single weekly voting topic
+* entry acceptance/denial responses
 
 ### programming
 * Automate mass messaging weekly, with the ability to write text before sending it out.
