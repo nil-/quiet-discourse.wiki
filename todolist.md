@@ -2,15 +2,13 @@
 
 * Club name: catchy, short, abbreviates well
 * Club picture:
-
-
-[list][*] Must be better than C&C's (not hard to accomplish).
-[*] Must be portrait-sized in order to scale well with MAL format.
-[*] Preferably not simply a screenshot, and is more artistic based while marginally anime-related.
-[*] Ideas: maybe some deviantart type of picture [/list]
+    * Must be better than C&C's (not hard to accomplish).
+    * Must be portrait-sized in order to scale well with MAL format.
+    * Preferably not simply a screenshot, and is more artistic based while marginally anime-related.
+    * Ideas: maybe some deviantart type of picture.
 * Layout of front page: likely to be image based
     * Ideas: http://myanimelist.net/clubs.php?cid=13836
-    * If image-based, use segmented parts instead of one big infographic, depending on what portions of the image you'd like to link to different topics.[/list]
+    * If image-based, use segmented parts instead of one big infographic, depending on what portions of the image you'd like to link to different topics.
 * Items to place in front page.
 
 ### rules
