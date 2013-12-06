@@ -31,7 +31,7 @@
 * Automate mass messaging weekly, with the ability to write text before sending it out.
 * Automate how to process votes, or at least remove as most human menial labor as possible.
 
-### to refine (but mostly done)
+#### to refine (but mostly done)
 * Club name
 * Items to place in front page.
 * formatting for weekly threads, stickies
