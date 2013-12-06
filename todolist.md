@@ -13,7 +13,8 @@
 * Items to place in front page.
 
 ### "Club Outline" topic
-* title and formatting
+* Decide on title.
+* Decide on formatting.
 * Club purpose
 * Nominations: maybe 3 things per week
     * individual anime work
@@ -39,7 +40,9 @@
     * How should it be processed? PM a dumm account bot? Google forms? Posting on a topic a la C&C style (but improved in that there's only 1 topic instead of 3-4)?
 
 ### "Entry Guidelines" topic
-* title, formatting, refine phrasing
+* Decide on title.
+* Decide on formatting.
+* Refine wording.
 
 ### "misc" topic
 * where to put these, or even call it something as the third rule thread
