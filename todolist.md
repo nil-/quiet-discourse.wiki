@@ -16,12 +16,10 @@
 * Which sticky threads to have, i.e., which sections of info should be given their own thread.
 * **Club Outline**: title and formatting
 * Club purpose
-* Activity policy
-* Voting
-    * What to vote on?
-    * How should it be processed? PM a dumm account bot? Google forms? Posting on a topic a la C&C style (but improved in that there's only 1 topic instead of 3-4)?
-* A policy giving small privileges to members as they become more active/regular:
-    * One idea: the ability to invite and bypass the writing sample req for those people they invite.
+* Nominations: maybe 3 things per week
+    * individual anime work
+    * individual manga/light novel work
+    * more general prompt/question (see above)
 * Discussion
     * What to discuss (that allows voting for later on)?
         * Individual anime work
@@ -37,12 +35,14 @@
         * Industry and/or industry news
         * Anime community
         * garbage topic for all talk related to the current season
-* Nominations: maybe 3 things per week
-    * individual anime work
-    * individual manga/light novel work
-    * more general prompt/question (see above)
-* Public writing and advertising
+* Voting
+    * What to vote on?
+    * How should it be processed? PM a dumm account bot? Google forms? Posting on a topic a la C&C style (but improved in that there's only 1 topic instead of 3-4)?
 * **Entry Guidelines**: title, formatting, refine phrasing
+* Activity policy
+* Public writing and advertising
+* A policy giving small privileges to members as they become more active/regular:
+    * One idea: the ability to invite and bypass the writing sample req for those people they invite.
 
 ### programming
 * Automate mass messaging weekly, with the ability to write text before sending it out.
