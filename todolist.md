@@ -1,7 +1,6 @@
 ### frontpage
 
 * Club picture:
-    * Must be better than C&C's (not hard to accomplish).
     * Must be portrait-sized in order to scale well with MAL format.
     * Preferably not simply a screenshot, and is more artistic based while marginally anime-related.
     * Ideas: maybe some deviantart type of picture,pseudo-ykk/cafe/pleasant atmosphere-related
