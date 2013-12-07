@@ -9,14 +9,10 @@
     * Ideas: http://myanimelist.net/clubs.php?cid=13836
     * If image-based, use segmented parts instead of one big infographic, depending on what portions of the image you'd like to link to different topics.
 
-### "Club Regulations" sticky
-* where to put these, or even call it something as the third rule thread
-* Content
-
-### "Archive History" sticky
+### "QD: Archive History" sticky
 * Decide on formatting: should this be simply linked to a table from an external website? Deal with it ugily/GameFAQs style?
 
-### weekly threads/other formula formats
+### weekly threads
 * Nominations
 * Polls
     * Automate how to process votes, or at least remove as most human menial labor as possible.
@@ -29,7 +25,8 @@
 * Club name
 * Items to place in front page.
 * Formatting for weekly threads and stickies
-* "QD: Club Outline" sticky
+* "QD: Club Statement" sticky
+* "QD: Club Policies" sticky
 * "QD: Entry Guidelines" sticky
 * Discussion weekly thread format
 * entry acceptance/denial responses
