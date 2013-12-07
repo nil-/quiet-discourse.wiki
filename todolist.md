@@ -21,11 +21,11 @@
 ### weekly threads/other formula formats
 * Nominations
 * Polls
+    * Automate how to process votes, or at least remove as most human menial labor as possible.
 * entry acceptance/denial responses
 
 ### logistics
 * Automate mass messaging weekly, with the ability to write text before sending it out.
-* Automate how to process votes, or at least remove as most human menial labor as possible.
 * How should Topics be decided?
 
 #### to refine (but mostly done)
