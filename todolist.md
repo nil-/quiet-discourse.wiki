@@ -14,8 +14,7 @@
 
 ### weekly threads
 * Nominations
-* Polls
-    * Automate how to process votes, or at least remove as most human menial labor as possible.
+* Polls: set up how to deal with google forms or whatever
 
 ### logistics
 * Automate mass messaging weekly, with the ability to write text before sending it out.
