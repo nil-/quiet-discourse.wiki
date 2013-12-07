@@ -8,6 +8,8 @@
     * Ideas: http://myanimelist.net/clubs.php?cid=13836
     * If image-based, use segmented parts instead of one big infographic, depending on what portions of the image you'd like to link to different topics.
 
+should i combine all the QD: stickies into only one sticky?
+
 ### "QD: Archive History" sticky
 * Decide on formatting: should this be simply linked to a table from an external website? Deal with it ugily/GameFAQs style?
 
