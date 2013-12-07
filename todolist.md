@@ -19,6 +19,8 @@
 * Automate mass messaging weekly, with the ability to write text before sending it out.
 * How should Topics be decided?
 
+
+
 #### to refine (but mostly done)
 * Club name
 * Club short description
