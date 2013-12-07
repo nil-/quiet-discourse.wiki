@@ -21,7 +21,6 @@
 * Nominations
 * Polls
     * Automate how to process votes, or at least remove as most human menial labor as possible.
-* entry acceptance/denial responses
 
 ### logistics
 * Automate mass messaging weekly, with the ability to write text before sending it out.
@@ -34,6 +33,7 @@
 * "QD: Club Outline" sticky
 * Discussion weekly thread format
 * Entry Guidelines content
+* entry acceptance/denial responses
 
 Have this ready to go, i.e., make public, and start advertising by the middle of winter break. Winter break will be the best chance to get the club started off well.
 
