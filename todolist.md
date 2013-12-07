@@ -18,7 +18,7 @@
 ### logistics
 * Automate mass messaging weekly, with the ability to write text before sending it out.
 * How should Topics be decided?
-* Finish writing up Administrative Duties.
+* Administrative Duties thread
 
 
 
@@ -31,7 +31,6 @@
 * "QD: Club Policies" sticky
 * "QD: Entry Guidelines" sticky
 * Discussion weekly thread format
-* entry acceptance/denial responses
 
 Have this ready to go, i.e., make public, and start advertising by the middle of winter break. Winter break will be the best chance to get the club started off well.
 
