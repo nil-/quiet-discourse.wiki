@@ -18,6 +18,7 @@
 ### logistics
 * Automate mass messaging weekly, with the ability to write text before sending it out.
 * How should Topics be decided?
+* Finish writing up Administrative Duties.
 
 
 
