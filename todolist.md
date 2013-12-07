@@ -10,10 +10,6 @@
     * Ideas: http://myanimelist.net/clubs.php?cid=13836
     * If image-based, use segmented parts instead of one big infographic, depending on what portions of the image you'd like to link to different topics.
 
-### "Club Outline" sticky
-* Decide on title.
-* Content
-
 ### "Club Regulations" sticky
 * where to put these, or even call it something as the third rule thread
 * Content
@@ -27,14 +23,16 @@
 * Polls
 * entry acceptance/denial responses
 
-### programming
+### logistics
 * Automate mass messaging weekly, with the ability to write text before sending it out.
 * Automate how to process votes, or at least remove as most human menial labor as possible.
+* How should Topics be decided?
 
 #### to refine (but mostly done)
 * Club name
 * Items to place in front page.
-* formatting for weekly threads, stickies
+* Formatting for weekly threads and stickies
+* "QD: Club Outline" sticky
 * Discussion weekly thread format
 * Entry Guidelines content
 
