@@ -15,7 +15,6 @@
 * Content
 
 ### "Archive History" sticky
-* Decide on title.
 * Decide on formatting: should this be simply linked to a table from an external website? Deal with it ugily/GameFAQs style?
 
 ### weekly threads/other formula formats
