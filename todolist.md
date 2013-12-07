@@ -4,7 +4,6 @@
     * Must be portrait-sized in order to scale well with MAL format.
     * Preferably not simply a screenshot, and is more artistic based while marginally anime-related.
     * Ideas: maybe some deviantart type of picture,pseudo-ykk/cafe/pleasant atmosphere-related
-* Club short description
 * Layout of front page: likely to be image based
     * Ideas: http://myanimelist.net/clubs.php?cid=13836
     * If image-based, use segmented parts instead of one big infographic, depending on what portions of the image you'd like to link to different topics.
@@ -22,6 +21,7 @@
 
 #### to refine (but mostly done)
 * Club name
+* Club short description
 * Items to place in front page.
 * Formatting for weekly threads and stickies
 * "QD: Club Statement" sticky
