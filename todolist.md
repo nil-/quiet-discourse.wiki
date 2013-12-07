@@ -30,8 +30,8 @@
 * Items to place in front page.
 * Formatting for weekly threads and stickies
 * "QD: Club Outline" sticky
+* "QD: Entry Guidelines" sticky
 * Discussion weekly thread format
-* Entry Guidelines content
 * entry acceptance/denial responses
 
 Have this ready to go, i.e., make public, and start advertising by the middle of winter break. Winter break will be the best chance to get the club started off well.
