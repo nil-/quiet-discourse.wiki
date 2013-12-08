@@ -1,5 +1,6 @@
-Note: The **+/-/0** column is the ratio signifying how the discussion has influenced members' opinion of the work, in order of increased opinion / decreased opinion / no change.
 ### Anime
+
+Note: The **+/-/0** column is the ratio signifying how the discussion has influenced members' opinion of the work, in order of increased opinion / decreased opinion / no change.
 
 | Title | Mean Score | St. Dev. | +/-/0 | Sample Size | Poll Date |
 | :---- | :--------: | :------: | :---: | :---------: | :-------: |
@@ -16,6 +17,8 @@ Note: The **+/-/0** column is the ratio signifying how the discussion has influe
 | [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
 
 ### Manga and Light Novels
+
+Note: The **+/-/0** column is the ratio signifying how the discussion has influenced members' opinion of the work, in order of increased opinion / decreased opinion / no change.
 
 | Title | Mean Score | St. Dev. | +/-/0 | Sample Size | Poll Date |
 | :---- | :--------: | :------: | :---: | :---------: | :-------: |
