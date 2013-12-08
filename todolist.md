@@ -4,7 +4,7 @@
     * Preferably landscape-y and not character-based, although a vague character shape or whatever can of course appear in the picture. Not sure if a mascot as the club picture is the right way to go.
     * Ideas: maybe some deviantart type of picture,pseudo-ykk/cafe/pleasant atmosphere-related
 * frontpage graphic
-    * Add club purpose (or a blip of it) somewhere at the top
+    * Add club purpose's first paragraph (or a blip of it) somewhere at the beginning
     * Segmented parts for linking to different stickies
     * Ideas: http://myanimelist.net/clubs.php?cid=13836
 * "QD: Archive" and "QD: Nominations": Should I stick with Github Wiki for now? Any other resource? Should I make an own website just to have better functioning tables?
@@ -20,8 +20,7 @@ Have this ready to go, i.e., make public, and start advertising by the middle of
 * Club name
 * Club short description
 * Items to place in front page.
-* Formatting for weekly threads and stickies
 * "QD: Club Statement" sticky
 * "QD: Club Policies" sticky
 * "QD: Entry Guidelines" sticky
-* Discussion weekly thread format
+* Discussion weekly threads
