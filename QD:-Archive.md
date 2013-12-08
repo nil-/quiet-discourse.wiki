@@ -34,7 +34,7 @@
 ### Topics
 | Title | Date |
 | :---- | :--: |
-| Fanservice | 12/30/13 |
+| [Fanservice](arst) | 12/30/13 |
 
 * If something is polled/discussed twice, include another entry of the same title name but under different dates and shit into those columns.
 * Somehow also extract # of unique contributors to the discussion topic, # of posts in discussion topic. Put these into two more columns for each.
