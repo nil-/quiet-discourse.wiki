@@ -3,9 +3,10 @@
     * Preferably not simply a screenshot, and is more artistic based while marginally anime-related.
     * Preferably landscape-y and not character-based, although a vague character shape or whatever can of course appear in the picture. Not sure if a mascot as the club picture is the right way to go.
     * Ideas: maybe some deviantart type of picture,pseudo-ykk/cafe/pleasant atmosphere-related
-* Layout of front page: likely to be image based
+* frontpage graphic
+    * Add club purpose (or a blip of it) somewhere at the top
+    * Segmented parts for linking to different stickies
     * Ideas: http://myanimelist.net/clubs.php?cid=13836
-    * If image-based, use segmented parts instead of one big infographic, depending on what portions of the image you'd like to link to different topics.
 * "QD: Archive" and "QD: Nominations": Should I stick with Github Wiki for now? Any other resource? Should I make an own website just to have better functioning tables?
 * Nominations: dealing with Topics nominations
 * Polls: are Google forms really the best way to go at this?
