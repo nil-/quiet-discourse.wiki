@@ -32,11 +32,12 @@
 
 ### Topics
 
-| Title | Date |
-| :---- | :--: |
+| Title | Date | +/-/0² |
+| :---- | :--: | :----: |
 | [Fanservice](arst) | 12/30/13 |
 
 [1] The **+/-/0** column is the ratio count signifying how the discussion has influenced members' opinion of the work, in order of increased opinion / decreased opinion / no change.
+[2] The **+/-/0** column is the ratio count signifying what members think of the discussion, in order of interesting / not interesting / no opinion.
 
 Notes for self (remove afterwards)
 * If a topic or title is polled and discussed twice, it is included as another entry of the same title name but under different dates and shit into those columns.
