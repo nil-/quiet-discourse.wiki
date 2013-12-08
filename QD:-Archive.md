@@ -1,7 +1,7 @@
 Anime Something
 also include # of unique contributors to the discussion topic, # of posts in discussion topic
 | Title | Mean Score | St.Dev. | Sample Size | Poll Date |
-| ---- | :--------: | :-----: | :---------: | :-------: |
+| :------------------------------------------------------------------- | :--------: | :-----: | :---------: | :-------: |
 | [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
 
 Manga Something
