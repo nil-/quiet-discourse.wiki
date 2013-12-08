@@ -1,37 +1,37 @@
 ### Anime
-| Title | Mean Score | St. Dev. | Sample Size | Poll Date |
-| :---- | :--------: | :-----: | :---------: | :-------: |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
+
+| Title | Mean Score | St. Dev. | +/-/0 | Sample Size | Poll Date |
+| :---- | :--------: | :------: | :---: | :---------: | :-------: |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
 
 ### Manga and Light Novels
 
-| Title | Mean Score | St. Dev. | Sample Size | Poll Date |
-| :---- | :--------: | :-----: | :---------: | :-------: |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
-| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 152 | 12/30/13 |
+| Title | Mean Score | St. Dev. | +/-/0 | Sample Size | Poll Date |
+| :---- | :--------: | :------: | :---: | :---------: | :-------: |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
 
 ### Topics
+
 | Title | Date |
 | :---- | :--: |
 | [Fanservice](arst) | 12/30/13 |
