@@ -1,21 +1,47 @@
-| Tables        | Are           | Cool  |
-| :------------- |:-------------:| :-----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+Anime Something
+also include # of unique contributors to the discussion topic, # of posts in discussion topic
+| Title | Mean Score | St.Dev. | Sample Size | Poll Date |
+| :---- | :--------: | :-----: | :---------: | :-------: |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
 
+Manga Something
+| Title | Mean Score | St.Dev. | Sample Size | Poll Date |
+| :---- | :--------: | :-----: | :---------: | :-------: |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
 
+Light Novel Something
+| Title | Mean Score | St.Dev. | Sample Size | Poll Date |
+| :---- | :--------: | :-----: | :---------: | :-------: |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
+| [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 12/30/13 |
 
-should be dealt with either here in gross BBcode or on an external site which also allows one to see page history corrections (such as github wiki)
-
-ARCHIVED DISCUSSION TABLES
-Table 1
-[Anime Title]embedded link to discussion, Mean Score, Standard Deviation, Sample Size, Date of Poll, # of unique contributors to the discussion topic, # of posts in discussion topic
-
-Table 2
-[Manga/Light Novel Title]embedded link to discussion, Mean Score, Standard Deviation, Sample Size, Date of Poll, # of unique contributors to the discussion topic, # of posts in discussion topic
-
-Table 3
+Topic Something
 [Topic Title]embedded link to discussion, Date of Discussion, # of unique contributors to the discussion topic, # of posts in discussion topic
 
 RUNNING LIST OF NOMINATION TABLES
