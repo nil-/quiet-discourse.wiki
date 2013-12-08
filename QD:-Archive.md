@@ -1,9 +1,7 @@
 ### Anime
 
-Note: The **+/-/0** column is the ratio signifying how the discussion has influenced members' opinion of the work, in order of increased opinion / decreased opinion / no change.
-
-| Title | Mean Score | St. Dev. | +/-/0 | Sample Size | Poll Date |
-| :---- | :--------: | :------: | :---: | :---------: | :-------: |
+| Title | Mean Score | St. Dev. | +/-/0¹ | Sample Size | Poll Date |
+| :---- | :--------: | :------: | :----: | :---------: | :-------: |
 | [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
 | [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
 | [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
@@ -18,10 +16,8 @@ Note: The **+/-/0** column is the ratio signifying how the discussion has influe
 
 ### Manga and Light Novels
 
-Note: The **+/-/0** column is the ratio signifying how the discussion has influenced members' opinion of the work, in order of increased opinion / decreased opinion / no change.
-
-| Title | Mean Score | St. Dev. | +/-/0 | Sample Size | Poll Date |
-| :---- | :--------: | :------: | :---: | :---------: | :-------: |
+| Title | Mean Score | St. Dev. | +/-/0¹ | Sample Size | Poll Date |
+| :---- | :--------: | :------: | :----: | :---------: | :-------: |
 | [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
 | [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
 | [Kyousou Giga (TV)](http://myanimelist.net/forum/?topicid=700973) | 6.73 | 0.81 | 102/18/32 | 152 | 12/30/13 |
@@ -39,6 +35,8 @@ Note: The **+/-/0** column is the ratio signifying how the discussion has influe
 | Title | Date |
 | :---- | :--: |
 | [Fanservice](arst) | 12/30/13 |
+
+[1] The **+/-/0** column is the ratio signifying how the discussion has influenced members' opinion of the work, in order of increased opinion / decreased opinion / no change.
 
 Notes for self (remove afterwards)
 * If a topic or title is polled and discussed twice, it is included as another entry of the same title name but under different dates and shit into those columns.
