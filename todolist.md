@@ -16,11 +16,6 @@
 * How should Topics be decided?
 * Administrative Duties thread
 
-### automate/programming
-* Count up the nominations from a Nominations thread.
-* PM a bot under a certain format and then the bot will tally up the votes. Have it display a list of each person's name and 5-6 votes or whatever, maybe all under a table. This way we can manually look up a person's vote and do any double checking if necessary (e.g., we notice someone giving all 1s).
-* Mass Messaging: PM all members weekly, with the ability to write text before sending it out.
-
 
 Have this ready to go, i.e., make public, and start advertising by the middle of winter break. Winter break will be the best chance to get the club started off well.
 
