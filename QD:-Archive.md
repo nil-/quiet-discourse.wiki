@@ -1,4 +1,4 @@
-Note: The *+/-/0* column is the ratio signifying how the discussion has influenced members' opinion of the work, in order of increased opinion / decreased opinion / no change.
+Note: The **+/-/0** column is the ratio signifying how the discussion has influenced members' opinion of the work, in order of increased opinion / decreased opinion / no change.
 ### Anime
 
 | Title | Mean Score | St. Dev. | +/-/0 | Sample Size | Poll Date |
