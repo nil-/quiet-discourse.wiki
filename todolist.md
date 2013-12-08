@@ -12,9 +12,8 @@
 ### misc
 
 * "QD: Archive" and "QD: Nominations": Should I stick with Github Wiki for now? Any other resource? Should I make an own website just to have better functioning tables?
-* Nominations
-* Polls: set up how to deal with google forms or whatever
-* How should Topics be decided?
+* Nominations: dealing with Topics nominations
+* Polls: are Google forms really the best way to go at this?
 * Administrative Duties thread
 
 
