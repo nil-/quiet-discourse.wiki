@@ -32,11 +32,12 @@
 
 ### Topics
 
-| Title | Date | +/-/0² |
-| :---- | :--: | :----: |
-| [Fanservice](arst) | 12/30/13 |
+| Title | Date | +/-/0² | Sample Size |
+| :---- | :--: | :----: | :---------: |
+| [Fanservice](arst) | 12/30/13 | 121/14/17 | 152 |
 
 [1] The **+/-/0** column is the ratio count signifying how the discussion has influenced members' opinion of the work, in order of increased opinion / decreased opinion / no change.
+
 [2] The **+/-/0** column is the ratio count signifying what members think of the discussion, in order of interesting / not interesting / no opinion.
 
 Notes for self (remove afterwards)
