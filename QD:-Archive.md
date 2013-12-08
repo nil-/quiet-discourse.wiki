@@ -32,9 +32,9 @@
 
 ### Topics
 
-| Title | Date | +/-/0² | Sample Size |
-| :---- | :--: | :----: | :---------: |
-| [Fanservice](arst) | 12/30/13 | 121/14/17 | 152 |
+| Title | +/-/0² | Sample Size | Poll Date |
+| :---- | :----: | :---------: | :-------: |
+| [Fanservice](arst) | 121/14/17 | 152 | 12/30/13 |
 
 [1] The **+/-/0** column is the ratio count signifying how the discussion has influenced members' opinion of the work, in order of increased opinion / decreased opinion / no change.
 
