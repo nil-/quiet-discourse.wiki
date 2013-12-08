@@ -23,6 +23,10 @@ should i combine all the QD: stickies into only one sticky?
 * Administrative Duties thread
 
 
+Have this ready to go, i.e., make public, and start advertising by the middle of winter break. Winter break will be the best chance to get the club started off well.
+
+WOW EDITING POSTS TYRANNY!
+
 
 #### to refine (but mostly done)
 * Club name
@@ -33,7 +37,3 @@ should i combine all the QD: stickies into only one sticky?
 * "QD: Club Policies" sticky
 * "QD: Entry Guidelines" sticky
 * Discussion weekly thread format
-
-Have this ready to go, i.e., make public, and start advertising by the middle of winter break. Winter break will be the best chance to get the club started off well.
-
-WOW EDITING POSTS TYRANNY!
