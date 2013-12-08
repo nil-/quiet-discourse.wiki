@@ -38,28 +38,3 @@
 
 * If something is polled/discussed twice, include another entry of the same title name but under different dates and shit into those columns.
 * Somehow also extract # of unique contributors to the discussion topic, # of posts in discussion topic. Put these into two more columns for each.
-
-## Running list of nominations
-### Anime
-| Title | Count |
-| :---- | :---: |
-| Yozakura Quartet: Hana no Uta | 2 |
-| Yozakura Quartet: Hana no Uta | 2 |
-| Yozakura Quartet: Hana no Uta | 2 |
-| Yozakura Quartet: Hana no Uta | 2 |
-| Yozakura Quartet: Hana no Uta | 2 |
-| Yozakura Quartet: Hana no Uta | 2 |
-| Yozakura Quartet: Hana no Uta | 2 |
-| Yozakura Quartet: Hana no Uta | 2 |
-| Yozakura Quartet: Hana no Uta | 2 |
-| Yozakura Quartet: Hana no Uta | 2 |
-
-### Manga and Light Novels
-| Title | Count |
-| :---- | :---: |
-| Aria | 4 |
-| Aria | 4 |
-| Aria | 4 |
-| Aria | 4 |
-| Aria | 4 |
-| Aria | 4 |
