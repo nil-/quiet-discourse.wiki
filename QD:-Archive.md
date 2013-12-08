@@ -41,7 +41,6 @@
 [2] The **+/-/0** column is the ratio count signifying what members think of the discussion, in order of interesting / not interesting / no opinion.
 
 Notes for self (remove afterwards)
-* If a topic or title is polled and discussed twice, it is included as another entry of the same title name but under different dates and shit into those columns.
 * Maybe also somehow extract the # of unique contributors to the discussion topic, and the total # of posts in the discussion topic. Put these into two more columns for each, and other such useful statistics.
 * Github Wiki has no functionality for sortable table functionality (even when attempting to do so in MediaWiki format). 
 * Markdown can't do quickjump/table of contents. MediaWiki can but the code is uglier in general.
