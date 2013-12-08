@@ -8,22 +8,17 @@
     * Ideas: http://myanimelist.net/clubs.php?cid=13836
     * If image-based, use segmented parts instead of one big infographic, depending on what portions of the image you'd like to link to different topics.
 
-### "QD: Archive" sticky
-* Finish the github wiki page formatting.
+### misc
 
-### weekly threads
+* "QD: Archive" and "QD: Nominations": Should I stick with Github Wiki for now? Any other resource? Should I make an own website?
 * Nominations
 * Polls: set up how to deal with google forms or whatever
-
-### logistics
 * Automate mass messaging weekly, with the ability to write text before sending it out.
 * How should Topics be decided?
 * Administrative Duties thread
 
 
 Have this ready to go, i.e., make public, and start advertising by the middle of winter break. Winter break will be the best chance to get the club started off well.
-
-WOW EDITING POSTS TYRANNY!
 
 
 #### to refine (but mostly done)
