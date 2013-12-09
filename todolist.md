@@ -10,7 +10,7 @@
 * "QD: Archive" and "QD: Nominations": Should I stick with Github Wiki for now? Any other resource? Should I make an own website just to have better functioning tables?
 * Nominations: dealing with Topics nominations
 * Polls: are Google forms really the best way to go at this?
-* Administrative Duties
+* Administrative Duties: finish writing up directions
 
 
 Have this ready to go, i.e., make public, and start advertising by the middle of winter break. Winter break will be the best chance to get the club started off well.
