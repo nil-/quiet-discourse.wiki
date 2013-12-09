@@ -19,7 +19,7 @@ Have this ready to go, i.e., make public, and start advertising by the middle of
 #### to refine (but mostly done)
 * Club name
 * Club short description
-* Items to place in front page.
+* Layout of frontpage
 * "QD: Club Statement" sticky
 * "QD: Club Policies" sticky
 * "QD: Entry Guidelines" sticky
