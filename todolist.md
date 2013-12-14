@@ -1,7 +1,7 @@
 * Club picture:
     * Must be portrait-sized in order to scale well with MAL format.
     * Preferably not simply a screenshot, and is more artistic based while marginally anime-related.
-    * Preferably landscape-y and not character-based, although a vague character shape or whatever can of course appear in the picture. Not sure if a mascot as the club picture is the right way to go.
+    * Preferably landscape-y and not character-based, although a vague character shape or whatever can of course appear in the picture. Not character-based, because not sure if a mascot as the club picture is the right way to go.
     * Must complement/not contrast too starkly with the frontpage graphic.
     * Ideas: maybe some deviantart type of picture,pseudo-ykk/cafe/pleasant atmosphere-related/landscape
 * frontpage
