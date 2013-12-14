@@ -7,7 +7,6 @@
 * frontpage
     * Is Jinrui being the graphic background a good idea?
     * How should we format the text/"Discussion" segment of the frontpage?
-* Nominations: Deal with Topics nominations
 * Polls: Are Google forms really the best way to go at this?
 * Administrative Duties: finish writing up directions
 * "QD: Archive" and "QD: Nominations": Should I stick with Github Wiki for now? Any other resource? Should I make an own website just to have better functioning tables?
@@ -21,4 +20,6 @@ Have this ready to go, i.e., make public, and start advertising by the middle of
 * "QD: Club Statement" sticky
 * "QD: Club Policies" sticky
 * "QD: Entry Guidelines" sticky
-* Discussion weekly threads
+* Nominations weekly thread
+* Discussion weekly thread
+* Poll weekly link (the rules)
