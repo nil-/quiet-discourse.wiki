@@ -20,6 +20,5 @@ Have this ready to go, i.e., make public, and start advertising by the middle of
 * "QD: Club Statement" sticky
 * "QD: Club Policies" sticky
 * "QD: Entry Guidelines" sticky
-* Nominations weekly thread
 * Discussion weekly thread
 * Poll weekly link (the rules)
