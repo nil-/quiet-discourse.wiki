@@ -9,7 +9,6 @@
     * How should we format the text/"Discussion" segment of the frontpage?
 * Administrative Duties: finish writing up directions
 * Place IRC info in frontpage and accepted message
-* "QD: Archive" and "QD: Nominations": Should I stick with Github Wiki for now? Any other resource? Should I make a standalone website just to have better functioning tables?
 
 #### to refine/reword (but >90% done)
 * "QD: Club Statement" sticky
