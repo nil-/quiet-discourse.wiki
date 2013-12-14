@@ -16,7 +16,7 @@
 Have this ready to go, i.e., make public, and start advertising by the middle of winter break. Winter break will be the best chance to get the club started off well.
 
 
-#### to refine (but mostly done)
+#### to refine (but >90% done)
 * Club name
 * Club short description
 * "QD: Club Statement" sticky
