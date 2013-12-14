@@ -7,9 +7,8 @@
 * frontpage
     * Is Jinrui being the graphic background a good idea?
     * How should we format the text/"Discussion" segment of the frontpage?
-* Polls: Are Google forms really the best way to go at this?
 * Administrative Duties: finish writing up directions
-* place IRC info in frontpage and accepted message
+* Place IRC info in frontpage and accepted message
 * "QD: Archive" and "QD: Nominations": Should I stick with Github Wiki for now? Any other resource? Should I make a standalone website just to have better functioning tables?
 
 #### to refine/reword (but >90% done)
