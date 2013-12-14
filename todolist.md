@@ -15,4 +15,3 @@
 * "QD: Club Statement" sticky
 * "QD: Club Policies" sticky
 * "QD: Entry Guidelines" sticky
-* Poll weekly link (the rules)
