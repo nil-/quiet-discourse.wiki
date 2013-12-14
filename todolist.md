@@ -3,7 +3,7 @@
     * Preferably not simply a screenshot, and is more artistic based while marginally anime-related.
     * Preferably landscape-y and not character-based, although a vague character shape or whatever can of course appear in the picture. Not sure if a mascot as the club picture is the right way to go.
     * Must complement/not contrast too starkly with the frontpage graphic.
-    * Ideas: maybe some deviantart type of picture,pseudo-ykk/cafe/pleasant atmosphere-related
+    * Ideas: maybe some deviantart type of picture,pseudo-ykk/cafe/pleasant atmosphere-related/landscape
 * frontpage
     * Is Jinrui being the graphic background a good idea?
     * How should we format the text/"Discussion" segment of the frontpage?
