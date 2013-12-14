@@ -8,7 +8,7 @@
     * Is Jinrui being the graphic background a good idea?
     * How should we format the text/"Discussion" segment of the frontpage?
 * Administrative Duties: finish writing up directions
-* Place IRC info in frontpage and accepted message
+* Place IRC info in frontpage
 
 #### to refine/reword (but >90% done)
 * "QD: Club Statement" sticky
