@@ -13,7 +13,6 @@
 * "QD: Archive" and "QD: Nominations": Should I stick with Github Wiki for now? Any other resource? Should I make a standalone website just to have better functioning tables?
 
 #### to refine/reword (but >90% done)
-* Club short description
 * "QD: Club Statement" sticky
 * "QD: Club Policies" sticky
 * "QD: Entry Guidelines" sticky
