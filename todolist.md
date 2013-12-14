@@ -17,7 +17,6 @@ Have this ready to go, i.e., make public, and start advertising by the middle of
 
 
 #### to refine (but >90% done)
-* Club name
 * Club short description
 * "QD: Club Statement" sticky
 * "QD: Club Policies" sticky
