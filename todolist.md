@@ -9,13 +9,10 @@
     * How should we format the text/"Discussion" segment of the frontpage?
 * Polls: Are Google forms really the best way to go at this?
 * Administrative Duties: finish writing up directions
+* place IRC info in frontpage and accepted message
 * "QD: Archive" and "QD: Nominations": Should I stick with Github Wiki for now? Any other resource? Should I make an own website just to have better functioning tables?
 
-
-Have this ready to go, i.e., make public, and start advertising by the middle of winter break. Winter break will be the best chance to get the club started off well.
-
-
-#### to refine (but >90% done)
+#### to refine/reword (but >90% done)
 * Club short description
 * "QD: Club Statement" sticky
 * "QD: Club Policies" sticky
