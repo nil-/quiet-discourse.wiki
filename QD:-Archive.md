@@ -32,7 +32,7 @@
 
 | Title | +/-/0² | Sample Size | Poll Date |
 | :---- | :----: | :---------: | :-------: |
-| [Authorial Intentn](http://not.actually.real.you.dummy/) | 17/1/4 | 22 | 12/26/13 |
+| [Authorial Intent](http://not.actually.real.you.dummy/) | 17/1/4 | 22 | 12/26/13 |
 | [Common Traits of Manga Adaptations](http://not.actually.real.you.dummy/) | 36/4/10 | 40 | 02/20/14 |
 | [Discussion Forums](http://not.actually.real.you.dummy/) | 25/4/7 | 36 | 01/30/14 |
 | [Flaws of CGI](http://not.actually.real.you.dummy/) | 23/4/6 | 33 | 01/23/14 |
