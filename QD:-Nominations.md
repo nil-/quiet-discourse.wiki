@@ -22,7 +22,7 @@
 | Aria | 4 |
 | Aria | 4 |
 
-### Manga and Light Novels
+### Topics
 | Title | Count |
 | :---- | :---: |
 | topic_here | 2 |
