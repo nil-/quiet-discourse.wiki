@@ -21,3 +21,12 @@
 | Aria | 4 |
 | Aria | 4 |
 | Aria | 4 |
+
+### Manga and Light Novels
+| Title | Count |
+| :---- | :---: |
+| topic_here | 2 |
+| topic_here | 2 |
+| topic_here | 2 |
+| topic_here | 2 |
+| topic_here | 2 |
