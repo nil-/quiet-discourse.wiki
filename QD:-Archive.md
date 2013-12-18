@@ -5,10 +5,10 @@
 | [Densetsu Kyojin Ideon](http://not.actually.real.you.dummy/) | 6.49 | 0.61 | 17/2/6 | 25 | 01/02/14 |
 | [Juuni Kokuki](http://not.actually.real.you.dummy/) | 7.47 | 1.24 | 25/4/7 | 36 | 01/30/14 |
 | [Kagaku Ninja-tai Gatchaman](http://not.actually.real.you.dummy/) | 5.84 | 0.54 | 17/1/4 | 22 | 12/26/13 |
-| [Mushishi](http://not.actually.real.you.dummy/) | 9.02 | 0.91 | 19/3/5 | 27 | 01/16/14 |
-| [Macross](http://not.actually.real.you.dummy/) | 7.83 | 0.70 | 23/4/6 | 33 | 01/23/14 |
-| [NHK ni Youkoso!](http://not.actually.real.you.dummy/) | 7.55 | 0.80 | 5/34/3 | 39 | 02/13/14 |
 | [Love Hina](http://not.actually.real.you.dummy/) | 4.33 | 1.24 | 17/12/11 | 41 | 02/27/14 |
+| [Macross](http://not.actually.real.you.dummy/) | 7.83 | 0.70 | 23/4/6 | 33 | 01/23/14 |
+| [Mushishi](http://not.actually.real.you.dummy/) | 9.02 | 0.91 | 19/3/5 | 27 | 01/16/14 |
+| [NHK ni Youkoso!](http://not.actually.real.you.dummy/) | 7.55 | 0.80 | 5/34/3 | 39 | 02/13/14 |
 | [Ojamajo Doremi](http://not.actually.real.you.dummy/) | 6.24 | 0.93 | 28/4/6 | 38 | 02/06/14 |
 | [Project A-ko](http://not.actually.real.you.dummy/) | 6.21 | 0.78 | 36/4/10 | 40 | 02/20/14 |
 | [The Big O](http://not.actually.real.you.dummy/) | 5.02 | 1.21 | 22/0/4 | 26 | 01/09/14 |
