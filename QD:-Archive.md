@@ -19,7 +19,7 @@
 | :---- | :--------: | :------: | :----: | :---------: | :-------: |
 | [Adolf](http://not.actually.real.you.dummy/) | 8.13 | 1.01 | 17/2/6 | 25 | 01/02/14 |
 | [Akira](http://not.actually.real.you.dummy/) | 7.08 | 0.70 | 22/0/4 | 26 | 01/09/14 |
-| [Blade of the Immortal](http://not.actually.real.you.dummy/) | 1.03 | 0.81 | 17/1/4 | 22 | 12/26/13 |
+| [Blade of the Immortal](http://not.actually.real.you.dummy/) | 6.03 | 0.81 | 17/1/4 | 22 | 12/26/13 |
 | [Emma](http://not.actually.real.you.dummy/) | 7.40 | 1.38 | 5/34/3 | 39 | 02/13/14 |
 | [Full Metal Panic!](http://not.actually.real.you.dummy/) | 2.31 | 0.81 | 23/4/6 | 33 | 01/23/14 |
 | [Pluto](http://not.actually.real.you.dummy/) | 6.74 | 0.71 | 28/4/6 | 38 | 02/06/14 |
