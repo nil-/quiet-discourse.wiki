@@ -1,1 +1,1 @@
-Welcome to the quiet-disagreements wiki!
+Welcome to the quiet-discourse wiki! (The homepage sucks. Refer to [Pages](https://github.com/nil-/quiet-discourse/wiki/_pages).)
