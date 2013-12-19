@@ -9,4 +9,4 @@
 * Cataloging
     * Allow a public link for everyone to view a log of all #qd chat history.
         * To make more use of this github repo, probably put (my?) monthly chat here. Mine is fine and easy to do but it won't necessarily cover everything because I'm not always there. Also I have some glitches/things because of when I do /names and things in that channel. Also it may not be very interesting for more recent discussion because every time I put my chat here, it will be a month old. I'd like a more recent and contiuously updated source.
-        * Maybe get a bot as the log chat. And where to put the log so it constantly updates?
+        * Maybe get a bot as the log chat. (We need one anyways.) And where to put the log so it constantly updates?
