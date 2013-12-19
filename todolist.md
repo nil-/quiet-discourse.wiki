@@ -8,4 +8,4 @@
     * As a rule, explain that if you are nominating a new topic, you cannot propose with the same title name as a previous topic or current topic nomination. Using the same title name implies that you are renominating that previous topic or backing up another person's nomination (respectively).
 * Cataloging
     * Allow a public link for everyone to view a log of all #qd chat history.
-        * To make more use of this github repo, probably put (my?) monthly chat here. Mine is fine and easy to do but it won't necessarily cover everything because I'm not always there.
+        * To make more use of this github repo, probably put (my?) monthly chat here. Mine is fine and easy to do but it won't necessarily cover everything because I'm not always there. Also I have some glitches/things because of when I do /names and things in that channel.
