@@ -6,7 +6,7 @@
     * Decide on categories to vote for in the later poll.
 * Topic nominations
     * As a rule, explain that if you are nominating a new topic, you cannot propose with the same title name as a previous topic or current topic nomination. Using the same title name implies that you are renominating that previous topic or backing up another person's nomination (respectively).
-        * "All topic nominations must have a general but not too vague subject as its  title. Then underneath, include a small description to narrow the field for discussion; this may be worded in the form of an imperative sentence, a partial sentence, or a question. Full prompts as the description are also encouraged but not necessary."
+        * "All topic nominations must have a general but not specific enough subject as its title. Then underneath, include a small description to narrow the field for discussion; this description may be worded in the form of an imperative sentence, a partial sentence, or a question. Full prompts as the description are also encouraged but not necessary."
         * "When proposing a new topic nomination, you may not use the same title as a previous topic discussion thread or a current topic nomination (current nominations are the ones in QD: Nominations). Doing so implies that you are backing up that topic nomination, and not actually forming a new one."
 * Cataloging
     * Clone this repo, then make the directories, then push to see if you can get all the commands working properly.
