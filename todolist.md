@@ -8,5 +8,4 @@
     * As a rule, explain that if you are nominating a new topic, you cannot propose with the same title name as a previous topic or current topic nomination. Using the same title name implies that you are renominating that previous topic or backing up another person's nomination (respectively).
 * Cataloging
     * Allow a public link for everyone to view a log of all #qd chat history.
-    * Allow a private admin-only link to catalog all writing sample applications (probably in the officer's lounge?).
-        * I'm currently thinking of making a topic in QD: Officer's Lounge, called "Club Applications." Then I have a first post stating what this thread is for. Then every time I process writing samples, I make a new post in the thread, and do the following: "Name: username_here", linebreak, "Title: title of PM here", linebreak, "Body: body of PM here", linebreak, then in italics "Accepted" or "Denied".
+        * To make more use of this github repo, probably put (my?) monthly chat here. Mine is fine and easy to do but it won't necessarily cover everything because I'm not always there.
