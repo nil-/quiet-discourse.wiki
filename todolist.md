@@ -6,3 +6,6 @@
     * Decide on categories to vote for in the later poll.
 * Topic nominations
     * As a rule, explain that if you are nominating a new topic, you cannot propose with the same title name as a previous topic or current topic nomination. Using the same title name implies that you are renominating that previous topic or backing up another person's nomination (respectively).
+* Cataloging
+    * Allow a public link for everyone to view a log of all #qd chat history.
+    * Allow a private admin-only link to catalog all writing sample applications (probably in the officer's lounge?).
