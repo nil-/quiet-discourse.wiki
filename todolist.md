@@ -9,4 +9,4 @@
 * Cataloging
     * Allow a public link for everyone to view a log of all #qd chat history.
     * Allow a private admin-only link to catalog all writing sample applications (probably in the officer's lounge?).
-        * I'm currently thinking of making a topic in QD: Officer's Lounge, called "Club Applications." Then I have a first post stating what this thread is for. Then every time I process writing samples, I make a new post in the thread, and do the following: include the person's name, the title of the PM, the body of the text, and then me saying in italics "Accepted" or "Denied".
+        * I'm currently thinking of making a topic in QD: Officer's Lounge, called "Club Applications." Then I have a first post stating what this thread is for. Then every time I process writing samples, I make a new post in the thread, and do the following: "Name: username_here", linebreak, "Title: title of PM here", linebreak, "Body: body of PM here", linebreak, then in italics "Accepted" or "Denied".
