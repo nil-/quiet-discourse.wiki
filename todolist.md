@@ -7,6 +7,7 @@
 * Topic nominations
     * As a rule, explain that if you are nominating a new topic, you cannot propose with the same title name as a previous topic or current topic nomination. Using the same title name implies that you are renominating that previous topic or backing up another person's nomination (respectively).
 * Cataloging
+    * Clone this repo, then make the directories, then push to see if you can get all the commands working properly.
     * Club Comments: Figure out how to backup all text from the club's Club Comments monthly, and push it as one file into this github repo.
     * IRC: Log all #qd chat history somewhere public (and preferably continuously updated).
         * To make more use of this github repo, probably put (my?) monthly chat here. Mine is fine and easy to do but it won't necessarily cover everything because I'm not always there. Also I have some glitches/things because of when I do /names and things in that channel. Also it may not be very interesting for more recent discussion because every time I put my chat here, it will be a month old. I'd like a more recent and contiuously updated source.
