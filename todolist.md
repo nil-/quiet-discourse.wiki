@@ -4,6 +4,33 @@
 * **Annual Thoughts** event
     * Decide on date to schedule this as the topic thread, or to have it as its own thread along with a topic thread. (likely the former is better, i.e., 3 threads/week; or maybe you can substitute it from an anime/manga thread).
     * Decide on categories to vote for in the later poll.
+        * Anime of the Year
+        * Components
+            * Best Story
+            * Best Cast
+            * Best Visuals (or Art, or glop this with Sound in Presentation)
+            * Best Sound
+            * Best OP
+            * Best ED
+            * Best Character (should we have this?)
+            * Best Supporting Character (should we have this?)
+        * Genre
+            * Action
+            * Romance
+            * Comedy
+            * Drama
+            * Slice of Life
+            * Action
+            * Scifi
+            * Horror/Thriller/Mystery
+            * Fantasy
+            * ??
+        * Maybes
+            * Most Underappreciated
+            * Biggest Pleasant Surprise
+            * Biggest Disappointment
+            * Best OVA/Movie
+            * Worst Anime of the Year (maybe rephrase to something subtler/funny)
 * Topic nominations
     * As a rule, explain that if you are nominating a new topic, you cannot propose with the same title name as a previous topic or current topic nomination. Using the same title name implies that you are renominating that previous topic or backing up another person's nomination (respectively).
         * "All topic nominations must have a general but not specific enough subject as its title. Then underneath, include a small description to narrow the field for discussion; this description may be worded in the form of an imperative sentence, a partial sentence, or a question. Full prompts as the description are also encouraged but not necessary."
