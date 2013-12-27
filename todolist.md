@@ -31,10 +31,6 @@
             * Biggest Disappointment
             * Best OVA/Movie
             * Worst Anime of the Year (maybe rephrase to something subtler/funny)
-* Topic nominations
-    * As a rule, explain that if you are nominating a new topic, you cannot propose with the same title name as a previous topic or current topic nomination. Using the same title name implies that you are renominating that previous topic or backing up another person's nomination (respectively).
-        * "All topic nominations must have a general but not specific enough subject as its title. Then underneath, include a small description to narrow the field for discussion; this description may be worded in the form of an imperative sentence, a partial sentence, or a question. Full prompts as the description are also encouraged but not necessary."
-        * "When proposing a new topic nomination, you may not use the same title as a previous topic discussion thread or a current topic nomination (current nominations are the ones in QD: Nominations). Doing so implies that you are backing up that topic nomination, and not actually forming a new one. If you are indeed backing up a topic nomination which is either one in the current nominations thread or one in the QD: Nominations, only include its title in order to avoid confusion."
 * Cataloging
     * Somehow bring more awareness of the use of the github repo's cataloging/libary benefits. Maybe include a small section about it in the Club Policies? Or should I simply let it be vaguely known through Club Comments as people get used to the club's system?
     * Club Comments: Figure out how to backup all text from the club's Club Comments monthly, and push it as one file into this github repo.
