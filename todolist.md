@@ -9,13 +9,13 @@
         * Components
             * Best Story
             * Best Cast
-            * Best Visuals (or Art, or glop this with Sound in Presentation)
+            * Best Visuals (or Art, or Presentation which glops this together with Sound)
             * Best Sound
-            * Best OP
-            * Best ED
-            * Best Character (should we have this?)
+            * Best OP (should we have this?)
+            * Best ED (should we have this?)
+            * Best Main Character (should we have this?)
             * Best Supporting Character (should we have this?)
-        * Genre
+        * Genre (probably none of these because then the list of poll questions is too long, and there may not be enough titles for a genre anyways so a mediocre/only decent title may only win by process of elimination)
             * Action
             * Romance
             * Comedy
@@ -26,7 +26,7 @@
             * Horror/Thriller/Mystery
             * Fantasy
             * ??
-        * Maybes
+        * Should we have any of these?
             * Most Underappreciated
             * Biggest Pleasant Surprise
             * Biggest Disappointment
