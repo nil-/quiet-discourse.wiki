@@ -27,7 +27,7 @@
 | Aria | 4 |
 
 ### Topics [sample layout]
-| Title | Count |
+| Title* | Count |
 | :---- | :---: |
 | topic_here | 2 |
 | topic_here | 2 |
@@ -39,3 +39,5 @@
 | topic_here | 2 |
 | topic_here | 2 |
 | topic_here | 2 |
+
+* Any topic title with a link directs the user to the original prompt or a short description that provides more detail.
