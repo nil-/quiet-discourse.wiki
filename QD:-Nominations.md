@@ -12,7 +12,7 @@
 | Perfect Blue | 1 |
 | Tengen Toppa Gurren Lagann | 1 |
 | Texhnolyze | 1 |
-| Tokyo Godfathers | 3 |
+| Tokyo Godfathers | 2 |
 
 ### Manga and Light Novels
 | Title | Count |
