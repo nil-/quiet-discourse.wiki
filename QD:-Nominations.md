@@ -39,4 +39,4 @@
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
 
-[1] Any topic title with additional information—that is, a short description or a full prompt—has a link directing to it.
+[1] Any topic nomination with additional information—that is, a short description or a full prompt—has a link directing to it.
