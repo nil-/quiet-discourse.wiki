@@ -40,4 +40,4 @@
 | topic_here | 2 |
 | topic_here | 2 |
 
-[1] Any topic title with a link directs the user to the original prompt or a short description which provides more detail.
+[1] Any topic title with a link has additional information, i.e., a short description or a full prompt, and directs the user to it.
