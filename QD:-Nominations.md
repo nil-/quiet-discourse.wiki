@@ -22,10 +22,10 @@
 | BLAME! | 1 |
 | Eyeshield 21 | 1 |
 | Hitsuji no Uta | 1 |
-| Vinland Saga | 1 |
 | Nonnonba to Ore | 1 |
 | Oyasumi Punpun | 3 |
 | Ritz | 2 |
+| Vinland Saga | 1 |
 | Yokohama Kaidashi Kikou | 1 |
 | Zaregoto | 1 |
 
