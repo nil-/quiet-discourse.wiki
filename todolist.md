@@ -2,11 +2,12 @@
     * Is Jinrui being the graphic background a good idea?
     * How should we format the text/"Discussion" segment of the frontpage?
 * **Annual discussion** event, which will be on January 10 or 17
-    * A better title, where to post the list, and how to present it along with the runner-ups, 3rd place, and stuff.
+    * Decide on overall title, where to post the list, and how to present it along with the runner-ups, 3rd place, and stuff.
     * How to do voting choices
         * On the week of discussion (i.e., week before polls), have one thread up where everyone may nominate up to 3 items for every category. Then the 10 (or 5?) items in the highest count for each category will be the poll choices. This will replace the week's Nominations thread.
     * Replace the ordinary week's 3 discussion threads with a discussion thread for each of the categories.
-    * Decide on categories to vote for.
+        * The title will be "2013: Category_Here". The body will be "This thread is for the discussion of Category_Here in 2013", followed by the standard prompt suggestions.
+    * Decide on categories.
         * Anime of the Year
         * Worst Anime of the Year (maybe rephrase to something subtler/funny)
         * Components
