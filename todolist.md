@@ -12,13 +12,12 @@
     * Decide on categories.
         * Anime of the Year
         * Worst Anime of the Year (maybe rephrase to something subtler/funny)
-        * Components
-            * Best Story (or Plot, or Script, or Screenplay)
+            * Best Story (or Plot, or Script)
             * Best Cast
-            * Best Visuals (or Art, or Art/Animation Direction, or Presentation)
-            * Best Sound (or Soundtrack)
             * Best Main Character
             * Best Supporting Character
+            * Best Visuals (or Art, or Art/Animation Direction, or Presentation)
+            * Best Sound (or Soundtrack)
             * Best OP
             * Best ED      
         * Should we have any of these?
@@ -38,6 +37,7 @@
                 * Horror/Thriller/Mystery
                 * Fantasy
                 * ??
+            * Other Components (e.g., screenplay)
 * Cataloging
     * Somehow bring more awareness of the use of the github repo's cataloging/libary benefits. Maybe include a small section about it in the Club Policies? Or should I simply let it be vaguely known through Club Comments as people get used to the club's system?
     * Club Comments: Figure out how to backup all text from the club's Club Comments monthly, and push it as one file into this github repo.
