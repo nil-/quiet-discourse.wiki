@@ -39,7 +39,7 @@
                 * ??
             * Other Components (e.g., screenplay)
 * **Seasonal Discussion**
-    * Should we also have this running at the same time as annual? I think so. Otherwise we'll never be able to vote on anime of the season for Fall. Anime of the season events should be small/quick in that they only take up a discussion thread (replacing the topic of that week), and then be its own poll question.
+    * Should we also have this running at the same time as annual? I think so. Otherwise we'll never be able to vote on anime of the season for Fall. Anime of the season events should be small/quick in that they only take up a discussion thread (replacing the topic of that week), and then be its own poll question. (maybe it should be one week before the annual discussion?)
 * Cataloging
     * Somehow bring more awareness of the use of the github repo's cataloging/libary benefits. Maybe include a small section about it in the Club Policies? Or should I simply let it be vaguely known through Club Comments as people get used to the club's system?
     * Club Comments: Figure out how to backup all text from the club's Club Comments monthly, and push it as one file into this github repo.
