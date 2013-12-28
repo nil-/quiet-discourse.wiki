@@ -1,7 +1,7 @@
 * frontpage
     * Is Jinrui being the graphic background a good idea?
     * How should we format the text/"Discussion" segment of the frontpage?
-* **Annual discussion** event: on January 10 the discussion threads, on January 17 the poll, and on January 24 the published results
+* **Annual discussion** event: on January 10 the discussion, on January 17 the poll, and on January 24 the published results
     * In order to deal with voting choices, have one thread up where everyone may nominate up to 3 items for every category. Then the 10 (or 5?) items with the highest count in each category will be the poll choices. (This is sort of like the replacement of that week's Nominations thread.)
         * Thread's Title: "2013: Nominations"
         * Thread's Body: ""
@@ -40,7 +40,7 @@
     * Where to publish the list, and how to present it, i.e., formatting along with the runner-ups, 3rd place, and stuff.
         * Post's Title: ""
         * Post's Format: ""
-* **Seasonal Discussion**
+* **Seasonal Discussion**: on January 3 the discussion, January 10 the poll, and January 17 the published results?
     * Should we also have seasonal discussion for this Fall? I think so. Otherwise we'll never be able to vote on anime of the season for Fall. Anime of the season events should be small/quick in that they only take up a discussion thread (replacing the topic of that week), and then be its own poll question. (maybe it should be one week before the annual discussion, i.e., January 3?). only problem is that this ruins the novelty effect when doing annual discussion every time
 * Cataloging
     * Somehow bring more awareness of the use of the github repo's cataloging/libary benefits. Maybe include a small section about it in the Club Policies? Or should I simply let it be vaguely known through Club Comments as people get used to the club's system?
