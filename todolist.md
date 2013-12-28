@@ -1,7 +1,7 @@
 * frontpage
     * Is Jinrui being the graphic background a good idea?
     * How should we format the text/"Discussion" segment of the frontpage?
-* **Annual discussion** event: on January 10 or 17 (the discussion one week, the voting the next week)
+* **Annual discussion** event: on January 10 the discussion threads, on January 17 the poll, and on January 24 the published results
     * Decide on overall title, where to post the list, and how to present it along with the runner-ups, 3rd place, and stuff.
     * In order to deal with voting choices, have one thread up where everyone may nominate up to 3 items for every category. Then the 10 (or 5?) items with the highest count in each category will be the poll choices. (This is sort of like the replacement of that week's Nominations thread.)
         * Thread's Title: "2013: Nominations"
@@ -39,7 +39,7 @@
                 * ??
             * Other Components (e.g., screenplay)
 * **Seasonal Discussion**
-    * Should we also have this running at the same time as annual? I think so. Otherwise we'll never be able to vote on anime of the season for Fall. Anime of the season events should be small/quick in that they only take up a discussion thread (replacing the topic of that week), and then be its own poll question. (maybe it should be one week before the annual discussion?)
+    * Should we also have seasonal discussion for this Fall? I think so. Otherwise we'll never be able to vote on anime of the season for Fall. Anime of the season events should be small/quick in that they only take up a discussion thread (replacing the topic of that week), and then be its own poll question. (maybe it should be one week before the annual discussion, i.e., January 3?). only problem is that this ruins the novelty effect when doing annual discussion every time
 * Cataloging
     * Somehow bring more awareness of the use of the github repo's cataloging/libary benefits. Maybe include a small section about it in the Club Policies? Or should I simply let it be vaguely known through Club Comments as people get used to the club's system?
     * Club Comments: Figure out how to backup all text from the club's Club Comments monthly, and push it as one file into this github repo.
