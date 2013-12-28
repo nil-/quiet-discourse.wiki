@@ -2,7 +2,9 @@
     * Is Jinrui being the graphic background a good idea?
     * How should we format the text/"Discussion" segment of the frontpage?
 * **Annual discussion** event: on January 10 the discussion threads, on January 17 the poll, and on January 24 the published results
-    * Decide on overall title, where to post the list, and how to present it along with the runner-ups, 3rd place, and stuff.
+    * Where to post the list, and how to present it, i.e., formatting along with the runner-ups, 3rd place, and stuff.
+        * Post's Title: ""
+        * Post's Format: ""
     * In order to deal with voting choices, have one thread up where everyone may nominate up to 3 items for every category. Then the 10 (or 5?) items with the highest count in each category will be the poll choices. (This is sort of like the replacement of that week's Nominations thread.)
         * Thread's Title: "2013: Nominations"
         * Thread's Body: ""
