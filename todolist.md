@@ -1,8 +1,10 @@
 * frontpage
     * Is Jinrui being the graphic background a good idea?
     * How should we format the text/"Discussion" segment of the frontpage?
-* **Annual Thoughts** event, which will be on January 10 or 17
+* **Annual discussion** event, which will be on January 10 or 17
     * A better title
+    * How to do voting choices
+        * On the week of discussion (i.e., week before polls), have one more thread up where everyone may nominate up to 3 items for every category. Then the 10 (or 5?) items in the highest count for each category will be the poll choices.
     * Decide on date to schedule this as the topic thread, or to have it as its own thread along with a topic thread. (likely the former is better, i.e., 3 threads/week; or maybe you can substitute it from an anime/manga thread).
     * Decide on categories to vote for in the later poll.
         * Anime of the Year
