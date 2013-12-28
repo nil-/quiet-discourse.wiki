@@ -4,7 +4,7 @@
 * **Annual discussion** event: on January 10 or 17 (the discussion one week, the voting the next week)
     * Decide on overall title, where to post the list, and how to present it along with the runner-ups, 3rd place, and stuff.
     * In order to deal with voting choices, have one thread up where everyone may nominate up to 3 items for every category. Then the 10 (or 5?) items with the highest count in each category will be the poll choices. (This is sort of like the replacement of that week's Nominations thread.)
-        * Thread's Title: ""
+        * Thread's Title: "2013: Nominations"
         * Thread's Body: ""
     * Have a discussion thread for each of the categories. (This is sort of like the replacement of that week's 3 normal discussion threads, but with more threads.)
         * Threads' Titles: "2013: Category_Here"
