@@ -6,32 +6,33 @@
     * Decide on date to schedule this as the topic thread, or to have it as its own thread along with a topic thread. (likely the former is better, i.e., 3 threads/week; or maybe you can substitute it from an anime/manga thread).
     * Decide on categories to vote for in the later poll.
         * Anime of the Year
+        * Worst Anime of the Year (maybe rephrase to something subtler/funny)
         * Components
-            * Best Story
+            * Best Story (or Plot, or Script, or Screenplay)
             * Best Cast
-            * Best Visuals (or Art, or Presentation which glops this together with Sound)
-            * Best Sound
-            * Best OP (should we have this?)
-            * Best ED (should we have this?)
-            * Best Main Character (should we have this?)
-            * Best Supporting Character (should we have this?)
-        * Genre (probably none of these because then the list of poll questions is too long, and there may not be enough titles for a genre anyways so a mediocre/only decent title may only win by process of elimination)
-            * Action
-            * Romance
-            * Comedy
-            * Drama
-            * Slice of Life
-            * Action
-            * Scifi
-            * Horror/Thriller/Mystery
-            * Fantasy
-            * ??
+            * Best Visuals (or Art, or Art/Animation Direction, or Presentation)
+            * Best Sound (or Soundtrack)
+            * Best Main Character
+            * Best Supporting Character
+            * Best OP
+            * Best ED      
         * Should we have any of these?
             * Most Underappreciated
-            * Biggest Pleasant Surprise
+            * Biggest (Pleasant) Surprise
             * Biggest Disappointment
-            * Best OVA/Movie
-            * Worst Anime of the Year (maybe rephrase to something subtler/funny)
+            * Best OVA/Movie (what about movies in theaters?, or does the list of movies mean by fansubs?)
+        * abandoned ideas  
+            * Genre (because then the list of poll questions is too long cuz if one genre is included, all of the major ones must be too? there also may not be enough titles for a genre so a mediocre/only decent title may only win by process of elimination)
+                * Action
+                * Romance
+                * Comedy
+                * Drama
+                * Slice of Life
+                * Action
+                * Scifi
+                * Horror/Thriller/Mystery
+                * Fantasy
+                * ??
 * Cataloging
     * Somehow bring more awareness of the use of the github repo's cataloging/libary benefits. Maybe include a small section about it in the Club Policies? Or should I simply let it be vaguely known through Club Comments as people get used to the club's system?
     * Club Comments: Figure out how to backup all text from the club's Club Comments monthly, and push it as one file into this github repo.
