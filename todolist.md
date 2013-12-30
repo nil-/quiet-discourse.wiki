@@ -40,6 +40,7 @@
     * Where to publish the list, and how to present it, i.e., formatting along with the runner-ups, 3rd place, and stuff.
         * Post's Title: ""
         * Post's Format: ""
+    * criteria: must have finished airing in 2013 (or what about started airing? or what about either finished airing is mostly(?) finished airing), and if ova/dvd, must have had bluray/dvd released in 2013
 * **Seasonal Discussion**: on January 3 the discussion, January 10 the poll, and January 17 the published results?
     * Should we also have seasonal discussion for this Fall? I think so. Otherwise we'll never be able to vote on anime of the season for Fall. Anime of the season events should be small/quick in that they only take up a discussion thread (replacing the topic of that week), and then be its own poll question. (maybe it should be one week before the annual discussion, i.e., January 3?). only problem is that this ruins the novelty effect when doing annual discussion every time
 * Cataloging
