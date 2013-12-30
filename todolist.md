@@ -51,3 +51,4 @@
     * Polls: Figure out how to push poll data as .csv files into this github repo.
     * Threads: Figure out how to backup all text from each one of the club's threads, and push it as one separate file into this github repo. Make sure this is retrofitted to backup all threads since the forum's existence, e.g., if an older thread is updated with a new post, this backup system should include it.
 * Parial asked how we should deal with spotlighting longer running series, because the week advance likely isn't enough.
+    * I'm thinking the best way to handle this is with an Announcements section on the frontpage, which more generally includes random announcements for the club such as any events held in the near future (seasonal discussion, yearly discussion, etc.), and including notices for longer running series.
