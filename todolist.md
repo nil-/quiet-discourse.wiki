@@ -10,7 +10,7 @@
         * Threads' Bodies: "This thread is for the discussion of Category_Here in 2013", followed by the standard prompt suggestions
     * Decide on categories.
         * Anime of the Year
-        * Worst Anime of the Year (maybe rephrase to something subtler/funny)
+        * Worst Anime of the Year
             * Best Story (or Plot, or Script)
             * Best Cast
             * Best Main Character
