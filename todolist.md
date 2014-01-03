@@ -1,7 +1,7 @@
 * frontpage
     * Is Jinrui being the graphic background a good idea?
     * How should we format the text/"Discussion" segment of the frontpage?
-* **Annual discussion** event: on January 10 the discussion, on January 17 the poll, and on January 24 the published results
+* **Annual discussion**
     * In order to deal with voting choices, have one thread up where everyone may nominate up to 3 items for every category. Then the 10 (or 5?) items with the highest count in each category will be the poll choices. (This is sort of like the replacement of that week's Nominations thread.)
         * Thread's Title: "2013: Nominations"
         * Thread's Body: "one rule about starting in 2013 vs finishing in 2013"
