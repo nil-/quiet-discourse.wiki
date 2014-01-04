@@ -1,16 +1,16 @@
-### Anime [sample layout]
+### Anime
 
 | Title | Mean Score | St. Dev. | +/-/0¹ | Sample Size | Poll Date |
 | :---- | :--------: | :------: | :----: | :---------: | :-------: |
 | [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 6.15 | 0.69 | 1/0/17 | 18 | 12/27/13 |
 
-### Manga and Light Novels [sample layout]
+### Manga and Light Novels
 
 | Title | Mean Score | St. Dev. | +/-/0¹ | Sample Size | Poll Date |
 | :---- | :--------: | :------: | :----: | :---------: | :-------: |
 | [Watashitachi no Shiawase na Jikan](http://myanimelist.net/forum/?topicid=708231) | 5.08 | 1.26 | 2/1/15 | 18 | 12/27/13 |
 
-### Topics [sample layout]
+### Topics
 
 | Title | +/-/0² | Sample Size | Poll Date |
 | :---- | :----: | :---------: | :-------: |
