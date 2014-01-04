@@ -1,48 +1,8 @@
 * frontpage
     * Is Jinrui being the graphic background a good idea?
     * How should we format the text/"Discussion" segment of the frontpage?
-* **Annual discussion**
-    * In order to deal with voting choices, have one thread up where everyone may nominate up to 3 items for every category. Then the 10 (or 5?) items with the highest count in each category will be the poll choices. (This is sort of like the replacement of that week's Nominations thread.)
-        * Thread's Title: "2013: Nominations"
-        * Thread's Body: "one rule about starting in 2013 vs finishing in 2013"
-    * Have a discussion thread for each of the categories. (This is sort of like the replacement of that week's 3 normal discussion threads, but with more threads.)
-        * Threads' Titles: "2013: Category_Here"
-        * Threads' Bodies: "This thread is for the discussion of Category_Here in 2013", followed by the standard prompt suggestions
-    * Decide on categories.
-        * Anime of the Year
-        * Worst Anime of the Year
-            * Best Story (or Plot, or Script)
-            * Best Cast
-            * Best Main Character
-            * Best Supporting Character
-            * Best Visuals (or Art, or Art/Animation Direction, or Presentation)
-            * Best Sound (or Soundtrack)
-            * Best OP
-            * Best ED      
-        * Should we have any of these?
-            * Most Underappreciated
-            * Biggest (Pleasant) Surprise
-            * Biggest Disappointment
-            * Best OVA/Movie (what about movies in theaters?, or does the list of movies mean by fansubs?)
-        * abandoned ideas  
-            * Genre (because then the list of poll questions is too long cuz if one genre is included, all of the major ones must be too? there also may not be enough titles for a genre so a mediocre/only decent title may only win by process of elimination)
-                * Action
-                * Romance
-                * Comedy
-                * Drama
-                * Slice of Life
-                * Action
-                * Scifi
-                * Horror/Thriller/Mystery
-                * Fantasy
-                * ??
-            * Other Components (e.g., screenplay)
-    * Where to publish the list, and how to present it, i.e., formatting along with the runner-ups, 3rd place, and stuff.
-        * Post's Title: ""
-        * Post's Format: ""
-    * criteria: must have finished airing in 2013 (or what about started airing? or what about either finished airing is mostly(?) finished airing), and if ova/dvd, must have had bluray/dvd released in 2013
-* **Seasonal Discussion**: on January 3 the discussion, January 10 the poll, and January 17 the published results?
-    * Should we also have seasonal discussion for this Fall? I think so. Otherwise we'll never be able to vote on anime of the season for Fall. Anime of the season events should be small/quick in that they only take up a discussion thread (replacing the topic of that week), and then be its own poll question. (maybe it should be one week before the annual discussion, i.e., January 3?). only problem is that this ruins the novelty effect when doing annual discussion every time
+* **Seasonal Discussion**
+    * Should we also have seasonal discussion for this Fall? Otherwise we'll never be able to vote on anime of the season for Fall. Anime of the season events should be small/quick in that they only take up a discussion thread (replacing the topic of that week), and then be its own poll question. (maybe it should be one week before the annual discussion, i.e., January 3?). only problem is that this ruins the novelty effect when doing annual discussion every time
 * Cataloging
     * Somehow bring more awareness of the use of the github repo's cataloging/libary benefits. Maybe include a small section about it in the Club Policies? Or should I simply let it be vaguely known through Club Comments as people get used to the club's system?
     * Club Comments: Figure out how to backup all text from the club's Club Comments monthly, and push it as one file into this github repo.
