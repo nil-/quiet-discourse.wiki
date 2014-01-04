@@ -1,6 +1,9 @@
 * frontpage
     * Is Jinrui being the graphic background a good idea?
     * How should we format the text segments of the frontpage?
+* Where to publish the list?
+    * Post's Title: "2013 Anime of the Year"
+    * Post's Format: i'm thinkin center section title, an image, list of two runner ups as captions, followed by short excerpt highlights of the discussion thread, with AOTY as last section
 * Cataloging
     * Somehow bring more awareness of the use of the github repo's cataloging/libary benefits. Maybe include a small section about it in the Club Policies? Or should I simply let it be vaguely known through Club Comments as people get used to the club's system?
     * Club Comments: Figure out how to backup all text from the club's Club Comments monthly, and push it as one file into this github repo.
