@@ -1,8 +1,6 @@
 * frontpage
     * Is Jinrui being the graphic background a good idea?
     * How should we format the text/"Discussion" segment of the frontpage?
-* **Seasonal Discussion**
-    * Should we also have seasonal discussion for this Fall? Otherwise we'll never be able to vote on anime of the season for Fall. Anime of the season events should be small/quick in that they only take up a discussion thread (replacing the topic of that week), and then be its own poll question. (maybe it should be one week before the annual discussion, i.e., January 3?). only problem is that this ruins the novelty effect when doing annual discussion every time
 * Cataloging
     * Somehow bring more awareness of the use of the github repo's cataloging/libary benefits. Maybe include a small section about it in the Club Policies? Or should I simply let it be vaguely known through Club Comments as people get used to the club's system?
     * Club Comments: Figure out how to backup all text from the club's Club Comments monthly, and push it as one file into this github repo.
@@ -11,5 +9,7 @@
         * Maybe configure my Rizon BNC to do this somehow. And where to put the log so it constantly updates, not just a monthly log here?
     * Polls: Figure out how to push poll data as .csv files into this github repo.
     * Threads: Figure out how to backup all text from each one of the club's threads, and push it as one separate file into this github repo. Make sure this is retrofitted to backup all threads since the forum's existence, e.g., if an older thread is updated with a new post, this backup system should include it.
-* Parial asked how we should deal with spotlighting longer running series, because the week advance likely isn't enough.
+* **Long running series**: Parial asked how we should deal with spotlighting longer running series, because the week advance likely isn't enough.
     * I'm thinking the best way to handle this is with an Announcements section on the frontpage, which more generally includes random announcements for the club such as any events held in the near future (seasonal discussion, yearly discussion, etc.), and including notices for longer running series.
+* **Anime of the Season** event
+    * Should we also have one for Fall? Otherwise we'll never be able to vote on anime of the season for Fall because they'll be taken up by AOTY. Anime of the season events should be small/quick in that they only take up a discussion thread (replacing the topic of that week), and then be its own poll question.
