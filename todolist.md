@@ -1,5 +1,8 @@
 * **Club reviews**
     * write mushishi specials review and allocate credit/work to people
+    * where to have the collaborations?
+         * I'm thinking instead of a secret club to have each individual review thread, have separate topics under the original club so that it looks active and club members are able to offer their own thoughts and contribute ad hoc to the reviews and get credit. This expedites the procedure, opens it up to more people, and makes it overall more fun. More live discussion through IRC and club comments too.
+         * Potential con: the more threads for collaboration, the more unwieldy the overall club forum may look with the threads all scattered about, and potentially the same without a dedicated club comments. However, the above pros do lower the chance for stagnant writings.
     * Idea: have people collaborate per season to top the best reviews for the main seasonal anime shows
 * **Anime of the Year** event: Where to publish the list?
     * Post's Title: "2013 Anime of the Year"
