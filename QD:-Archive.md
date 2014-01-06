@@ -22,6 +22,20 @@
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12/1/5 | 18 | 12/18/13 |
 | [OP/EDs](http://myanimelist.net/forum/?topicid=708179) | N/A | N/A | 12/18/13 |
 
+### Events
+| Title | Winner | Runner-up | 2nd Runner-up |
+| :---- | :----: | :-------: | :-----------: |
+| [2013: Anime of the Year](http://myanimelist.net/forum/?topicid=719575) | N/A | N/A | N/A |
+| [2013: Best Story](http://myanimelist.net/forum/?topicid=719587) | N/A | N/A | N/A |
+| [2013: Best Cast](http://myanimelist.net/forum/?topicid=719593) | N/A | N/A | N/A |
+| [2013: Best Main Character](http://myanimelist.net/forum/?topicid=719605) | N/A | N/A | N/A |
+| [2013: Best Supporting Character](http://myanimelist.net/forum/?topicid=719609) | N/A | N/A | N/A |
+| [2013: Best Visuals](http://myanimelist.net/forum/?topicid=719577) | N/A | N/A | N/A |
+| [2013: Best Sound](http://myanimelist.net/forum/?topicid=719599) | N/A | N/A | N/A |
+| [2013: Worst Anime of the Year](http://myanimelist.net/forum/?topicid=719585) | N/A | N/A | N/A |
+| [2013: Biggest Pleasant Surprise](http://myanimelist.net/forum/?topicid=719615) | N/A | N/A | N/A |
+| [2013: Biggest Disappointment](http://myanimelist.net/forum/?topicid=719623) | N/A | N/A | N/A |
+
 [1] The **+/-/0** column is the ratio count signifying how the discussion has influenced members' opinion of the work, in order of increased opinion / decreased opinion / no change.
 
 [2] The **+/-/0** column is the ratio count signifying what members think of the discussion, in order of insightful / not insightful / no opinion.
