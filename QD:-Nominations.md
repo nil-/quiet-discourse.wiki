@@ -36,7 +36,7 @@
 | Aku no Hana | 5 |
 | Berserk | 2 |
 | BLAME! | 1 |
-| Eyeshield 21 | 2 |
+| Eyeshield 21 | 3 |
 | Hitsuji no Uta | 1 |
 | Marie no Kanaderu Ongaku | 1 |
 | Mushishi | 1 |
