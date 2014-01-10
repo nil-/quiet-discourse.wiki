@@ -27,7 +27,7 @@
 | Suzumiya Haruhi no Yuuutsu | 1 |
 | Tengen Toppa Gurren Lagann | 1 |
 | Texhnolyze | 1 |
-| Tokyo Godfathers | 5 |
+| Tokyo Godfathers | 6 |
 | Top wo Nerae! Gunbuster! | 1 |
 
 ### Manga and Light Novels
