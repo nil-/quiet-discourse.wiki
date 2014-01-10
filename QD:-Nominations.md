@@ -27,13 +27,11 @@
 | Suzumiya Haruhi no Yuuutsu | 1 |
 | Tengen Toppa Gurren Lagann | 1 |
 | Texhnolyze | 1 |
-| Tokyo Godfathers | 6 |
 | Top wo Nerae! Gunbuster! | 1 |
 
 ### Manga and Light Novels
 | Title | Count |
 | :---- | :---: |
-| Aku no Hana | 5 |
 | Berserk | 2 |
 | BLAME! | 1 |
 | Eyeshield 21 | 3 |
@@ -60,7 +58,6 @@
 | [Are cats and dogs moe? And is moe a distillation of pet-like qualities?](http://myanimelist.net/forum/?topicid=719549#msg27599459) | 1 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
-| [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=708153#msg27061661) | 7 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Directorial Influence When Adapting Works | 3 |
 | [Hyping Anime](http://myanimelist.net/forum/?topicid=714121#msg27284291) | 1 |
