@@ -1,5 +1,4 @@
 * **Club reviews**
-    * write mushishi specials review and allocate credit/work to people\
     * post a more official thread about the procedure (how to join (make it so that its easy to hop on/off, i.e., low commitment))
          * "members are free to donate reviews, free to choose whether to collaborate or write alone, but encouraged to have them edited piratepad-style by other members"
     * where to have the collaborations?
