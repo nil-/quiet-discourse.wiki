@@ -32,7 +32,7 @@
 | Tengen Toppa Gurren Lagann | 1 |
 | Texhnolyze | 1 |
 | Top wo Nerae! Gunbuster! | 1 |
-| Uchuu Senkai Yamato 2199 | 2 |
+| Uchuu Senkan Yamato 2199 | 2 |
 
 ### Manga and Light Novels
 | Title | Count |
