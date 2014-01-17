@@ -62,7 +62,7 @@
 ### Topics
 | Title¹ | Count |
 | :----- | :---: |
-| Anime and originality | 1 |
+| Anime and Originality | 1 |
 | [Are cats and dogs moe? And is moe a distillation of pet-like qualities?](http://myanimelist.net/forum/?topicid=719549#msg27599459) | 3 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 2 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
