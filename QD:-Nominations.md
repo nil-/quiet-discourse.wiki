@@ -79,10 +79,10 @@
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
 | [The Decline of Anime](http://myanimelist.net/forum/?topicid=714121#msg27358139) | 2 |
-| [The importance of visuals/audio over script/story] | 1 |
+| The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
 | The length of anime series | 1 |
 | [THE VAGUENESS OF SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=714121#msg27274043) | 3 |
-| [Why are people interested in discussing about how much otaku like (or dislike) sex?] | 2 |
+| Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
 
 [1] Any topic nomination with additional information—that is, a short description or a full prompt—has a link directing to it.
