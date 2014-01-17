@@ -14,7 +14,6 @@
 | Jojo's Bizarre Adventure (2012) | 2 |
 | Kaiba | 1 |
 | Koi Kaze | 1 |
-| Kino no Tabi | 5 |
 | Koushoku Ichidai Otoko | 1 |
 | Kuuchuu Buranko | 1 |
 | Koushoku Ichidai Otoko | 1 |
@@ -49,7 +48,6 @@
 | Mushishi | 1 |
 | Nonnonba to Ore | 4 |
 | not simple | 1 |
-| Oyasumi Punpun | 6 |
 | Ritz | 2 |
 | Shin Angyo Onshi | 2 |
 | Solanin | 1 |
@@ -65,7 +63,6 @@
 | Title¹ | Count |
 | :----- | :---: |
 | Anime and originality | 1 |
-| [Are Some Genres Inherently Bad?](http://myanimelist.net/forum/?topicid=714121#msg27356215) | 6 |
 | [Are cats and dogs moe? And is moe a distillation of pet-like qualities?](http://myanimelist.net/forum/?topicid=719549#msg27599459) | 3 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 2 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
