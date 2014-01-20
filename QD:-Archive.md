@@ -2,17 +2,17 @@
 
 | Title | # Replies | # Unique Contributors | Word Count | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
-| [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | N/A | N/A | 12/18/13 |
+| [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 6 | N/A | 12/18/13 |
 | [Nichijou](http://myanimelist.net/forum/?topicid=714123) | N/A | N/A | N/A | 12/27/13 |
-| [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | N/A | N/A | 12/18/13 |
+| [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | N/A | 12/18/13 |
 
 ### Manga and Light Novels
 
 | Title | # Replies | # Unique Contributors | Word Count | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
 | [Nijigahara Holograph](http://myanimelist.net/forum/?topicid=714125) | N/A | N/A | N/A | 12/27/13 |
-| [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | N/A | N/A | 12/18/13 |
-| [Watashitachi no Shiawase na Jikan](http://myanimelist.net/forum/?topicid=708231) | 7 | N/A | N/A | 12/18/13 |
+| [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | 3 | N/A | 12/18/13 |
+| [Watashitachi no Shiawase na Jikan](http://myanimelist.net/forum/?topicid=708231) | 7 | 7 | N/A | 12/18/13 |
 
 ### Topics
 
