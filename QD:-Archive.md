@@ -1,6 +1,6 @@
 ### Anime
 
-| Title | # Replies | # Unique Contributors | Word Count | Thread Date |
+| Title | # Replies | # Contributors | Word Count | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
 | [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 6 | N/A | 12/18/13 |
 | [Nichijou](http://myanimelist.net/forum/?topicid=714123) | N/A | N/A | N/A | 12/27/13 |
@@ -8,7 +8,7 @@
 
 ### Manga and Light Novels
 
-| Title | # Replies | # Unique Contributors | Word Count | Thread Date |
+| Title | # Replies | # Contributors | Word Count | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
 | [Nijigahara Holograph](http://myanimelist.net/forum/?topicid=714125) | N/A | N/A | N/A | 12/27/13 |
 | [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | 3 | N/A | 12/18/13 |
@@ -16,7 +16,7 @@
 
 ### Topics
 
-| Title | # Replies | # Unique Contributors | Word Count | Thread Date |
+| Title | # Replies | # Contributors | Word Count | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
 | [CGI](http://myanimelist.net/forum/?topicid=714127) | N/A | N/A | N/A | 12/27/13 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | N/A | 12/18/13 |
