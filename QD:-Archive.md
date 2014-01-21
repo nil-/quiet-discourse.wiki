@@ -1,6 +1,6 @@
 ### Anime
 
-| Title | # Replies | # Contributors | Word Count | Thread Date |
+| Title | # Replies | # Contributors | Word Count¹ | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
 | [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 6 | N/A | 12/18/13 |
 | [Nichijou](http://myanimelist.net/forum/?topicid=714123) | 6 | 6 | N/A | 12/27/13 |
@@ -8,7 +8,7 @@
 
 ### Manga and Light Novels
 
-| Title | # Replies | # Contributors | Word Count | Thread Date |
+| Title | # Replies | # Contributors | Word Count¹ | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
 | [Nijigahara Holograph](http://myanimelist.net/forum/?topicid=714125) | 3 | 3 | N/A | 12/27/13 |
 | [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | 3 | N/A | 12/18/13 |
@@ -16,7 +16,7 @@
 
 ### Topics
 
-| Title | # Replies | # Contributors | Word Count | Thread Date |
+| Title | # Replies | # Contributors | Word Count¹ | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
 | [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | N/A | 12/27/13 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | N/A | 12/18/13 |
@@ -35,3 +35,5 @@
 | [2013: Worst Anime of the Year](http://myanimelist.net/forum/?topicid=719585) | N/A | N/A | N/A |
 | [2013: Biggest Pleasant Surprise](http://myanimelist.net/forum/?topicid=719615) | N/A | N/A | N/A |
 | [2013: Biggest Disappointment](http://myanimelist.net/forum/?topicid=719623) | N/A | N/A | N/A |
+
+[1] The **Word Count** column is the total word count of all replies, not considering any number of words in the original post.
