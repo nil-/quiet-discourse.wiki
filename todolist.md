@@ -1,3 +1,7 @@
+* frontpage
+    * prplprpl making the graphic
+    * How should we format the text segments of the frontpage?
+* admissions: reword the Denied and Denied without PM formula responses
 * **Anime of the Year** event: Where to publish the list?
     * Post's Title: "2013 Anime of the Year"
     * Post's Format: i'm thinkin center section title, an image, list of two runner ups as captions, followed by short excerpt highlights of the discussion thread, with AOTY as last section
@@ -16,6 +20,3 @@
         * Maybe configure my Rizon BNC to do this somehow. And where to put the log so it constantly updates, not just a monthly log here?
     * Polls: Figure out how to push poll data as .csv files into this github repo.
     * Threads: Figure out how to backup all text from each one of the club's threads, and push it as one separate file into this github repo. Make sure this is retrofitted to backup all threads since the forum's existence, e.g., if an older thread is updated with a new post, this backup system should include it.
-* frontpage
-    * Is Jinrui being the graphic background a good idea?
-    * How should we format the text segments of the frontpage?
