@@ -2,7 +2,7 @@
     * prplprpl making the graphic
     * How should we format the text segments of the frontpage?
 * admissions: reword the Denied and Denied without PM formula responses
-* **Anime of the Year** event: Where to publish the list?
+* **Anime of the Year** event: Where to publish the list? Just in club comments?
     * Post's Title: "2013 Anime of the Year"
     * Post's Format: i'm thinkin center section title, an image, list of two runner ups as captions, followed by short excerpt highlights of the discussion thread, with AOTY as last section
 * official mumble server for group voice chat
