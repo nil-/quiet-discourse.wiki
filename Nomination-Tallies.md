@@ -2,22 +2,27 @@
 | Title | Count |
 | :---- | :---: |
 | Anne no Nikki | 3 |
+| Aoki Honoo | 1 |
 | Area 88 | 1 |
 | Aria the Origination | 1 |
-| Aru Tabibito no Nikki | 1 |
+| Aru Tabibito no Nikki | 2 |
 | Code Geass: Hangyaku no Lelouch R2 | 1 |
 | Bokurano | 1 |
+| Dareka no Manazashi | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
-| Gatchaman Crowds | 2 |
+| Gatchaman Crowds | 5 |
 | FLCL | 1 |
+| Fuujin Monogatari | 1 |
+| Hana Yori Dango | 1 |
 | Haibane Renmei | 3 |
+| Hyouka | 1 |
 | Jojo's Bizarre Adventure (2012) | 2 |
 | Kaiba | 1 |
 | Koi Kaze | 1 |
 | Koushoku Ichidai Otoko | 1 |
 | Kuuchuu Buranko | 1 |
 | Koushoku Ichidai Otoko | 1 |
-| Maria-sama ga Miteru 3rd | 5 |
+| Maria-sama ga Miteru 3rd | 7 |
 | Mawaru Penguindrum | 2 |
 | Mimi wo Sumaseba | 2 |
 | Mushishi | 3 |
@@ -31,50 +36,61 @@
 | Suzumiya Haruhi no Yuuutsu | 1 |
 | Tengen Toppa Gurren Lagann | 1 |
 | Texhnolyze | 1 |
+| To LOVE-Ru Darkness | 1 |
 | Top wo Nerae! Gunbuster! | 1 |
-| Uchuu Senkan Yamato 2199 | 2 |
+| Uchuu Senkan Yamato | 2 |
+| Uchuu Senkan Yamato 2199 | 3 |
 
 ### Manga and Light Novels
 | Title | Count |
 | :---- | :---: |
 | 7 Billion Needles | 1 |
+| Becchin to Mandala | 1 |
 | Berserk | 2 |
 | BLAME! | 1 |
-| Eyeshield 21 | 3 |
-| Gogo Monster | 1 |
+| Eyeshield 21 | 5 |
+| Gogo Monster | 2 |
+| Hana Yori Dango | 1 |
 | Hitsuji no Uta | 1 |
 | Hotel | 1 |
+| I Am a Piano | 1 |
+| Itou Junji no Neko Nikki: Yon & Mu | 1 |
 | Marie no Kanaderu Ongaku | 1 |
 | Mushishi | 1 |
-| Nonnonba to Ore | 4 |
+| Nonnonba to Ore | 5 |
 | not simple | 1 |
 | Ritz | 2 |
 | Shin Angyo Onshi | 2 |
 | Solanin | 1 |
 | Sora no Otoshimono | 1 |
-| Sunny (Taiyou Matsumoto) | 4 |
+| Sunny (Taiyou Matsumoto) | 5 |
 | Suzumiya Haruhi | 3 |
-| Uzumaki | 1 |
+| To LOVE-Ru Darkness | 1 |
+| Uzumaki | 4 |
 | Vinland Saga | 1 |
 | Yokohama Kaidashi Kikou | 1 |
-| Zaregoto | 1 |
+| Zaregoto | 2 |
 
 ### Topics
 | Title¹ | Count |
 | :----- | :---: |
-| Anime and Originality | 1 |
-| [Are cats and dogs moe? And is moe a distillation of pet-like qualities?](http://myanimelist.net/forum/?topicid=719549#msg27599459) | 3 |
-| [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 2 |
+| Anime and Originality | 2 |
+| [Are cats and dogs moe? And is moe a distillation of pet-like qualities?](http://myanimelist.net/forum/?topicid=719549#msg27599459) | 4 |
+| Are pacing issues more critical for anime than manga? | 1 |
+| [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 3 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
-| Directorial Influence When Adapting Works | 3 |
+| Directorial Influence When Adapting Works | 6 |
 | [Hyping Anime](http://myanimelist.net/forum/?topicid=714121#msg27284291) | 1 |
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=708153#msg27061445) | 3 |
 | [Non-Sexual Fanservice](http://myanimelist.net/forum/?topicid=708153#msg27061843) | 6 |
-| OVERANALYZING WORKS | 3 |
+| OVERANALYZING WORKS | 4 |
+| Perfect Characters Make The Anime Unlikable | 1 |
+| Self Insertion | 3 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
+| [Timeskips](http://myanimelist.net/forum/?topicid=732047#msg27880285) | 1 |
 | [The Decline of Anime](http://myanimelist.net/forum/?topicid=714121#msg27358139) | 2 |
 | The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
