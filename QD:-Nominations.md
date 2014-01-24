@@ -82,4 +82,4 @@
 | [THE VAGUENESS OF SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=714121#msg27274043) | 3 |
 | Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
 
-[1] Any topic nomination with additional information—that is, a short description or a full prompt—has a link directing to it.
+[1] Any topic proposal with additional information—that is, a short description or a full prompt—has a link directing to it.
