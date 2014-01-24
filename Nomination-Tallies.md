@@ -11,7 +11,7 @@
 | Dareka no Manazashi | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
 | Gatchaman Crowds | 5 |
-| FLCL | 1 |
+| FLCL | 2 |
 | Fuujin Monogatari | 1 |
 | Hana Yori Dango | 1 |
 | Haibane Renmei | 3 |
@@ -19,9 +19,8 @@
 | Jojo's Bizarre Adventure (2012) | 2 |
 | Kaiba | 1 |
 | Koi Kaze | 1 |
-| Koushoku Ichidai Otoko | 1 |
+| Koushoku Ichidai Otoko | 2 |
 | Kuuchuu Buranko | 1 |
-| Koushoku Ichidai Otoko | 1 |
 | Maria-sama ga Miteru 3rd | 7 |
 | Mawaru Penguindrum | 2 |
 | Mimi wo Sumaseba | 2 |
@@ -31,6 +30,7 @@
 | Perfect Blue | 1 |
 | Sayonara Zetsubou Sensei | 1 |
 | Sen to Chihiro no Kamikakushi | 1 |
+| Serial Experiments Lain | 1 |
 | Shigurui | 1 |
 | Sora no Otoshimono | 1 |
 | Suzumiya Haruhi no Yuuutsu | 1 |
@@ -59,7 +59,7 @@
 | Mushishi | 1 |
 | Nonnonba to Ore | 5 |
 | not simple | 1 |
-| Ritz | 2 |
+| Ritz | 1 |
 | Shin Angyo Onshi | 2 |
 | Solanin | 1 |
 | Sora no Otoshimono | 1 |
@@ -69,7 +69,7 @@
 | Uzumaki | 4 |
 | Vinland Saga | 1 |
 | Yokohama Kaidashi Kikou | 1 |
-| Zaregoto | 2 |
+| Zaregoto | 1 |
 
 ### Topics
 | Title¹ | Count |
@@ -84,7 +84,7 @@
 | Directorial Influence When Adapting Works | 6 |
 | [Hyping Anime](http://myanimelist.net/forum/?topicid=714121#msg27284291) | 1 |
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=708153#msg27061445) | 3 |
-| [Non-Sexual Fanservice](http://myanimelist.net/forum/?topicid=708153#msg27061843) | 6 |
+| [Non-Sexual Fanservice](http://myanimelist.net/forum/?topicid=708153#msg27061843) | 7 |
 | OVERANALYZING WORKS | 4 |
 | Perfect Characters Make The Anime Unlikable | 1 |
 | Self Insertion | 3 |
@@ -96,6 +96,6 @@
 | the rise of anime | 1 |
 | The length of anime series | 1 |
 | [THE VAGUENESS OF SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=714121#msg27274043) | 3 |
-| Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
+| Why are people interested in discussing about how much otaku like (or dislike) sex? | 1 |
 
 [1] Any topic proposal with additional information—that is, a short description or a full prompt—has a link directing to it.
