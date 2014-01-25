@@ -1,6 +1,6 @@
 >Table of Contents
 >* [Anime](#anime)  
->* [Manga and Light Novels](#manga and light novels)
+>* [Manga and Light Novels](#manga-and-light-novels)
 >* [Topics](#topics)  
 
 ### Anime
