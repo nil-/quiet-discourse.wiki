@@ -5,13 +5,13 @@
 | [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 7 | N/A | 12/18/13 |
 | [Nichijou](http://myanimelist.net/forum/?topicid=714123) | 6 | 6 | N/A | 12/27/13 |
 | [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | N/A | 12/18/13 |
-| [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 3 | N/A | 1/10/13 |
+| [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 3 | N/A | 1/10/14 |
 
 ### Manga and Light Novels
 
 | Title | # Replies | # Contributors | Word Count¹ | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
-| [Aku no Hana](http://myanimelist.net/forum/?topicid=725995) | 7 | 6 | N/A | 1/10/13 |
+| [Aku no Hana](http://myanimelist.net/forum/?topicid=725995) | 7 | 6 | N/A | 1/10/14 |
 | [Nijigahara Holograph](http://myanimelist.net/forum/?topicid=714125) | 3 | 3 | N/A | 12/27/13 |
 | [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | 3 | N/A | 12/18/13 |
 | [Watashitachi no Shiawase na Jikan](http://myanimelist.net/forum/?topicid=708231) | 7 | 7 | N/A | 12/18/13 |
@@ -21,7 +21,7 @@
 | Title | # Replies | # Contributors | Word Count¹ | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
 | [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | N/A | 12/27/13 |
-| [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | N/A | 1/10/13 |
+| [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | N/A | 1/10/14 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | N/A | 12/18/13 |
 | [OP/EDs](http://myanimelist.net/forum/?topicid=708179) | 13 | 13 | N/A | 12/18/13 |
 
