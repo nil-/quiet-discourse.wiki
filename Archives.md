@@ -5,7 +5,7 @@
 | [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 7 | N/A | 12/18/13 |
 | [Nichijou](http://myanimelist.net/forum/?topicid=714123) | 6 | 6 | N/A | 12/27/13 |
 | [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | N/A | 12/18/13 |
-| [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 3 | N/A | 1/10/14 |
+| [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 7 | N/A | 1/10/14 |
 
 ### Manga and Light Novels
 
