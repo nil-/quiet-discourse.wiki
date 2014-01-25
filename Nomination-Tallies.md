@@ -1,6 +1,6 @@
 >Table of Contents
 >* [Anime](#anime)  
->* [Manga and Light Novels](#manga-and-light-novels)
+>* [Manga & Light Novels](#manga-&-light-novels)
 >* [Topics](#topics)  
 
 ### Anime
@@ -45,7 +45,7 @@
 | Uchuu Senkan Yamato | 2 |
 | Uchuu Senkan Yamato 2199 | 3 |
 
-### Manga and Light Novels
+### Manga & Light Novels
 | Title | Count |
 | :---- | :---: |
 | 7 Billion Needles | 1 |
