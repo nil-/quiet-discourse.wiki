@@ -21,7 +21,6 @@
 | Koi Kaze | 1 |
 | Koushoku Ichidai Otoko | 2 |
 | Kuuchuu Buranko | 1 |
-| Maria-sama ga Miteru 3rd | 7 |
 | Mawaru Penguindrum | 2 |
 | Mimi wo Sumaseba | 2 |
 | Mushishi | 3 |
@@ -63,7 +62,6 @@
 | Shin Angyo Onshi | 2 |
 | Solanin | 1 |
 | Sora no Otoshimono | 1 |
-| Sunny (Taiyou Matsumoto) | 5 |
 | Suzumiya Haruhi | 3 |
 | To LOVE-Ru Darkness | 1 |
 | Uzumaki | 4 |
@@ -84,7 +82,6 @@
 | Directorial Influence When Adapting Works | 6 |
 | [Hyping Anime](http://myanimelist.net/forum/?topicid=714121#msg27284291) | 1 |
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=708153#msg27061445) | 3 |
-| [Non-Sexual Fanservice](http://myanimelist.net/forum/?topicid=708153#msg27061843) | 7 |
 | OVERANALYZING WORKS | 4 |
 | Perfect Characters Make The Anime Unlikable | 1 |
 | Self Insertion | 3 |
