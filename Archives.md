@@ -7,7 +7,7 @@
 | [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | N/A | 12/18/13 |
 | [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 7 | N/A | 1/10/14 |
 
-### Manga and Light Novels
+### Manga & Light Novels
 
 | Title | # Replies | # Contributors | Word Count¹ | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
