@@ -88,8 +88,8 @@
 | [Hyping Anime](http://myanimelist.net/forum/?topicid=714121#msg27284291) | 1 |
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=708153#msg27061445) | 3 |
 | OVERANALYZING WORKS | 4 |
-| Perfect Characters Make The Anime Unlikable | 1 |
-| Self Insertion | 3 |
+| Perfect characters make the anime unlikable | 1 |
+| [Self-insertion](http://myanimelist.net/forum/?topicid=732047#msg27850953) | 3 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
 | [Timeskips](http://myanimelist.net/forum/?topicid=732047#msg27880285) | 1 |
