@@ -90,7 +90,7 @@
 | Title¹ | Count |
 | :----- | :---: |
 | Anime and Originality | 2 |
-| Anime in Western Culture - What would it take for a truly mainstream anime title to surface in the West? Alternatively, discuss why anime is a niche market in Western culture. | 1 |
+| [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
 | Approaching anime that is not narrative-driven | 1 |
 | [Are cats and dogs moe? And is moe a distillation of pet-like qualities?](http://myanimelist.net/forum/?topicid=719549#msg27599459) | 4 |
 | Are pacing issues more critical for anime than manga? | 3 |
