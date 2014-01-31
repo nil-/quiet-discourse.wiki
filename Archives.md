@@ -2,6 +2,7 @@
 
 | Title | # Replies | # Contributors | Word Count¹ | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
+| [Kino no Tabi: The Beautiful World ](http://myanimelist.net/forum/?topicid=732063) | 13 | 8 | N/A | 1/17/14 |
 | [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 7 | N/A | 12/18/13 |
 | [Nichijou](http://myanimelist.net/forum/?topicid=714123) | 6 | 6 | N/A | 12/27/13 |
 | [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | N/A | 12/18/13 |
@@ -14,12 +15,14 @@
 | [Aku no Hana](http://myanimelist.net/forum/?topicid=725995) | 7 | 6 | N/A | 1/10/14 |
 | [Nijigahara Holograph](http://myanimelist.net/forum/?topicid=714125) | 3 | 3 | N/A | 12/27/13 |
 | [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | 3 | N/A | 12/18/13 |
+| [Oyasumi Punpun](http://myanimelist.net/forum/?topicid=732057) | 2 | 2 | N/A | 1/17/14 |
 | [Watashitachi no Shiawase na Jikan](http://myanimelist.net/forum/?topicid=708231) | 7 | 7 | N/A | 12/18/13 |
 
 ### Topics
 
 | Title | # Replies | # Contributors | Word Count¹ | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
+| [Are Some Genres Inherently Bad](http://myanimelist.net/forum/?topicid=732055) | 28 | 17 | N/A | 1/17/14 |
 | [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | N/A | 12/27/13 |
 | [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | N/A | 1/10/14 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | N/A | 12/18/13 |
@@ -28,15 +31,15 @@
 ### Events
 | Title | Winner | Runner-up | 2nd Runner-up |
 | :---- | :----: | :-------: | :-----------: |
-| [2013: Anime of the Year](http://myanimelist.net/forum/?topicid=719575) | N/A | N/A | N/A |
-| [2013: Best Story](http://myanimelist.net/forum/?topicid=719587) | N/A | N/A | N/A |
-| [2013: Best Cast](http://myanimelist.net/forum/?topicid=719593) | N/A | N/A | N/A |
-| [2013: Best Main Character](http://myanimelist.net/forum/?topicid=719605) | N/A | N/A | N/A |
-| [2013: Best Supporting Character](http://myanimelist.net/forum/?topicid=719609) | N/A | N/A | N/A |
-| [2013: Best Visuals](http://myanimelist.net/forum/?topicid=719577) | N/A | N/A | N/A |
-| [2013: Best Sound](http://myanimelist.net/forum/?topicid=719599) | N/A | N/A | N/A |
-| [2013: Worst Anime of the Year](http://myanimelist.net/forum/?topicid=719585) | N/A | N/A | N/A |
-| [2013: Biggest Pleasant Surprise](http://myanimelist.net/forum/?topicid=719615) | N/A | N/A | N/A |
-| [2013: Biggest Disappointment](http://myanimelist.net/forum/?topicid=719623) | N/A | N/A | N/A |
+| [2013: Anime of the Year](http://myanimelist.net/forum/?topicid=719575) | Kyousou Giga (TV) | Uchouten Kazoku | Monogatari Series: Second Season |
+| [2013: Best Story](http://myanimelist.net/forum/?topicid=719587) | Uchouten Kazoku | *Tie:* Kyousou Giga (TV), Monogatari Series: Second Season, White Album 2 | - |
+| [2013: Best Cast](http://myanimelist.net/forum/?topicid=719593) | Uchouten Kazoku | Monogatari Series: Second Season | Kyousou Giga (TV) |
+| [2013: Best Main Character](http://myanimelist.net/forum/?topicid=719605) | Yasaburou Shimogamo (Uchouten Kazoku) | *Tie:* Hachiman Hikigaya (Yahari), Koto (Kyousou Giga (TV)) | - |
+| [2013: Best Supporting Character](http://myanimelist.net/forum/?topicid=719609) | Deishu Kaiki (Monogatari Series: Second Season) | Johnny Bepp (Aikatasu) | Mako Mankanshoku (Kill la Kill) |
+| [2013: Best Visuals](http://myanimelist.net/forum/?topicid=719577) | Kyousou Giga (TV) | Kotonoha no Niwa | Monogatari Series: Second Season |
+| [2013: Best Sound](http://myanimelist.net/forum/?topicid=719599) | Gatchaman Crowds | Aku no Hana | *Tie:* Kill la Kill, Kyousou Giga (TV), Non Non Biyori |
+| [2013: Worst Anime of the Year](http://myanimelist.net/forum/?topicid=719585) | Coppelion | *Tie:* Devil Survivor 2: The Animation, Kotoura-san | - |
+| [2013: Biggest Pleasant Surprise](http://myanimelist.net/forum/?topicid=719615) | Non Non Biyori | Kyousou Giga (TV) | Uchouten Kazoku |
+| [2013: Biggest Disappointment](http://myanimelist.net/forum/?topicid=719623) | *Tie:* Kyoukai no Kanata, Suisei no Gargantia | - | *Tie:* Coppelion, DokiDoki! Precure |
 
 [1] The **Word Count** column is the total word count of all replies, not considering any number of words in the original post.
