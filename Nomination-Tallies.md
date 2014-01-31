@@ -30,7 +30,6 @@
 | Kuuchuu Buranko | 1 |
 | Mahou Shoujo Madoka★Magica | 1 |
 | Mawaru Penguindrum | 2 |
-| Mimi wo Sumaseba | 6 |
 | Mushishi | 5 |
 | Mobile Police Patlabor 2: The Movie | 1 |
 | NHK ni Youkoso! | 1 |
@@ -70,7 +69,6 @@
 | Marie no Kanaderu Ongaku | 1 |
 | Mushishi | 1 |
 | Neon Genesis Evangelion | 1 |
-| Nonnonba to Ore | 6 |
 | not simple | 1 |
 | Ritz | 1 |
 | Shin Angyo Onshi | 2 |
@@ -103,7 +101,6 @@
 | Does an anime need strong characters in order to stand out? | 1 |
 | [Hyping Anime](http://myanimelist.net/forum/?topicid=714121#msg27284291) | 1 |
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=708153#msg27061445) | 3 |
-| OVERANALYZING WORKS | 6 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 2 |
 | [Plot Holes](http://myanimelist.net/forum/?topicid=741459#msg27962683) | 1 |
