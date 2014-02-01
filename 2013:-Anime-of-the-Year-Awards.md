@@ -25,7 +25,7 @@
 ## [best supporting character](http://myanimelist.net/forum/?topicid=719609)
 ![](http://nilblogs.files.wordpress.com/2014/01/commie-monogatari-series-second-season-18-143c672f-mkv_000401_01-31-14.jpg)
 * **Winner**: Deishu Kaiki (Monogatari Series: Second Season)
-* **Runner-up**: Johnny Bepp (Aikatasu)
+* **Runner-up**: Johnny Bepp (Aikatsu!)
 * **2nd Runner-up**: Mako Mankanshoku (Kill la Kill)
 
 ## [best visuals](http://myanimelist.net/forum/?topicid=719577)
