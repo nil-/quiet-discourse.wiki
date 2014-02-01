@@ -35,7 +35,7 @@
 | [2013: Best Story](http://myanimelist.net/forum/?topicid=719587) | Uchouten Kazoku | *Tie:* Kyousou Giga (TV), Monogatari Series: Second Season, White Album 2 | - |
 | [2013: Best Cast](http://myanimelist.net/forum/?topicid=719593) | Uchouten Kazoku | Monogatari Series: Second Season | Kyousou Giga (TV) |
 | [2013: Best Main Character](http://myanimelist.net/forum/?topicid=719605) | Yasaburou Shimogamo (Uchouten Kazoku) | *Tie:* Hachiman Hikigaya (Yahari), Koto (Kyousou Giga (TV)) | - |
-| [2013: Best Supporting Character](http://myanimelist.net/forum/?topicid=719609) | Deishu Kaiki (Monogatari Series: Second Season) | Johnny Bepp (Aikatasu) | Mako Mankanshoku (Kill la Kill) |
+| [2013: Best Supporting Character](http://myanimelist.net/forum/?topicid=719609) | Deishu Kaiki (Monogatari Series: Second Season) | Johnny Bepp (Aikatsu!) | Mako Mankanshoku (Kill la Kill) |
 | [2013: Best Visuals](http://myanimelist.net/forum/?topicid=719577) | Kyousou Giga (TV) | Kotonoha no Niwa | Monogatari Series: Second Season |
 | [2013: Best Sound](http://myanimelist.net/forum/?topicid=719599) | Gatchaman Crowds | Aku no Hana | *Tie:* Kill la Kill, Kyousou Giga (TV), Non Non Biyori |
 | [2013: Worst Anime of the Year](http://myanimelist.net/forum/?topicid=719585) | Coppelion | *Tie:* Devil Survivor 2: The Animation, Kotoura-san | - |
