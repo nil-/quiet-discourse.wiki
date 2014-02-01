@@ -19,7 +19,7 @@
 ## [best main character](http://myanimelist.net/forum/?topicid=719605)
 ![](http://nilblogs.files.wordpress.com/2014/01/horriblesubs-uchouten-kazoku-13-720p-mkv-part_001759_01-31-14.jpg)
 * **Winner**: Yasaburou Shimogamo (Uchouten Kazoku)
-* **Runner-up**: *Tie*: Hachiman Hikigaya (Yahari), Koto (Kyousou Giga (TV))
+* **Runner-up**: *Tie*: Hachiman Hikigaya (Yahari Ore no Seishun Love Comedy wa Machigatteiru.), Koto (Kyousou Giga (TV))
 * **2nd Runner-up**: -
 
 ## [best supporting character](http://myanimelist.net/forum/?topicid=719609)
