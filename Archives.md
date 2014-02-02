@@ -22,7 +22,7 @@
 
 | Title | # Replies | # Contributors | Word Count¹ | Thread Date |
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
-| [Are Some Genres Inherently Bad](http://myanimelist.net/forum/?topicid=732055) | 28 | 17 | N/A | 1/17/14 |
+| [Are Some Genres Inherently Bad?](http://myanimelist.net/forum/?topicid=732055) | 28 | 17 | N/A | 1/17/14 |
 | [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | N/A | 12/27/13 |
 | [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | N/A | 1/10/14 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | N/A | 12/18/13 |
