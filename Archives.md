@@ -4,7 +4,7 @@
 | :---- | :-------: | :-------------------: | :--------: | :---------: |
 | [Kino no Tabi: The Beautiful World ](http://myanimelist.net/forum/?topicid=732063) | 13 | 8 | N/A | 1/17/14 |
 | [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 7 | N/A | 12/18/13 |
-| [Maria-sama ga Miteru 3rd](http://myanimelist.net/forum/?topicid=741619) | 3 | 2 | 1/24/13 |
+| [Maria-sama ga Miteru 3rd](http://myanimelist.net/forum/?topicid=741619) | 3 | 2 | N/A | 1/24/13 |
 | [Nichijou](http://myanimelist.net/forum/?topicid=714123) | 6 | 6 | N/A | 12/27/13 |
 | [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | N/A | 12/18/13 |
 | [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 7 | N/A | 1/10/14 |
