@@ -12,7 +12,6 @@
 | Area 88 | 1 |
 | Aria the Origination | 1 |
 | Aru Tabibito no Nikki | 2 |
-| Baccano! | 7 |
 | Black Lagoon | 1 |
 | Code Geass: Hangyaku no Lelouch R2 | 2 |
 | Bokurano | 1 |
@@ -60,7 +59,6 @@
 | Becchin to Mandala | 3 |
 | Berserk | 3 |
 | BLAME! | 1 |
-| Eyeshield 21 | 7 |
 | Gogo Monster | 5 |
 | Hana Yori Dango | 1 |
 | Hitsuji no Uta | 1 |
@@ -84,7 +82,6 @@
 | Taiyou no Uta | 1 |
 | The World God Only Knows | 1 |
 | To LOVE-Ru Darkness | 1 |
-| Uzumaki | 6 |
 | Vinland Saga | 1 |
 | Yokohama Kaidashi Kikou | 2 |
 | Zaregoto | 1 |
@@ -96,7 +93,6 @@
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
 | Approaching anime that is not narrative-driven | 1 |
 | [Are cats and dogs moe? And is moe a distillation of pet-like qualities?](http://myanimelist.net/forum/?topicid=719549#msg27599459) | 4 |
-| Are pacing issues more critical for anime than manga? | 6 |
 | [Are the three great shounen worth the hype?](http://myanimelist.net/forum/?topicid=768457#msg28130673) | 3 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 3 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
