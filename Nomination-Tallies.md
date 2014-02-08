@@ -63,11 +63,11 @@
 | Hana Yori Dango | 1 |
 | Hitsuji no Uta | 1 |
 | Hotel | 1 |
-| I Am a Piano | 2 |
 | Itou Junji no Neko Nikki: Yon & Mu | 1 |
 | Jojo's Bizarre Adventures Part 7: Steel Ball Run | 2 |
 | Kabu no Isaki | 1 |
 | Kaze no Tani no Nausicaa | 3 |
+| Le Théâtre de A | 2 |
 | Marie no Kanaderu Ongaku | 1 |
 | Mushishi | 1 |
 | Neon Genesis Evangelion | 1 |
