@@ -33,7 +33,6 @@
 | Kuuchuu Buranko | 1 |
 | Mahou Shoujo Madoka★Magica | 3 |
 | Mawaru Penguindrum | 2 |
-| Mushishi | 7 |
 | Mobile Police Patlabor 2: The Movie | 1 |
 | Mobile Suit Gundam | 1 |
 | NHK ni Youkoso! | 1 |
@@ -64,7 +63,6 @@
 | Becchin to Mandala | 4 |
 | Berserk | 3 |
 | BLAME! | 1 |
-| Gogo Monster | 6 |
 | Hana Yori Dango | 1 |
 | Hitsuji no Uta | 1 |
 | Hotel | 1 |
@@ -105,7 +103,6 @@
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
-| Directorial Influence When Adapting Works | 8 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | Does an anime need strong characters in order to stand out? | 3 |
 | [Hyping Anime](http://myanimelist.net/forum/?topicid=714121#msg27284291) | 1 |
