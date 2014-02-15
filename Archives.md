@@ -1,38 +1,38 @@
 ### Anime
 
-| Title | # Replies | # Contributors | Word Count¹ | Thread Date |
-| :---- | :-------: | :-------------------: | :--------: | :---------: |
-| [Kino no Tabi: The Beautiful World ](http://myanimelist.net/forum/?topicid=732063) | 13 | 8 | N/A | 1/17/14 |
-| [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 7 | N/A | 12/18/13 |
-| [Maria-sama ga Miteru 3rd](http://myanimelist.net/forum/?topicid=741619) | 3 | 2 | N/A | 1/24/13 |
-| [Mimi wo Sumaseba](http://myanimelist.net/forum/?topicid=768705) | 4 | 4 | N/A | 1/31/14 |
-| [Nichijou](http://myanimelist.net/forum/?topicid=714123) | 6 | 6 | N/A | 12/27/13 |
-| [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | N/A | 12/18/13 |
-| [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 7 | N/A | 1/10/14 |
+| Title | # Replies | # Contributors | Thread Date |
+| :---- | :-------: | :-------------------: | :---------: |
+| [Kino no Tabi: The Beautiful World ](http://myanimelist.net/forum/?topicid=732063) | 13 | 8 | 1/17/14 |
+| [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 7 | 12/18/13 |
+| [Maria-sama ga Miteru 3rd](http://myanimelist.net/forum/?topicid=741619) | 3 | 2 | 1/24/13 |
+| [Mimi wo Sumaseba](http://myanimelist.net/forum/?topicid=768705) | 4 | 4 | 1/31/14 |
+| [Nichijou](http://myanimelist.net/forum/?topicid=714123) | 6 | 6 | 12/27/13 |
+| [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | 12/18/13 |
+| [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 7 | 1/10/14 |
 
 ### Manga & Light Novels
 
-| Title | # Replies | # Contributors | Word Count¹ | Thread Date |
-| :---- | :-------: | :-------------------: | :--------: | :---------: |
-| [Aku no Hana](http://myanimelist.net/forum/?topicid=725995) | 7 | 6 | N/A | 1/10/14 |
-| [Nijigahara Holograph](http://myanimelist.net/forum/?topicid=714125) | 3 | 3 | N/A | 12/27/13 |
-| [Nonnonba to Ore](http://myanimelist.net/forum/?topicid=768751) | 0 | 0 | N/A | 1/31/14 |
-| [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | 3 | N/A | 12/18/13 |
-| [Oyasumi Punpun](http://myanimelist.net/forum/?topicid=732057) | 2 | 2 | N/A | 1/17/14 |
-| [Sunny](http://myanimelist.net/forum/?topicid=741595) | 0 | 0 | N/A | 1/24/14 |
-| [Watashitachi no Shiawase na Jikan](http://myanimelist.net/forum/?topicid=708231) | 7 | 7 | N/A | 12/18/13 |
+| Title | # Replies | # Contributors | Thread Date |
+| :---- | :-------: | :-------------------: | :---------: |
+| [Aku no Hana](http://myanimelist.net/forum/?topicid=725995) | 7 | 6 | 1/10/14 |
+| [Nijigahara Holograph](http://myanimelist.net/forum/?topicid=714125) | 3 | 3 | 12/27/13 |
+| [Nonnonba to Ore](http://myanimelist.net/forum/?topicid=768751) | 0 | 0 | 1/31/14 |
+| [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | 3 | 12/18/13 |
+| [Oyasumi Punpun](http://myanimelist.net/forum/?topicid=732057) | 2 | 2 | 1/17/14 |
+| [Sunny](http://myanimelist.net/forum/?topicid=741595) | 0 | 0 | 1/24/14 |
+| [Watashitachi no Shiawase na Jikan](http://myanimelist.net/forum/?topicid=708231) | 7 | 7 | 12/18/13 |
 
 ### Topics
 
-| Title | # Replies | # Contributors | Word Count¹ | Thread Date |
-| :---- | :-------: | :-------------------: | :--------: | :---------: |
-| [Are Some Genres Inherently Bad?](http://myanimelist.net/forum/?topicid=732055) | 28 | 17 | N/A | 1/17/14 |
-| [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | N/A | 12/27/13 |
-| [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | N/A | 1/10/14 |
-| [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | N/A | 12/18/13 |
-| [Non-Sexual Fanservice](http://myanimelist.net/forum/?topicid=741547) | 6 | 6 | N/A | 12/24/14 |
-| [OP/EDs](http://myanimelist.net/forum/?topicid=708179) | 13 | 13 | N/A | 12/18/13 |
-| [OVERANALYZING WORKS](http://myanimelist.net/forum/?topicid=768731) | 23 | 15 | N/A | 1/31/14 |
+| Title | # Replies | # Contributors | Thread Date |
+| :---- | :-------: | :-------------------: | :---------: |
+| [Are Some Genres Inherently Bad?](http://myanimelist.net/forum/?topicid=732055) | 28 | 17 | 1/17/14 |
+| [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | 12/27/13 |
+| [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | 1/10/14 |
+| [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | 12/18/13 |
+| [Non-Sexual Fanservice](http://myanimelist.net/forum/?topicid=741547) | 6 | 6 | 12/24/14 |
+| [OP/EDs](http://myanimelist.net/forum/?topicid=708179) | 13 | 13 | 12/18/13 |
+| [OVERANALYZING WORKS](http://myanimelist.net/forum/?topicid=768731) | 23 | 15 | 1/31/14 |
 
 ### Events
 | Title | Winner | Runner-up | 2nd Runner-up |
@@ -47,5 +47,3 @@
 | [2013: Worst Anime of the Year](http://myanimelist.net/forum/?topicid=719585) | Coppelion | *Tie:* Devil Survivor 2: The Animation, Kotoura-san | - |
 | [2013: Biggest Pleasant Surprise](http://myanimelist.net/forum/?topicid=719615) | Non Non Biyori | Kyousou Giga (TV) | Uchouten Kazoku |
 | [2013: Biggest Disappointment](http://myanimelist.net/forum/?topicid=719623) | *Tie:* Kyoukai no Kanata, Suisei no Gargantia | - | *Tie:* Coppelion, DokiDoki! Precure |
-
-[1] The **Word Count** column is the total word count of all replies, not considering any number of words in the original post.
