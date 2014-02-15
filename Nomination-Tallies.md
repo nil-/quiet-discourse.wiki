@@ -33,7 +33,7 @@
 | Kuuchuu Buranko | 1 |
 | Mahou Shoujo Madoka★Magica | 3 |
 | Mawaru Penguindrum | 2 |
-| Mushishi | 6 |
+| Mushishi | 7 |
 | Mobile Police Patlabor 2: The Movie | 1 |
 | Mobile Suit Gundam | 1 |
 | NHK ni Youkoso! | 1 |
@@ -74,7 +74,7 @@
 | Kaze no Tani no Nausicaa | 3 |
 | Le Théâtre de A | 2 |
 | Marie no Kanaderu Ongaku | 2 |
-| Mushishi | 2 |
+| Mushishi | 1 |
 | Neon Genesis Evangelion | 1 |
 | not simple | 1 |
 | Old Boy | 1 |
