@@ -1,14 +1,6 @@
-* frontpage
-    * prplprpl making the graphic
-    * How should we format the text segments of the frontpage?
-* **Anime of the Year** event: Where to publish the list? Just in club comments?
-    * Post's Title: "2013 Anime of the Year"
-    * Post's Format: i'm thinkin center section title, an image, list of two runner ups as captions, followed by short excerpt highlights of the discussion thread, with AOTY as last section
 * official mumble server for group voice chat
 * **Club reviews**
     * post a more official thread about the procedure around Winter season, so that we revive our TAKE OVER SEASONAL SHOWS plan
-* **Long running series**: Parial asked how we should deal with spotlighting longer running series, because the week advance likely isn't enough.
-    * I'm thinking the best way to handle this is with an Announcements section on the frontpage, which more generally includes random announcements for the club such as any events held in the near future (seasonal discussion, yearly discussion, etc.), and including notices for longer running series.
 * **Anime of the Season** event
     * Should we also have one for Fall? Otherwise we'll never be able to vote on anime of the season for Fall because they'll be taken up by AOTY. Anime of the season events should be small/quick in that they only take up a discussion thread (replacing the topic of that week), and then be its own poll question.
 * Cataloging
