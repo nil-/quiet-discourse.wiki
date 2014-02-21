@@ -6,7 +6,7 @@
 ### Anime
 | Title | Count |
 | :---- | :---: |
-| Aikatsu | 3 |
+| Aikatsu | 4 |
 | Anne no Nikki | 4 |
 | Aoki Honoo | 1 |
 | Area 88 | 1 |
@@ -15,9 +15,10 @@
 | Black Lagoon | 1 |
 | Code Geass: Hangyaku no Lelouch R2 | 2 |
 | Bokurano | 1 |
-| Dareka no Manazashi | 4 |
+| Dareka no Manazashi | 5 |
 | Denpa Onna to Seishun Otoko | 1 |
-| Eureka Seven | 1 |
+| Eureka Seven | 4 |
+| Fancy Lala | 1 |
 | Gankutsuou | 2 |
 | Gatchaman Crowds | 5 |
 | FLCL | 2 |
@@ -30,17 +31,17 @@
 | Kaiba | 1 |
 | Koi Kaze | 1 |
 | Koushoku Ichidai Otoko | 2 |
-| Kuuchuu Buranko | 1 |
+| Kuuchuu Buranko | 2 |
 | Mahou Shoujo Madoka★Magica | 3 |
 | Mawaru Penguindrum | 2 |
 | Mobile Police Patlabor 2: The Movie | 1 |
-| Mobile Suit Gundam | 1 |
+| Mobile Suit Gundam | 2 |
 | NHK ni Youkoso! | 1 |
 | Perfect Blue | 1 |
 | Princess Arete | 1 |
-| Princess Tutu | 1 |
+| Princess Tutu | 4 |
 | Sayonara Zetsubou Sensei | 1 |
-| Seikai no Senki | 2 |
+| Seikai no Senki | 3 |
 | Seirei no Moribito | 1 |
 | Sen to Chihiro no Kamikakushi | 1 |
 | Serial Experiments Lain | 1 |
@@ -52,7 +53,7 @@
 | To LOVE-Ru Darkness | 1 |
 | Top wo Nerae! Gunbuster! | 1 |
 | Uchuu Senkan Yamato | 4 |
-| Uchuu Senkan Yamato 2199 | 5 |
+| Uchuu Senkan Yamato 2199 | 8 |
 | Usagi Drop | 2 |
 | Yes! Precure 5 | 1 |
 
@@ -64,22 +65,26 @@
 | Berserk | 3 |
 | BLAME! | 1 |
 | Hana Yori Dango | 1 |
-| Hitsuji no Uta | 1 |
+| Hitsuji no Uta | 2 |
 | Hotel | 1 |
 | Itou Junji no Neko Nikki: Yon & Mu | 1 |
-| Jojo's Bizarre Adventures Part 7: Steel Ball Run | 3 |
+| Jojo's Bizarre Adventures Part 7: Steel Ball Run | 4 |
 | Kabu no Isaki | 1 |
+| Kare Kano | 1 |
 | Kaze no Tani no Nausicaa | 3 |
+| Kiniro Mosaic | 1 |
 | Le Théâtre de A | 2 |
 | Marie no Kanaderu Ongaku | 2 |
 | Mushishi | 1 |
 | Neon Genesis Evangelion | 1 |
 | not simple | 1 |
-| Old Boy | 1 |
+| Old Boy | 2 |
 | Ritz | 1 |
-| Sanctuary | 1 |
-| Shin Angyo Onshi | 2 |
+| Sanctuary | 2 |
 | Saturn Apartments | 3 |
+| Scientia | 1 |
+| Sekai no Owari to Yoake Mae | 1 |
+| Shin Angyo Onshi | 2 |
 | Solanin | 2 |
 | Sora no Otoshimono | 1 |
 | Suzumiya Haruhi | 3 |
@@ -87,7 +92,7 @@
 | The World God Only Knows | 1 |
 | To LOVE-Ru Darkness | 1 |
 | Vinland Saga | 1 |
-| Yokohama Kaidashi Kikou | 3 |
+| Yokohama Kaidashi Kikou | 4 |
 | Zaregoto | 1 |
 
 ### Topics
@@ -96,32 +101,33 @@
 | Anime and Originality | 2 |
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
 | Approaching anime that is not narrative-driven | 1 |
-| Are anime studios justified to remove content uploaded of their works on the internet? | 1 |
+| Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
 | [Are cats and dogs moe? And is moe a distillation of pet-like qualities?](http://myanimelist.net/forum/?topicid=719549#msg27599459) | 5 |
-| [Are the three great shounen worth the hype?](http://myanimelist.net/forum/?topicid=768457#msg28130673) | 4 |
-| [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 3 |
+| [Are the three great shounen worth the hype?](http://myanimelist.net/forum/?topicid=768457#msg28130673) | 8 |
+| [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 5 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
-| Does an anime need strong characters in order to stand out? | 3 |
+| Does an anime need strong characters in order to stand out? | 4 |
 | [Hyping Anime](http://myanimelist.net/forum/?topicid=714121#msg27284291) | 1 |
-| [Interpreting Classics](http://myanimelist.net/forum/?topicid=708153#msg27061445) | 5 |
+| [Interpreting Classics](http://myanimelist.net/forum/?topicid=708153#msg27061445) | 6 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
-| [Plot Holes](http://myanimelist.net/forum/?topicid=741459#msg27962683) | 7 |
+| [Plot Holes](http://myanimelist.net/forum/?topicid=741459#msg27962683) | 10 |
 | [Self-insertion](http://myanimelist.net/forum/?topicid=732047#msg27850953) | 4 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
-| [Timeskips](http://myanimelist.net/forum/?topicid=732047#msg27880285) | 3 |
+| [Timeskips](http://myanimelist.net/forum/?topicid=732047#msg27880285) | 4 |
 | [The Decline of Anime](http://myanimelist.net/forum/?topicid=714121#msg27358139) | 2 |
 | The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
 | The length of anime series | 1 |
 | [THE VAGUENESS OF SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=714121#msg27274043) | 3 |
 | [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=768457#msg28342313) | 2 |
+| What anime deserves to be in the Big Three but is not? | 1 |
 | What makes a main character a main character? | 1 |
-| Why are people interested in discussing about how much otaku like (or dislike) sex? | 1 |
+| Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
 
 [1] Any topic proposal with additional information—that is, a short description or a full prompt—has a link directing to it.
