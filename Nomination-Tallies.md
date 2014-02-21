@@ -53,7 +53,6 @@
 | To LOVE-Ru Darkness | 1 |
 | Top wo Nerae! Gunbuster! | 1 |
 | Uchuu Senkan Yamato | 4 |
-| Uchuu Senkan Yamato 2199 | 8 |
 | Usagi Drop | 2 |
 | Yes! Precure 5 | 1 |
 
@@ -115,7 +114,6 @@
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
-| [Plot Holes](http://myanimelist.net/forum/?topicid=741459#msg27962683) | 10 |
 | [Self-insertion](http://myanimelist.net/forum/?topicid=732047#msg27850953) | 4 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
