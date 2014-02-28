@@ -68,8 +68,8 @@
 | Berserk | 3 |
 | BLAME! | 1 |
 | Hana Yori Dango | 1 |
-| Hotarubi no Mori e | 2 |
 | Hitsuji no Uta | 2 |
+| Hotarubi no Mori e | 2 |
 | Hotel | 1 |
 | Itou Junji no Neko Nikki: Yon & Mu | 1 |
 | Jojo's Bizarre Adventures Part 7: Steel Ball Run | 4 |
