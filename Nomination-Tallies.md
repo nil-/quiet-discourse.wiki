@@ -21,7 +21,6 @@
 | Eureka Seven | 5 |
 | Fancy Lala | 1 |
 | Gankutsuou | 2 |
-| Gatchaman Crowds | 5 |
 | FLCL | 2 |
 | Fuujin Monogatari | 1 |
 | Hana Yori Dango | 1 |
@@ -70,10 +69,8 @@
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
 | Hitsuji no Uta | 2 |
-| Hotarubi no Mori e | 3 |
 | Hotel | 1 |
 | Itou Junji no Neko Nikki: Yon & Mu | 1 |
-| Jojo's Bizarre Adventures Part 7: Steel Ball Run | 4 |
 | Kabu no Isaki | 1 |
 | Kare Kano | 1 |
 | Kaze no Tani no Nausicaa | 3 |
@@ -119,7 +116,6 @@
 | Does an anime need strong characters in order to stand out? | 5 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | [Hyping Anime](http://myanimelist.net/forum/?topicid=714121#msg27284291) | 1 |
-| [Interpreting Classics](http://myanimelist.net/forum/?topicid=708153#msg27061445) | 6 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
