@@ -40,6 +40,7 @@
 | [Non-Sexual Fanservice](http://myanimelist.net/forum/?topicid=741547) | 6 | 6 | 12/24/14 |
 | [OP/EDs](http://myanimelist.net/forum/?topicid=708179) | 13 | 13 | 12/18/13 |
 | [OVERANALYZING WORKS](http://myanimelist.net/forum/?topicid=768731) | 23 | 15 | 1/31/14 |
+| [Plot Holes](http://myanimelist.net/forum/?topicid=1069175) | 9 | 8 | 2/21/14 |
 
 ### Events
 | Title | Winner | Runner-up | 2nd Runner-up |
