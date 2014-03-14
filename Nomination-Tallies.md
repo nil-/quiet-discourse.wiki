@@ -6,7 +6,6 @@
 ### Anime
 | Title | Count |
 | :---- | :---: |
-| Aikatsu | 5 |
 | Anne no Nikki | 4 |
 | Aoki Honoo | 1 |
 | Arakawa Under the Bridge | 2 |
@@ -133,7 +132,6 @@
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What does it mean to be a critic? How do you see criticism? | 1 |
 | What makes a main character a main character? | 1 |
-| What part do online anime communities play (for example MAL) in the anime industry? | 6 |
 | Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
 
 [1] Any topic proposal with additional information—that is, a short description or a full prompt—has a link directing to it.
