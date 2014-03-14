@@ -29,7 +29,7 @@
 | [Sunny](http://myanimelist.net/forum/?topicid=741595) | 0 | 0 | 1/24/14 |
 | [Uzumaki](http://myanimelist.net/forum/?topicid=866303) | 4 | 4 | 2/7/14 |
 | [Watashitachi no Shiawase na Jikan](http://myanimelist.net/forum/?topicid=708231) | 7 | 7 | 12/18/13 |
-| [Yokohama Kaidashi Kikou](http://myanimelist.net/forum/?topicid=1084059) | 0 | 0 | 2/28/14 |
+<!---| [Yokohama Kaidashi Kikou](http://myanimelist.net/forum/?topicid=1084059) | 0 | 0 | 2/28/14 |--->
 
 ### Topics
 
