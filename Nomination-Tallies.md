@@ -9,7 +9,7 @@
 | Aikatsu | 5 |
 | Anne no Nikki | 4 |
 | Aoki Honoo | 1 |
-| Arakawa Under the Bridge | 1 |
+| Arakawa Under the Bridge | 2 |
 | Area 88 | 2 |
 | Aria the Origination | 1 |
 | Aru Tabibito no Nikki | 2 |
@@ -123,7 +123,7 @@
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
-| [Timeskips](http://myanimelist.net/forum/?topicid=732047#msg27880285) | 5 |
+| [Timeskips](http://myanimelist.net/forum/?topicid=732047#msg27880285) | 6 |
 | [The Decline of Anime](http://myanimelist.net/forum/?topicid=714121#msg27358139) | 2 |
 | The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
@@ -131,8 +131,9 @@
 | [THE VAGUENESS OF SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=714121#msg27274043) | 5 |
 | [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=768457#msg28342313) | 2 |
 | What anime deserves to be in the Big Three but is not? | 1 |
+| What does it mean to be a critic? How do you see criticism? | 1 |
 | What makes a main character a main character? | 1 |
-| What part do online anime communities play (for example MAL) in the anime industry? | 3 |
+| What part do online anime communities play (for example MAL) in the anime industry? | 6 |
 | Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
 
 [1] Any topic proposal with additional information—that is, a short description or a full prompt—has a link directing to it.
