@@ -32,6 +32,7 @@
 | :---- | :-------: | :-------------------: | :---------: |
 | [Are pacing issues more critical for anime than manga?](http://myanimelist.net/forum/?topicid=866319) | 12 | 10 | 2/7/14 |
 | [Are Some Genres Inherently Bad?](http://myanimelist.net/forum/?topicid=732055) | 28 | 17 | 1/17/14 |
+| [Are the three great shounen worth the hype?](http://myanimelist.net/forum/?topicid=1084063) | 4 | 4 | 2/28/14 |
 | [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | 12/27/13 |
 | [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | 1/10/14 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | 12/18/13 |
