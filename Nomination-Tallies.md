@@ -116,7 +116,7 @@
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | Does an anime need strong characters in order to stand out? | 5 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
-| How should length affect one's judgement of a piece of work.| | 2 |
+| How should length affect one's judgement of a piece of work. | | 2 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
