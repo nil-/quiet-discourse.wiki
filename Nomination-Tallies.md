@@ -8,7 +8,7 @@
 | :---- | :---: |
 | Anne no Nikki | 4 |
 | Aoki Honoo | 1 |
-| Arakawa Under the Bridge | 2 |
+| Arakawa Under the Bridge | 3 |
 | Area 88 | 2 |
 | Aria the Origination | 1 |
 | Aru Tabibito no Nikki | 2 |
@@ -17,7 +17,7 @@
 | Code Geass: Hangyaku no Lelouch R2 | 2 |
 | Bokurano | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
-| Eureka Seven | 5 |
+| Eureka Seven | 6 |
 | Fancy Lala | 1 |
 | Gankutsuou | 2 |
 | FLCL | 2 |
@@ -27,7 +27,8 @@
 | Hentai Ouji to Warawanai Neko | 1 |
 | Hyouka | 3 |
 | Jojo's Bizarre Adventure (2012) | 2 |
-| Kaiba | 2 |
+| Kaiba | 3 |
+| Kimi to Boku | 1 |
 | Koi Kaze | 1 |
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
@@ -39,10 +40,10 @@
 | Mobile Suit Gundam | 2 |
 | NHK ni Youkoso! | 1 |
 | One Outs | 1 |
-| Perfect Blue | 1 |
+| Perfect Blue | 2 |
 | Princess Arete | 1 |
 | Princess Tutu | 4 |
-| Sayonara Zetsubou Sensei | 1 |
+| Sayonara Zetsubou Sensei | 2 |
 | Seikai no Senki | 5 |
 | Seirei no Moribito | 1 |
 | Sen to Chihiro no Kamikakushi | 1 |
@@ -65,6 +66,7 @@
 | 7 Billion Needles | 1 |
 | Berserk | 3 |
 | BLAME! | 1 |
+| Devilman | 2 |
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
 | Hitsuji no Uta | 2 |
@@ -114,7 +116,7 @@
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | Does an anime need strong characters in order to stand out? | 5 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
-| [Hyping Anime](http://myanimelist.net/forum/?topicid=714121#msg27284291) | 1 |
+| How should length affect one's judgement of a piece of work.| | 2 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
@@ -122,7 +124,7 @@
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
-| [Timeskips](http://myanimelist.net/forum/?topicid=732047#msg27880285) | 6 |
+| [Timeskips](http://myanimelist.net/forum/?topicid=732047#msg27880285) | 7 |
 | [The Decline of Anime](http://myanimelist.net/forum/?topicid=714121#msg27358139) | 2 |
 | The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
