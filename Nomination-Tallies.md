@@ -8,12 +8,12 @@
 | :---- | :---: |
 | Anne no Nikki | 4 |
 | Aoki Honoo | 1 |
-| Arakawa Under the Bridge | 3 |
+| Arakawa Under the Bridge | 4 |
 | Area 88 | 2 |
 | Aria the Origination | 1 |
 | Aru Tabibito no Nikki | 2 |
 | Black Lagoon | 1 |
-| Code Geass: Hangyaku no Lelouch  | 2 |
+| Code Geass: Hangyaku no Lelouch  | 3 |
 | Code Geass: Hangyaku no Lelouch R2 | 2 |
 | Bokurano | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
@@ -114,7 +114,7 @@
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
-| Does an anime need strong characters in order to stand out? | 5 |
+| Does an anime need strong characters in order to stand out? | 6 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | How should length affect one's judgement of a piece of work. | 2 |
 | Love Triangles | 1 |
