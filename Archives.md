@@ -2,8 +2,10 @@
 
 | Title | # Replies | # Contributors | Thread Date |
 | :---- | :-------: | :-------------------: | :---------: |
+| [Aikatsu!](http://myanimelist.net/forum/?topicid=1108947) | 0 | 0 | 3/14/14 |
 | [Baccano!](http://myanimelist.net/forum/?topicid=866253) | 7 | 5 | 2/8/14 |
 | [Dareka no Manazashi](http://myanimelist.net/forum/?topicid=1084053) | 10 | 8 | 2/28/14 |
+[ [Gatchaman Crowds](http://myanimelist.net/forum/?topicid=1095699) | 7 | 7 | 3/7/14 |
 | [Kino no Tabi: The Beautiful World ](http://myanimelist.net/forum/?topicid=732063) | 13 | 8 | 1/17/14 |
 | [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 7 | 12/18/13 |
 | [Maria-sama ga Miteru 3rd](http://myanimelist.net/forum/?topicid=741619) | 3 | 2 | 1/24/13 |
@@ -22,6 +24,7 @@
 | [Becchin to Mandala](http://myanimelist.net/forum/?topicid=1084055)| 0 | 0 | 2/28/14 |
 | [Eyeshield 21](http://myanimelist.net/forum/?topicid=866275) | 3 | 3 | 2/7/14 |
 | [Gogo Monster](http://myanimelist.net/forum/?topicid=933939) | 0 | 0 | 2/14/14 |
+| [Hotarubi no Mori e](http://myanimelist.net/forum/?topicid=1095719) | 3 | 3 | 3/7/14 |
 | [Nijigahara Holograph](http://myanimelist.net/forum/?topicid=714125) | 3 | 3 | 12/27/13 |
 | [Nonnonba to Ore](http://myanimelist.net/forum/?topicid=768751) | 0 | 0 | 1/31/14 |
 | [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | 3 | 12/18/13 |
@@ -29,6 +32,7 @@
 | [Sunny](http://myanimelist.net/forum/?topicid=741595) | 0 | 0 | 1/24/14 |
 | [Uzumaki](http://myanimelist.net/forum/?topicid=866303) | 4 | 4 | 2/7/14 |
 | [Watashitachi no Shiawase na Jikan](http://myanimelist.net/forum/?topicid=708231) | 7 | 7 | 12/18/13 |
+| [Yokohama Kaidashi Kikou](http://myanimelist.net/forum/?topicid=1084059) | 2 | 2 | 2/28/14 |
 
 ### Topics
 
@@ -40,11 +44,13 @@
 | [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | 12/27/13 |
 | [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | 1/10/14 |
 | [Directorial Influence When Adapting Works](http://myanimelist.net/forum/?topicid=933941) | 5 | 4 | 2/14/14 |
+| [Interpreting Classics](http://myanimelist.net/forum/?topicid=1095703) | 12 | 7 | 3/7/14 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | 12/18/13 |
 | [Non-Sexual Fanservice](http://myanimelist.net/forum/?topicid=741547) | 6 | 6 | 12/24/14 |
 | [OP/EDs](http://myanimelist.net/forum/?topicid=708179) | 13 | 13 | 12/18/13 |
 | [OVERANALYZING WORKS](http://myanimelist.net/forum/?topicid=768731) | 23 | 15 | 1/31/14 |
 | [Plot Holes](http://myanimelist.net/forum/?topicid=1069175) | 9 | 8 | 2/21/14 |
+| [What part do online communities play (for example MAL) in the anime industry?](http://myanimelist.net/forum/?topicid=1108961) | 4 | 3 | 3/14/14 |
 
 ### Events
 | Title | Winner | Runner-up | 2nd Runner-up |
