@@ -17,7 +17,6 @@
 | Code Geass: Hangyaku no Lelouch R2 | 2 |
 | Bokurano | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
-| Eureka Seven | 6 |
 | Fancy Lala | 1 |
 | Gankutsuou | 2 |
 | FLCL | 2 |
@@ -124,7 +123,6 @@
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
-| [Timeskips](http://myanimelist.net/forum/?topicid=732047#msg27880285) | 7 |
 | [The Decline of Anime](http://myanimelist.net/forum/?topicid=714121#msg27358139) | 2 |
 | The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
