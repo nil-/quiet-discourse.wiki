@@ -43,7 +43,6 @@
 | Princess Arete | 1 |
 | Princess Tutu | 4 |
 | Sayonara Zetsubou Sensei | 2 |
-| Seikai no Senki | 5 |
 | Seirei no Moribito | 1 |
 | Sen to Chihiro no Kamikakushi | 1 |
 | Serial Experiments Lain | 1 |
@@ -73,7 +72,6 @@
 | Itou Junji no Neko Nikki: Yon & Mu | 1 |
 | Kabu no Isaki | 1 |
 | Kare Kano | 1 |
-| Kaze no Tani no Nausicaa | 3 |
 | Kiniro Mosaic | 1 |
 | Le Théâtre de A | 2 |
 | Marie no Kanaderu Ongaku | 2 |
@@ -113,7 +111,6 @@
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
-| Does an anime need strong characters in order to stand out? | 6 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | How should length affect one's judgement of a piece of work. | 2 |
 | Love Triangles | 1 |
