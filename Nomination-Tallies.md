@@ -8,7 +8,6 @@
 | :---- | :---: |
 | Anne no Nikki | 4 |
 | Aoki Honoo | 1 |
-| Arakawa Under the Bridge | 4 |
 | Area 88 | 2 |
 | Aria the Origination | 1 |
 | Aru Tabibito no Nikki | 2 |
@@ -82,7 +81,6 @@
 | Old Boy | 3 |
 | Ritz | 1 |
 | Saikyou Densetsu Kurosawa | 1 |
-| Sanctuary | 3 |
 | Saturn Apartments | 3 |
 | Scientia | 1 |
 | Sekai no Owari to Yoake Mae | 1 |
@@ -105,7 +103,6 @@
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
 | Approaching anime that is not narrative-driven | 1 |
 | Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
-| [Are cats and dogs moe? And is moe a distillation of pet-like qualities?](http://myanimelist.net/forum/?topicid=719549#msg27599459) | 5 |
 | [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 2 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 5 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
