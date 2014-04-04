@@ -25,7 +25,7 @@
 | Haibane Renmei | 3 |
 | Hentai Ouji to Warawanai Neko | 1 |
 | Hyouka | 3 |
-| Jojo's Bizarre Adventure (2012) | 2 |
+| Jojo's Bizarre Adventure (2012) | 3 |
 | Kaiba | 3 |
 | Kimi to Boku | 1 |
 | Koi Kaze | 1 |
@@ -50,7 +50,7 @@
 | Sora no Otoshimono | 1 |
 | Suzumiya Haruhi no Yuuutsu | 2 |
 | Tengen Toppa Gurren Lagann | 1 |
-| Tenshi no Tamago | 1 |
+| Tenshi no Tamago | 3 |
 | Texhnolyze | 1 |
 | To LOVE-Ru Darkness | 1 |
 | Top wo Nerae! Gunbuster! | 1 |
@@ -77,10 +77,11 @@
 | Marie no Kanaderu Ongaku | 2 |
 | Mushishi | 1 |
 | Neon Genesis Evangelion | 1 |
-| Netsutai no Citron | 1 |
+| Netsutai no Citron | 2 |
 | not simple | 1 |
 | Old Boy | 3 |
 | Ritz | 1 |
+| Saikyou Densetsu Kurosawa | 1 |
 | Sanctuary | 3 |
 | Saturn Apartments | 3 |
 | Scientia | 1 |
@@ -105,7 +106,7 @@
 | Approaching anime that is not narrative-driven | 1 |
 | Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
 | [Are cats and dogs moe? And is moe a distillation of pet-like qualities?](http://myanimelist.net/forum/?topicid=719549#msg27599459) | 5 |
-| [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 1 |
+| [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 2 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 5 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
@@ -125,10 +126,12 @@
 | the rise of anime | 1 |
 | The length of anime series | 1 |
 | [THE VAGUENESS OF SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=714121#msg27274043) | 5 |
+| To what extent is creativity important in a story? | 1 |
 | [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=768457#msg28342313) | 2 |
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What does it mean to be a critic? How do you see criticism? | 1 |
 | What makes a main character a main character? | 1 |
+| [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg29642361) | 1 |
 | Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
 
 [1] Any topic proposal with additional information—that is, a short description or a full prompt—has a link directing to it.
