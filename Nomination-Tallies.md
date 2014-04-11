@@ -35,7 +35,7 @@
 | Mars of Destruction | 1 |
 | Mawaru Penguindrum | 2 |
 | Mobile Police Patlabor 2: The Movie | 1 |
-| Mobile Suit Gundam | 2 |
+| Mobile Suit Gundam | 3 |
 | NHK ni Youkoso! | 1 |
 | One Outs | 1 |
 | Perfect Blue | 2 |
@@ -64,6 +64,7 @@
 | Berserk | 3 |
 | BLAME! | 1 |
 | Devilman | 2 |
+| Eden: It's an Endless World! | 1 |
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
 | Hitsuji no Uta | 2 |
@@ -103,7 +104,7 @@
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
 | Approaching anime that is not narrative-driven | 1 |
 | Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
-| [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 2 |
+| [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 4 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 5 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
@@ -111,6 +112,7 @@
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | How should length affect one's judgement of a piece of work. | 2 |
+| [Increasing Sequels](http://myanimelist.net/forum/?topicid=1135453#msg29808235) | 1 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
