@@ -12,8 +12,6 @@
 | Aria the Origination | 1 |
 | Aru Tabibito no Nikki | 2 |
 | Black Lagoon | 1 |
-| Code Geass: Hangyaku no Lelouch  | 3 |
-| Code Geass: Hangyaku no Lelouch R2 | 2 |
 | Bokurano | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
 | Fancy Lala | 1 |
@@ -79,7 +77,6 @@
 | Neon Genesis Evangelion | 1 |
 | Netsutai no Citron | 2 |
 | not simple | 1 |
-| Old Boy | 3 |
 | Ritz | 1 |
 | Saikyou Densetsu Kurosawa | 1 |
 | Saturn Apartments | 3 |
@@ -88,7 +85,7 @@
 | Shin Angyo Onshi | 2 |
 | Solanin | 2 |
 | Sora no Otoshimono | 1 |
-| Suzumiya Haruhi | 3 |
+| Suzumiya Haruhi (Light Novels) | 3 |
 | Taiyou no Uta | 1 |
 | The World God Only Knows | 1 |
 | To LOVE-Ru Darkness | 1 |
@@ -124,7 +121,6 @@
 | The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
 | The length of anime series | 1 |
-| [THE VAGUENESS OF SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=714121#msg27274043) | 5 |
 | To what extent is creativity important in a story? | 1 |
 | [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=768457#msg28342313) | 2 |
 | What anime deserves to be in the Big Three but is not? | 1 |
