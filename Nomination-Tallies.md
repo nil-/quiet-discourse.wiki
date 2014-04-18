@@ -9,13 +9,14 @@
 | Anne no Nikki | 4 |
 | Aoki Honoo | 1 |
 | Area 88 | 2 |
-| Aria the Origination | 1 |
+| Aria the Origination | 2 |
 | Aru Tabibito no Nikki | 2 |
 | Black Lagoon | 1 |
 | Bokurano | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
 | Fancy Lala | 1 |
 | Gankutsuou | 2 |
+| Ghost in the Shell: Stand Alone Complex | 3 |
 | FLCL | 2 |
 | Fuujin Monogatari | 1 |
 | Hana Yori Dango | 1 |
@@ -33,7 +34,7 @@
 | Mars of Destruction | 1 |
 | Mawaru Penguindrum | 2 |
 | Mobile Police Patlabor 2: The Movie | 1 |
-| Mobile Suit Gundam | 3 |
+| Mobile Suit Gundam | 4 |
 | NHK ni Youkoso! | 1 |
 | One Outs | 1 |
 | Perfect Blue | 2 |
@@ -62,7 +63,7 @@
 | Berserk | 3 |
 | BLAME! | 1 |
 | Devilman | 2 |
-| Eden: It's an Endless World! | 1 |
+| Eden: It's an Endless World! | 4 |
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
 | Hitsuji no Uta | 2 |
@@ -91,6 +92,7 @@
 | To LOVE-Ru Darkness | 1 |
 | Vinland Saga | 1 |
 | Yakitate!! Japan | 1 |
+| Yuunagi no Machi, Sakura no Kuni | 1 |
 | Zaregoto | 1 |
 
 ### Topics
@@ -109,11 +111,11 @@
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | How should length affect one's judgement of a piece of work. | 2 |
-| [Increasing Sequels](http://myanimelist.net/forum/?topicid=1135453#msg29808235) | 1 |
+| [Increasing Sequels](http://myanimelist.net/forum/?topicid=1135453#msg29808235) | 2 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
-| [Self-insertion](http://myanimelist.net/forum/?topicid=732047#msg27850953) | 4 |
+| [Self-insertion](http://myanimelist.net/forum/?topicid=732047#msg27850953) | 5 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
@@ -121,12 +123,14 @@
 | The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
 | The length of anime series | 1 |
+| this anime is (not) made for you | 2 |
 | To what extent is creativity important in a story? | 1 |
 | [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=768457#msg28342313) | 2 |
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What does it mean to be a critic? How do you see criticism? | 1 |
 | What makes a main character a main character? | 1 |
 | [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg29642361) | 1 |
+| What really defines "pandering"? | 1 |
 | Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
 
 [1] Any topic proposal with additional information—that is, a short description or a full prompt—has a link directing to it.
