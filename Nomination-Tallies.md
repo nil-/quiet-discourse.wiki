@@ -9,7 +9,7 @@
 | Anne no Nikki | 4 |
 | Aoki Honoo | 1 |
 | Area 88 | 2 |
-| Aria the Origination | 2 |
+| Aria the Origination | 3 |
 | Aru Tabibito no Nikki | 2 |
 | Black Lagoon | 1 |
 | Bokurano | 1 |
@@ -25,7 +25,7 @@
 | Hyouka | 3 |
 | Jojo's Bizarre Adventure (2012) | 3 |
 | Kaiba | 3 |
-| Kimi to Boku | 1 |
+| Kimi to Boku | 2 |
 | Koi Kaze | 1 |
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
@@ -34,12 +34,12 @@
 | Mars of Destruction | 1 |
 | Mawaru Penguindrum | 2 |
 | Mobile Police Patlabor 2: The Movie | 1 |
-| Mobile Suit Gundam | 4 |
 | NHK ni Youkoso! | 1 |
 | One Outs | 1 |
+| Panty & Stocking with Garterbelt | 1 |
 | Perfect Blue | 2 |
 | Princess Arete | 1 |
-| Princess Tutu | 4 |
+| Princess Tutu | 5 |
 | Sayonara Zetsubou Sensei | 2 |
 | Seirei no Moribito | 1 |
 | Sen to Chihiro no Kamikakushi | 1 |
@@ -52,6 +52,7 @@
 | Texhnolyze | 1 |
 | To LOVE-Ru Darkness | 1 |
 | Top wo Nerae! Gunbuster! | 1 |
+| Uchuu Kyoudai | 2 |
 | Uchuu Senkan Yamato | 4 |
 | Usagi Drop | 2 |
 | Yes! Precure 5 | 1 |
@@ -61,9 +62,8 @@
 | :---- | :---: |
 | 7 Billion Needles | 1 |
 | Berserk | 3 |
-| BLAME! | 1 |
-| Devilman | 2 |
-| Eden: It's an Endless World! | 4 |
+| BLAME! | 2 |
+| Devilman | 4 |
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
 | Hitsuji no Uta | 2 |
@@ -92,8 +92,8 @@
 | To LOVE-Ru Darkness | 1 |
 | Vinland Saga | 1 |
 | Yakitate!! Japan | 1 |
-| Yuunagi no Machi, Sakura no Kuni | 1 |
-| Zaregoto | 1 |
+| Yuunagi no Machi, Sakura no Kuni | 2 |
+| Zaregoto (LN) | 2 |
 
 ### Topics
 | Title¹ | Count |
@@ -105,17 +105,18 @@
 | Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
 | [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 4 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 5 |
+| Can style be substance? | 5 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | How should length affect one's judgement of a piece of work. | 2 |
-| [Increasing Sequels](http://myanimelist.net/forum/?topicid=1135453#msg29808235) | 2 |
+| [Increasing Sequels](http://myanimelist.net/forum/?topicid=1135453#msg29808235) | 3 |
+| Is an animanga being different an inherently good thing? | 1 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
-| [Self-insertion](http://myanimelist.net/forum/?topicid=732047#msg27850953) | 5 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
@@ -123,9 +124,9 @@
 | The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
 | The length of anime series | 1 |
-| this anime is (not) made for you | 2 |
+| this anime was (not) made for you | 4 |
 | To what extent is creativity important in a story? | 1 |
-| [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=768457#msg28342313) | 2 |
+| [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=768457#msg28342313) | 3 |
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What does it mean to be a critic? How do you see criticism? | 1 |
 | What makes a main character a main character? | 1 |
