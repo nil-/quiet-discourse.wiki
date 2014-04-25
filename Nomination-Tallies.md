@@ -39,7 +39,6 @@
 | Panty & Stocking with Garterbelt | 1 |
 | Perfect Blue | 2 |
 | Princess Arete | 1 |
-| Princess Tutu | 5 |
 | Sayonara Zetsubou Sensei | 2 |
 | Seirei no Moribito | 1 |
 | Sen to Chihiro no Kamikakushi | 1 |
@@ -63,7 +62,6 @@
 | 7 Billion Needles | 1 |
 | Berserk | 3 |
 | BLAME! | 2 |
-| Devilman | 4 |
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
 | Hitsuji no Uta | 2 |
@@ -105,7 +103,6 @@
 | Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
 | [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 4 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 5 |
-| Can style be substance? | 5 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
