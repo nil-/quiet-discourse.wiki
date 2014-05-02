@@ -9,6 +9,7 @@
 | Anne no Nikki | 4 |
 | Aoki Honoo | 1 |
 | Area 88 | 2 |
+| Aria | 2 |
 | Aria the Origination | 3 |
 | Aru Tabibito no Nikki | 2 |
 | Black Lagoon | 1 |
@@ -22,9 +23,10 @@
 | Hana Yori Dango | 1 |
 | Haibane Renmei | 3 |
 | Hentai Ouji to Warawanai Neko | 1 |
+| High School DxD | 1 |
 | Hyouka | 3 |
 | Jojo's Bizarre Adventure (2012) | 3 |
-| Kaiba | 3 |
+| Kaiba | 4 |
 | Kimi to Boku | 2 |
 | Koi Kaze | 1 |
 | Kotonoha no Niwa | 1 |
@@ -50,6 +52,7 @@
 | Tenshi no Tamago | 3 |
 | Texhnolyze | 1 |
 | To LOVE-Ru Darkness | 1 |
+| Tonari no Kaibutsu-kun | 1 |
 | Top wo Nerae! Gunbuster! | 1 |
 | Uchuu Kyoudai | 2 |
 | Uchuu Senkan Yamato | 4 |
@@ -62,6 +65,7 @@
 | 7 Billion Needles | 1 |
 | Berserk | 3 |
 | BLAME! | 2 |
+| Dorohedoro | 1 |
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
 | Hitsuji no Uta | 2 |
@@ -86,11 +90,11 @@
 | Sora no Otoshimono | 1 |
 | Suzumiya Haruhi (Light Novels) | 3 |
 | Taiyou no Uta | 1 |
-| The World God Only Knows | 1 |
+| The World God Only Knows | 2 |
 | To LOVE-Ru Darkness | 1 |
 | Vinland Saga | 1 |
 | Yakitate!! Japan | 1 |
-| Yuunagi no Machi, Sakura no Kuni | 2 |
+| Yuunagi no Machi, Sakura no Kuni | 3 |
 | Zaregoto (LN) | 2 |
 
 ### Topics
@@ -101,6 +105,7 @@
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
 | Approaching anime that is not narrative-driven | 1 |
 | Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
+| azumanga-on! sketch trick: zenkoku-hen ♪♪ the origination: bois are (not) allowed | 1 |
 | [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 4 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 5 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
@@ -109,7 +114,7 @@
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | How should length affect one's judgement of a piece of work. | 2 |
-| [Increasing Sequels](http://myanimelist.net/forum/?topicid=1135453#msg29808235) | 3 |
+| [Increasing Sequels](http://myanimelist.net/forum/?topicid=1135453#msg29808235) | 4 |
 | Is an animanga being different an inherently good thing? | 1 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
@@ -121,7 +126,7 @@
 | The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
 | The length of anime series | 1 |
-| this anime was (not) made for you | 4 |
+| this anime was (not) made for you | 6 |
 | To what extent is creativity important in a story? | 1 |
 | [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=768457#msg28342313) | 3 |
 | What anime deserves to be in the Big Three but is not? | 1 |
@@ -129,6 +134,7 @@
 | What makes a main character a main character? | 1 |
 | [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg29642361) | 1 |
 | What really defines "pandering"? | 1 |
+| [What's the best forum, site, blog for anime discussion that you've experienced?](http://myanimelist.net/forum/?topicid=1158363&show=0#msg30434467) | 1 |
 | Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
 
 [1] Any topic proposal with additional information—that is, a short description or a full prompt—has a link directing to it.
