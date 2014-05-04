@@ -1,1 +1,1 @@
-Welcome to the quiet-discourse wiki! (The homepage sucks. Refer to the pages you can click on the right dropdown menu.)
+Welcome to the quiet-discourse wiki! (The homepage sucks. Checkout the pages on the right dropdown menu.)
