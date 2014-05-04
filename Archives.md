@@ -70,4 +70,14 @@
 ### Events
 | Title | Date |
 | :---- | :--: |
-| [2013: Anime of the Year](https://github.com/nil-/quiet-discourse/wiki/2013:-Anime-of-the-Year-Awards) | 1/31/14 |
+| [2013: Anime of the Year Results](https://github.com/nil-/quiet-discourse/wiki/2013:-Anime-of-the-Year-Awards) | 1/31/14 |
+| [2013: Anime of the Year](http://myanimelist.net/forum/?topicid=719575) | 1/3/14 |
+| [2013: Best Story](http://myanimelist.net/forum/?topicid=719587) | 1/3/14 |
+| [2013: Best Cast](http://myanimelist.net/forum/?topicid=719593) | 1/3/14 |
+| [2013: Best Main Character](http://myanimelist.net/forum/?topicid=719605) | 1/3/14 |
+| [2013: Best Supporting Character](http://myanimelist.net/forum/?topicid=719609) | 1/3/14 |
+| [2013: Best Visuals](http://myanimelist.net/forum/?topicid=719577) | 1/3/14 |
+| [2013: Best Sound](http://myanimelist.net/forum/?topicid=719599) | 1/3/14 |
+| [2013: Worst Anime of the Year](http://myanimelist.net/forum/?topicid=719585) | 1/3/14 |
+| [2013: Biggest Pleasant Surprise](http://myanimelist.net/forum/?topicid=719615) | 1/3/14 |
+| [2013: Biggest Disappointment](http://myanimelist.net/forum/?topicid=719623) | 1/3/14 |
