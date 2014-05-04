@@ -1,1 +1,1 @@
-Welcome to the quiet-discourse wiki! (The homepage sucks. Refer to [Pages](https://github.com/nil-/quiet-discourse/wiki/_pages).)
+Welcome to the quiet-discourse wiki! (The homepage sucks. Refer to the pages you can click on the right dropdown menu.)
