@@ -26,7 +26,6 @@
 | High School DxD | 1 |
 | Hyouka | 3 |
 | Jojo's Bizarre Adventure (2012) | 3 |
-| Kaiba | 4 |
 | Kimi to Boku | 2 |
 | Koi Kaze | 1 |
 | Kotonoha no Niwa | 1 |
@@ -88,7 +87,6 @@
 | Shin Angyo Onshi | 2 |
 | Solanin | 2 |
 | Sora no Otoshimono | 1 |
-| Suzumiya Haruhi (Light Novels) | 3 |
 | Taiyou no Uta | 1 |
 | The World God Only Knows | 2 |
 | To LOVE-Ru Darkness | 1 |
@@ -126,7 +124,6 @@
 | The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
 | The length of anime series | 1 |
-| this anime was (not) made for you | 6 |
 | To what extent is creativity important in a story? | 1 |
 | [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=768457#msg28342313) | 3 |
 | What anime deserves to be in the Big Three but is not? | 1 |
