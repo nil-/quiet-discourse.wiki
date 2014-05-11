@@ -17,6 +17,7 @@
 | [Mimi wo Sumaseba](http://myanimelist.net/forum/?topicid=768705) | 4 | 4 | 1/31/14 |
 | [Nichijou](http://myanimelist.net/forum/?topicid=714123) | 6 | 6 | 12/27/13 |
 | [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | 12/18/13 |
+| [Princess Tutu](http://myanimelist.net/forum/?topicid=1158377) | 1 | 1 | 4/25/14 |
 | [Seikai no Senki](http://myanimelist.net/forum/?topicid=1127241) | 0 | 0 | 3/29/14 |
 | [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 7 | 1/10/14 |
 | [Uchuu Senkan Yamato 2199](http://myanimelist.net/forum/?topicid=1069173) | 0 | 0 | 2/21/14 |
@@ -27,6 +28,7 @@
 | :---- | :-------: | :-------------------: | :---------: |
 | [Aku no Hana](http://myanimelist.net/forum/?topicid=725995) | 7 | 6 | 1/10/14 |
 | [Becchin to Mandala](http://myanimelist.net/forum/?topicid=1084055)| 0 | 0 | 2/28/14 |
+| [Devilman](http://myanimelist.net/forum/?topicid=1158379) | 6 | 3 | 4/25/14 |
 | [Eden: It's an Endless World!](http://myanimelist.net/forum/?topicid=1152129) | 2 | 2 | 4/18/14 |
 | [Eyeshield 21](http://myanimelist.net/forum/?topicid=866275) | 3 | 3 | 2/7/14 |
 | [Gogo Monster](http://myanimelist.net/forum/?topicid=933939) | 0 | 0 | 2/14/14 |
@@ -52,6 +54,7 @@
 | [Are pacing issues more critical for anime than manga?](http://myanimelist.net/forum/?topicid=866319) | 12 | 10 | 2/7/14 |
 | [Are Some Genres Inherently Bad?](http://myanimelist.net/forum/?topicid=732055) | 28 | 17 | 1/17/14 |
 | [Are the three great shounen worth the hype?](http://myanimelist.net/forum/?topicid=1084063) | 4 | 4 | 2/28/14 |
+| [Can style be substance?](http://myanimelist.net/forum/?topicid=1158381) | 9 | 8 | 4/25/14 |
 | [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | 12/27/13 |
 | [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | 1/10/14 |
 | [Directorial Influence When Adapting Works](http://myanimelist.net/forum/?topicid=933941) | 5 | 4 | 2/14/14 |
