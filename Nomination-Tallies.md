@@ -67,7 +67,6 @@
 | :---- | :---: |
 | 7 Billion Needles | 1 |
 | Battle Royale | 1 |
-| Berserk | 3 |
 | BLAME! | 2 |
 | Dorohedoro | 3 |
 | Hana Yori Dango | 1 |
