@@ -6,7 +6,6 @@
 ### Anime
 | Title | Count |
 | :---- | :---: |
-| Anne no Nikki | 6 |
 | Aoki Honoo | 1 |
 | Area 88 | 2 |
 | Aria | 3 |
@@ -26,7 +25,6 @@
 | Hentai Ouji to Warawanai Neko | 2 |
 | High School DxD | 1 |
 | Hyouka | 3 |
-| Jojo's Bizarre Adventure (2012) | 4 |
 | Kimi to Boku | 2 |
 | Koi Kaze | 1 |
 | Kotonoha no Niwa | 1 |
@@ -97,7 +95,6 @@
 | To LOVE-Ru Darkness | 1 |
 | Vinland Saga | 1 |
 | Yakitate!! Japan | 1 |
-| Yuunagi no Machi, Sakura no Kuni | 4 |
 | Zaregoto (LN) | 2 |
 
 ### Topics
@@ -108,7 +105,6 @@
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
 | Approaching anime that is not narrative-driven | 1 |
 | Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
-| azumanga-on! sketch trick: zenkoku-hen ♪♪ the origination: bois are (not) allowed | 4 |
 | [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 4 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 5 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
@@ -118,7 +114,6 @@
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
 | How should length affect one's judgement of a piece of work. | 2 |
-| [Escalating Sequels](http://myanimelist.net/forum/?topicid=1135453#msg29808235) | 8 |
 | Is an animanga being different an inherently good thing? | 1 |
 | Is product placement in anime harmful? | 1 |
 | Love Triangles | 1 |
