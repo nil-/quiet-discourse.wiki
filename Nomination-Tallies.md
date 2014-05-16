@@ -6,7 +6,7 @@
 ### Anime
 | Title | Count |
 | :---- | :---: |
-| Anne no Nikki | 4 |
+| Anne no Nikki | 6 |
 | Aoki Honoo | 1 |
 | Area 88 | 2 |
 | Aria | 3 |
@@ -23,7 +23,7 @@
 | Fuujin Monogatari | 1 |
 | Hana Yori Dango | 1 |
 | Haibane Renmei | 3 |
-| Hentai Ouji to Warawanai Neko | 1 |
+| Hentai Ouji to Warawanai Neko | 2 |
 | High School DxD | 1 |
 | Hyouka | 3 |
 | Jojo's Bizarre Adventure (2012) | 4 |
@@ -43,7 +43,7 @@
 | Panty & Stocking with Garterbelt | 1 |
 | Perfect Blue | 2 |
 | Princess Arete | 1 |
-| Sayonara Zetsubou Sensei | 2 |
+| Sayonara Zetsubou Sensei | 3 |
 | Seirei no Moribito | 1 |
 | Sen to Chihiro no Kamikakushi | 1 |
 | Serial Experiments Lain | 1 |
@@ -90,7 +90,7 @@
 | Scientia | 1 |
 | Sekai no Owari to Yoake Mae | 1 |
 | Shin Angyo Onshi | 2 |
-| Solanin | 2 |
+| Solanin | 3 |
 | Sora no Otoshimono | 1 |
 | Taiyou no Uta | 1 |
 | The World God Only Knows | 2 |
@@ -108,7 +108,7 @@
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
 | Approaching anime that is not narrative-driven | 1 |
 | Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
-| azumanga-on! sketch trick: zenkoku-hen ♪♪ the origination: bois are (not) allowed | 3 |
+| azumanga-on! sketch trick: zenkoku-hen ♪♪ the origination: bois are (not) allowed | 4 |
 | [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 4 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 5 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
@@ -116,11 +116,13 @@
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
+| [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
 | How should length affect one's judgement of a piece of work. | 2 |
 | [Escalating Sequels](http://myanimelist.net/forum/?topicid=1135453#msg29808235) | 8 |
 | Is an animanga being different an inherently good thing? | 1 |
 | Is product placement in anime harmful? | 1 |
 | Love Triangles | 1 |
+| live action adaptations | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
@@ -134,6 +136,7 @@
 | [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=768457#msg28342313) | 3 |
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What does it mean to be a critic? How do you see criticism? | 1 |
+| What is it with Japanese people and cats? | 2 |
 | What makes a main character a main character? | 1 |
 | [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg29642361) | 1 |
 | What really defines "pandering"? | 1 |
