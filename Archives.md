@@ -9,6 +9,7 @@
 | [Dareka no Manazashi](http://myanimelist.net/forum/?topicid=1084053) | 10 | 8 | 2/28/14 |
 | [Eureka Seven](http://myanimelist.net/forum/?topicid=1115757) | 2 | 2 | 3/22/14 |
 | [Gatchaman Crowds](http://myanimelist.net/forum/?topicid=1095699) | 7 | 7 | 3/7/14 |
+| [Kaiba] (http://myanimelist.net/forum/?topicid=1164251) | 3 | 3 |  5/2/14 |
 | [Kino no Tabi: The Beautiful World ](http://myanimelist.net/forum/?topicid=732063) | 13 | 8 | 1/17/14 |
 | [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 7 | 12/18/13 |
 | [Maria-sama ga Miteru 3rd](http://myanimelist.net/forum/?topicid=741619) | 3 | 2 | 1/24/13 |
@@ -42,6 +43,7 @@
 | [Oyasumi Punpun](http://myanimelist.net/forum/?topicid=732057) | 2 | 2 | 1/17/14 |
 | [Sanctuary](http://myanimelist.net/forum/?topicid=1135457) | 7 | 5 | 4/4/14 |
 | [Sunny](http://myanimelist.net/forum/?topicid=741595) | 0 | 0 | 1/24/14 |
+| [Suzumiya Haruhi] (http://myanimelist.net/forum/?topicid=1164255) | 9 | 4 | 5/2/14 |
 | [Uzumaki](http://myanimelist.net/forum/?topicid=866303) | 4 | 4 | 2/7/14 |
 | [Watashitachi no Shiawase na Jikan](http://myanimelist.net/forum/?topicid=708231) | 7 | 7 | 12/18/13 |
 | [Yokohama Kaidashi Kikou](http://myanimelist.net/forum/?topicid=1084059) | 2 | 2 | 2/28/14 |
@@ -67,6 +69,7 @@
 | [Plot Holes](http://myanimelist.net/forum/?topicid=1069175) | 9 | 8 | 2/21/14 |
 | [Self-insertion](http://myanimelist.net/forum/?topicid=1152133) | 10 | 7 | 4/18/14 |
 | [THE VAGUENESS OF THE SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=1142961) | 12 | 8 | 4/11/14 |
+| [this anime was (not) made for you] (http://myanimelist.net/forum/?topicid=1164249) | 12 | 7 | 5/2/14 |
 | [Timeskips](http://myanimelist.net/forum/?topicid=1115759) | 3 | 3 | 3/22/14 |
 | [What part do online communities play (for example MAL) in the anime industry?](http://myanimelist.net/forum/?topicid=1108961) | 4 | 3 | 3/14/14 |
 
