@@ -68,7 +68,7 @@
 | :---- | :---: |
 | 7 Billion Needles | 1 |
 | Battle Royale | 1 |
-| BLAME! | 2 |
+| BLAME! | 4 |
 | Dorohedoro | 3 |
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
