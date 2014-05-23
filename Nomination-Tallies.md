@@ -13,6 +13,7 @@
 | Aru Tabibito no Nikki | 2 |
 | Black Lagoon | 1 |
 | Bokurano | 1 |
+| Cowboy Bebop | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
 | Ergo Proxy | 1 |
 | Fancy Lala | 1 |
@@ -30,6 +31,7 @@
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
 | Kuuchuu Buranko | 2 |
+| Madoka Movie 3 | 1 |
 | Mahou Shoujo Madoka★Magica | 3 |
 | Mars of Destruction | 1 |
 | Mawaru Penguindrum | 2 |
