@@ -118,7 +118,7 @@
 | Is product placement in anime harmful? | 1 |
 | Love Triangles | 1 |
 | live action adaptations | 1 |
-| Opinions honorifics in anime and manga translations? | 2 |
+| [Opinions honorifics in anime and manga translations?] (myanimelist.net/forum/?topicid=1178141#msg30899487) | 2 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
