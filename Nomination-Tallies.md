@@ -77,6 +77,7 @@
 | Kiniro Mosaic | 1 |
 | Le Théâtre de A | 2 |
 | Marie no Kanaderu Ongaku | 2 |
+| Mobile Suit Zeta Gundam | 1 |
 | Mushishi | 1 |
 | Neon Genesis Evangelion | 1 |
 | Netsutai no Citron | 2 |
@@ -106,7 +107,6 @@
 | Approaching anime that is not narrative-driven | 1 |
 | Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
 | [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 4 |
-| [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=725991#msg27606037) | 5 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
