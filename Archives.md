@@ -9,6 +9,7 @@
 | [Dareka no Manazashi](http://myanimelist.net/forum/?topicid=1084053) | 10 | 8 | 2/28/14 |
 | [Eureka Seven](http://myanimelist.net/forum/?topicid=1115757) | 2 | 2 | 3/22/14 |
 | [Gatchaman Crowds](http://myanimelist.net/forum/?topicid=1095699) | 7 | 7 | 3/7/14 |
+| [Jojo's Bizarre Adventure (2012)](http://myanimelist.net/forum/?topicid=1170829) | 4 | 4 | 5/10/14 |
 | [Kaiba] (http://myanimelist.net/forum/?topicid=1164251) | 3 | 3 |  5/2/14 |
 | [Kino no Tabi: The Beautiful World ](http://myanimelist.net/forum/?topicid=732063) | 13 | 8 | 1/17/14 |
 | [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 7 | 12/18/13 |
@@ -47,6 +48,7 @@
 | [Uzumaki](http://myanimelist.net/forum/?topicid=866303) | 4 | 4 | 2/7/14 |
 | [Watashitachi no Shiawase na Jikan](http://myanimelist.net/forum/?topicid=708231) | 7 | 7 | 12/18/13 |
 | [Yokohama Kaidashi Kikou](http://myanimelist.net/forum/?topicid=1084059) | 2 | 2 | 2/28/14 |
+| [Yuunagi no Machi Sakura no Kuni](http://myanimelist.net/forum/?topicid=1170843) | 3 | 3 | 5/10/14 |
 
 ### Topics
 
@@ -61,6 +63,7 @@
 | [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | 1/10/14 |
 | [Directorial Influence When Adapting Works](http://myanimelist.net/forum/?topicid=933941) | 5 | 4 | 2/14/14 |
 | [Does an anime need strong characters in order to stand out?](http://myanimelist.net/forum/?topicid=1127257) | 4 | 4 | 3/29/14 |
+| [Escalating Sequels](http://myanimelist.net/forum/?topicid=1170851) | 7 | 5 | 5/10/14 |
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=1095703) | 12 | 7 | 3/7/14 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | 12/18/13 |
 | [Non-Sexual Fanservice](http://myanimelist.net/forum/?topicid=741547) | 6 | 6 | 12/24/14 |
