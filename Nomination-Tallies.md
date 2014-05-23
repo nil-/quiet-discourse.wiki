@@ -41,7 +41,7 @@
 | Panty & Stocking with Garterbelt | 1 |
 | Perfect Blue | 2 |
 | Princess Arete | 1 |
-| Sayonara Zetsubou Sensei | 3 |
+| Sayonara Zetsubou Sensei | 6 |
 | Seirei no Moribito | 1 |
 | Sen to Chihiro no Kamikakushi | 1 |
 | Serial Experiments Lain | 1 |
