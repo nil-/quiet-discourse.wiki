@@ -9,7 +9,7 @@
 | Aoki Honoo | 1 |
 | Area 88 | 2 |
 | Aria | 3 |
-| Aria the Origination | 3 |
+| Aria the Origination | 4 |
 | Aru Tabibito no Nikki | 2 |
 | Black Lagoon | 1 |
 | Bokurano | 1 |
@@ -47,6 +47,7 @@
 | Serial Experiments Lain | 1 |
 | Shigurui | 1 |
 | Sora no Otoshimono | 1 |
+| Soredemo Machi wa Mawatteiru | 1 |
 | Suzumiya Haruhi no Yuuutsu | 2 |
 | Tengen Toppa Gurren Lagann | 1 |
 | Tenshi no Tamago | 3 |
