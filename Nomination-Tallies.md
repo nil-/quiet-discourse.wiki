@@ -8,8 +8,6 @@
 | :---- | :---: |
 | Aoki Honoo | 1 |
 | Area 88 | 2 |
-| Aria | 3 |
-| Aria the Origination | 4 |
 | Aru Tabibito no Nikki | 2 |
 | Black Lagoon | 1 |
 | Bokurano | 1 |
@@ -68,7 +66,6 @@
 | :---- | :---: |
 | 7 Billion Needles | 1 |
 | Battle Royale | 1 |
-| BLAME! | 4 |
 | Dorohedoro | 3 |
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
