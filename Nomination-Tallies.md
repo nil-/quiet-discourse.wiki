@@ -6,6 +6,7 @@
 ### Anime
 | Title | Count |
 | :---- | :---: |
+| Akage no Anne | 1 |
 | Aoki Honoo | 1 |
 | Area 88 | 2 |
 | Aru Tabibito no Nikki | 2 |
@@ -13,6 +14,7 @@
 | Bokurano | 1 |
 | Cowboy Bebop | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
+| Durarara!! | 2 |
 | Ergo Proxy | 1 |
 | Fancy Lala | 1 |
 | Gankutsuou | 2 |
@@ -35,13 +37,15 @@
 | Mawaru Penguindrum | 2 |
 | Memories | 1 |
 | Mobile Police Patlabor 2: The Movie | 1 |
+| Mobile Suit Zeta Gundam | 2 |
 | NHK ni Youkoso! | 1 |
+| Ojamajo Doremi | 1 |
 | One Outs | 1 |
 | Ookami to Koushinryou | 2 |
 | Panty & Stocking with Garterbelt | 1 |
 | Perfect Blue | 2 |
 | Princess Arete | 1 |
-| Sayonara Zetsubou Sensei | 6 |
+| Sayonara Zetsubou Sensei | 8 |
 | Seirei no Moribito | 1 |
 | Sen to Chihiro no Kamikakushi | 1 |
 | Serial Experiments Lain | 1 |
@@ -77,7 +81,7 @@
 | Kiniro Mosaic | 1 |
 | Le Théâtre de A | 2 |
 | Marie no Kanaderu Ongaku | 2 |
-| Mobile Suit Zeta Gundam | 1 |
+| Monster | 1 |
 | Mushishi | 1 |
 | Neon Genesis Evangelion | 1 |
 | Netsutai no Citron | 2 |
@@ -118,7 +122,7 @@
 | Is product placement in anime harmful? | 1 |
 | Love Triangles | 1 |
 | live action adaptations | 1 |
-| [Opinions honorifics in anime and manga translations?] (http://myanimelist.net/forum/?topicid=1178141#msg30899487) | 2 |
+| [Opinions honorifics in anime and manga translations?] (http://myanimelist.net/forum/?topicid=1178141#msg30899487) | 5 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
