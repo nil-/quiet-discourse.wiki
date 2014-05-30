@@ -45,7 +45,6 @@
 | Panty & Stocking with Garterbelt | 1 |
 | Perfect Blue | 2 |
 | Princess Arete | 1 |
-| Sayonara Zetsubou Sensei | 8 |
 | Seirei no Moribito | 1 |
 | Sen to Chihiro no Kamikakushi | 1 |
 | Serial Experiments Lain | 1 |
@@ -93,7 +92,6 @@
 | Scientia | 1 |
 | Sekai no Owari to Yoake Mae | 1 |
 | Shin Angyo Onshi | 2 |
-| Solanin | 3 |
 | Sora no Otoshimono | 1 |
 | Taiyou no Uta | 1 |
 | The World God Only Knows | 2 |
@@ -122,7 +120,6 @@
 | Is product placement in anime harmful? | 1 |
 | Love Triangles | 1 |
 | live action adaptations | 1 |
-| [Opinions honorifics in anime and manga translations?] (http://myanimelist.net/forum/?topicid=1178141#msg30899487) | 5 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
