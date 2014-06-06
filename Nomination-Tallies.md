@@ -14,12 +14,13 @@
 | Bokurano | 1 |
 | Cowboy Bebop | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
-| Durarara!! | 2 |
+| Durarara!! | 3 |
 | Ergo Proxy | 1 |
 | Fancy Lala | 1 |
 | Gankutsuou | 2 |
 | Ghost in the Shell: Stand Alone Complex | 3 |
-| FLCL | 2 |
+| Girls und Panzer | 1 |
+| FLCL | 3 |
 | Fuujin Monogatari | 1 |
 | Hana Yori Dango | 1 |
 | Haibane Renmei | 3 |
@@ -31,7 +32,7 @@
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
 | Kuuchuu Buranko | 2 |
-| Madoka Movie 3 | 1 |
+| Madoka Movie 3 | 2 |
 | Mahou Shoujo Madoka★Magica | 3 |
 | Mars of Destruction | 1 |
 | Mawaru Penguindrum | 2 |
@@ -39,7 +40,7 @@
 | Mobile Police Patlabor 2: The Movie | 1 |
 | Mobile Suit Zeta Gundam | 2 |
 | NHK ni Youkoso! | 1 |
-| Ojamajo Doremi | 1 |
+| Ojamajo Doremi | 2 |
 | One Outs | 1 |
 | Ookami to Koushinryou | 2 |
 | Panty & Stocking with Garterbelt | 1 |
@@ -50,7 +51,7 @@
 | Serial Experiments Lain | 1 |
 | Shigurui | 1 |
 | Sora no Otoshimono | 1 |
-| Soredemo Machi wa Mawatteiru | 1 |
+| Soredemo Machi wa Mawatteiru | 3 |
 | Suzumiya Haruhi no Yuuutsu | 2 |
 | Tengen Toppa Gurren Lagann | 1 |
 | Tenshi no Tamago | 3 |
@@ -59,6 +60,7 @@
 | Tonari no Kaibutsu-kun | 1 |
 | Top wo Nerae! Gunbuster! | 1 |
 | Toward the Terra (2007) | 1 |
+| Tsui no Sora | 1 |
 | Uchuu Kyoudai | 2 |
 | Uchuu Senkan Yamato | 4 |
 | Usagi Drop | 2 |
@@ -108,6 +110,7 @@
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
 | Approaching anime that is not narrative-driven | 1 |
 | Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
+| [Beep bop a boo bop a wam bam "ting"~?! :O](http://myanimelist.net/forum/?topicid=1190421#msg31260117) | 4 |
 | [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 4 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
