@@ -5,6 +5,7 @@
 | [Aikatsu!](http://myanimelist.net/forum/?topicid=1108947) | 0 | 0 | 3/14/14 |
 | [Anne no Nikki](http://myanimelist.net/forum/?topicid=1178139) | 2 | 2 | 5/16/14 |
 | [Arakawa Under the Bridge](http://myanimelist.net/forum/?topicid=1135449) | 5 | 5 | 4/4/14 |
+| [Aria](http://myanimelist.net/forum/?topicid=1184901) | 1 | 1 | 5/23/14 |
 | [Baccano!](http://myanimelist.net/forum/?topicid=866253) | 7 | 5 | 2/8/14 |
 | [Code Geass](http://myanimelist.net/forum/?topicid=1142955) | 17 | 10 | 4/11/14 |
 | [Dareka no Manazashi](http://myanimelist.net/forum/?topicid=1084053) | 10 | 8 | 2/28/14 |
@@ -32,6 +33,7 @@
 | [Aku no Hana](http://myanimelist.net/forum/?topicid=725995) | 7 | 6 | 1/10/14 |
 | [Becchin to Mandala](http://myanimelist.net/forum/?topicid=1084055)| 0 | 0 | 2/28/14 |
 | [Berserk](http://myanimelist.net/forum/?topicid=1164259) | 8 | 6 | 5/2/14 |
+| [Blame!](http://myanimelist.net/forum/?topicid=1184905) | 1 | 1 | 5/23/14 |
 | [Devilman](http://myanimelist.net/forum/?topicid=1158379) | 6 | 3 | 4/25/14 |
 | [Eden: It's an Endless World!](http://myanimelist.net/forum/?topicid=1152129) | 2 | 2 | 4/18/14 |
 | [Eyeshield 21](http://myanimelist.net/forum/?topicid=866275) | 3 | 3 | 2/7/14 |
@@ -61,6 +63,7 @@
 | [Are Some Genres Inherently Bad?](http://myanimelist.net/forum/?topicid=732055) | 28 | 17 | 1/17/14 |
 | [Are the three great shounen worth the hype?](http://myanimelist.net/forum/?topicid=1084063) | 4 | 4 | 2/28/14 |
 | [azumanga-on! sketch trick: zenkoku-hen ♪♪ the origination: bois are (not) allowed](http://myanimelist.net/forum/?topicid=1178209) | 3 | 3 | 5/16/14 |
+| [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=1184909) | 9 | 8 | 5/23/14 |
 | [Can style be substance?](http://myanimelist.net/forum/?topicid=1158381) | 9 | 8 | 4/25/14 |
 | [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | 12/27/13 |
 | [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | 1/10/14 |
