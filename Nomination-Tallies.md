@@ -89,7 +89,6 @@
 | Ookami to Koushinryou | 1 |
 | Ritz | 1 |
 | Saikyou Densetsu Kurosawa | 1 |
-| Saturn Apartments | 3 |
 | Scientia | 1 |
 | Sekai no Owari to Yoake Mae | 1 |
 | Shin Angyo Onshi | 2 |
