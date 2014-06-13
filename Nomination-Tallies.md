@@ -20,7 +20,7 @@
 | Gankutsuou | 2 |
 | Ghost in the Shell: Stand Alone Complex | 3 |
 | Girls und Panzer | 1 |
-| FLCL | 3 |
+| FLCL | 4 |
 | Fuujin Monogatari | 1 |
 | Hana Yori Dango | 1 |
 | Haibane Renmei | 3 |
@@ -33,7 +33,7 @@
 | Koushoku Ichidai Otoko | 2 |
 | Kuuchuu Buranko | 2 |
 | Madoka Movie 3 | 2 |
-| Mahou Shoujo Madoka★Magica | 3 |
+| Mahou Shoujo Madoka★Magica | 4 |
 | Mars of Destruction | 1 |
 | Mawaru Penguindrum | 2 |
 | Memories | 1 |
@@ -42,6 +42,7 @@
 | NHK ni Youkoso! | 1 |
 | Ojamajo Doremi | 2 |
 | One Outs | 1 |
+| Onii-sama e | 1 |
 | Ookami to Koushinryou | 2 |
 | Panty & Stocking with Garterbelt | 1 |
 | Perfect Blue | 2 |
@@ -111,7 +112,8 @@
 | Approaching anime that is not narrative-driven | 1 |
 | Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
 | [Beep bop a boo bop a wam bam "ting"~?! :O](http://myanimelist.net/forum/?topicid=1190421#msg31260117) | 4 |
-| [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 4 |
+| [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1069153#msg28945157) | 7 |
+| [Can "anime" come from outside of Japan?, aka ughism> "is rwby anime???"](http://myanimelist.net/forum/?action=message&msgid=31547389) | 2 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
