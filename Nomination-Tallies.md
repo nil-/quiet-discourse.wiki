@@ -32,7 +32,6 @@
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
 | Kuuchuu Buranko | 2 |
-| Madoka Movie 3 | 2 |
 | Mahou Shoujo Madoka★Magica | 4 |
 | Mars of Destruction | 1 |
 | Mawaru Penguindrum | 2 |
