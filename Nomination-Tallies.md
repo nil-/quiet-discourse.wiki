@@ -72,7 +72,6 @@
 | :---- | :---: |
 | 7 Billion Needles | 1 |
 | Battle Royale | 1 |
-| Dorohedoro | 3 |
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
 | Hitsuji no Uta | 2 |
