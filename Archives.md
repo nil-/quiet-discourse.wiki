@@ -22,6 +22,7 @@
 | [Nichijou](http://myanimelist.net/forum/?topicid=714123) | 6 | 6 | 12/27/13 |
 | [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | 12/18/13 |
 | [Princess Tutu](http://myanimelist.net/forum/?topicid=1158377) | 1 | 1 | 4/25/14 |
+| [Sayonara Zetsubou Sensei](http://myanimelist.net/forum/?topicid=1190431) | 6 | 5 | 5/30/14 |
 | [Seikai no Senki](http://myanimelist.net/forum/?topicid=1127241) | 0 | 0 | 3/29/14 |
 | [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 7 | 1/10/14 |
 | [Uchuu Senkan Yamato 2199](http://myanimelist.net/forum/?topicid=1069173) | 0 | 0 | 2/21/14 |
@@ -47,6 +48,7 @@
 | [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | 3 | 12/18/13 |
 | [Oyasumi Punpun](http://myanimelist.net/forum/?topicid=732057) | 2 | 2 | 1/17/14 |
 | [Sanctuary](http://myanimelist.net/forum/?topicid=1135457) | 7 | 5 | 4/4/14 |
+| [Solanin](http://myanimelist.net/forum/?topicid=1190435) | 0 | 0 | 5/30/14 |
 | [Sunny](http://myanimelist.net/forum/?topicid=741595) | 0 | 0 | 1/24/14 |
 | [Suzumiya Haruhi] (http://myanimelist.net/forum/?topicid=1164255) | 9 | 4 | 5/2/14 |
 | [Uzumaki](http://myanimelist.net/forum/?topicid=866303) | 4 | 4 | 2/7/14 |
@@ -73,6 +75,7 @@
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=1095703) | 12 | 7 | 3/7/14 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | 12/18/13 |
 | [Non-Sexual Fanservice](http://myanimelist.net/forum/?topicid=741547) | 6 | 6 | 12/24/14 |
+| [Opinions on honorifics in anime/manga?](http://myanimelist.net/forum/?topicid=1190437) | 11 | 9 | 5/30/14 |
 | [OP/EDs](http://myanimelist.net/forum/?topicid=708179) | 13 | 13 | 12/18/13 |
 | [OVERANALYZING WORKS](http://myanimelist.net/forum/?topicid=768731) | 23 | 15 | 1/31/14 |
 | [Plot Holes](http://myanimelist.net/forum/?topicid=1069175) | 9 | 8 | 2/21/14 |
