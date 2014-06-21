@@ -16,7 +16,6 @@
 | Cowboy Bebop | 1 |
 | Danshi Koukousei no Nichijou | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
-| Durarara!! | 3 |
 | Ergo Proxy | 1 |
 | Fancy Lala | 1 |
 | Gankutsuou | 2 |
