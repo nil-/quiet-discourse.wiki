@@ -10,9 +10,11 @@
 | Aoki Honoo | 1 |
 | Area 88 | 2 |
 | Aru Tabibito no Nikki | 2 |
+| Berserk | 1 |
 | Black Lagoon | 1 |
 | Bokurano | 1 |
 | Cowboy Bebop | 1 |
+| Danshi Koukousei no Nichijou | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
 | Durarara!! | 3 |
 | Ergo Proxy | 1 |
@@ -36,12 +38,13 @@
 | Mars of Destruction | 1 |
 | Mawaru Penguindrum | 2 |
 | Memories | 1 |
+| Mind Game | 1 |
 | Mobile Police Patlabor 2: The Movie | 1 |
 | Mobile Suit Zeta Gundam | 2 |
 | NHK ni Youkoso! | 1 |
-| Ojamajo Doremi | 2 |
+| Ojamajo Doremi | 3 |
 | One Outs | 1 |
-| Onii-sama e | 1 |
+| Onii-sama e | 2 |
 | Ookami to Koushinryou | 2 |
 | Panty & Stocking with Garterbelt | 1 |
 | Perfect Blue | 2 |
@@ -87,6 +90,7 @@
 | Netsutai no Citron | 2 |
 | not simple | 1 |
 | Ookami to Koushinryou | 1 |
+| Onani Master Kurosawa | 1 |
 | Ritz | 1 |
 | Saikyou Densetsu Kurosawa | 1 |
 | Scientia | 1 |
@@ -108,7 +112,6 @@
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
 | Approaching anime that is not narrative-driven | 1 |
 | Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
-| [Beep bop a boo bop a wam bam "ting"~?! :O](http://myanimelist.net/forum/?topicid=1190421#msg31260117) | 4 |
 | [Can "anime" come from outside of Japan?, aka ughism> "is rwby anime???"](http://myanimelist.net/forum/?topicid=1195319#msg31547389) | 2 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
