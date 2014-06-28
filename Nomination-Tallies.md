@@ -126,7 +126,7 @@
 | live action adaptations | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
-| [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657)
+| [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657) | 1 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
