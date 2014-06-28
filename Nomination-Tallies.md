@@ -21,13 +21,12 @@
 | Gankutsuou | 2 |
 | Ghost in the Shell: Stand Alone Complex | 3 |
 | Girls und Panzer | 1 |
-| FLCL | 4 |
 | Fuujin Monogatari | 1 |
 | Hana Yori Dango | 1 |
 | Haibane Renmei | 3 |
 | Hentai Ouji to Warawanai Neko | 2 |
 | High School DxD | 1 |
-| Hyouka | 3 |
+| Hyouka | 4 |
 | Kimi to Boku | 2 |
 | Koi Kaze | 1 |
 | Kotonoha no Niwa | 1 |
@@ -37,13 +36,13 @@
 | Mars of Destruction | 1 |
 | Mawaru Penguindrum | 2 |
 | Memories | 1 |
-| Mind Game | 1 |
+| Mind Game | 2 |
 | Mobile Police Patlabor 2: The Movie | 1 |
 | Mobile Suit Zeta Gundam | 2 |
 | NHK ni Youkoso! | 1 |
 | Ojamajo Doremi | 3 |
 | One Outs | 1 |
-| Onii-sama e | 2 |
+| Onii-sama e | 4 |
 | Ookami to Koushinryou | 2 |
 | Panty & Stocking with Garterbelt | 1 |
 | Perfect Blue | 2 |
@@ -58,7 +57,7 @@
 | Tengen Toppa Gurren Lagann | 1 |
 | Tenshi no Tamago | 3 |
 | Texhnolyze | 1 |
-| To LOVE-Ru Darkness | 1 |
+| To LOVE-Ru Darkness | 2 |
 | Tonari no Kaibutsu-kun | 1 |
 | Top wo Nerae! Gunbuster! | 1 |
 | Toward the Terra (2007) | 1 |
@@ -82,15 +81,15 @@
 | Kare Kano | 1 |
 | Kiniro Mosaic | 1 |
 | Le Théâtre de A | 2 |
-| Marie no Kanaderu Ongaku | 2 |
 | Monster | 1 |
 | Mushishi | 1 |
-| Neon Genesis Evangelion | 1 |
+| Neon Genesis Evangelion | 2 |
 | Netsutai no Citron | 2 |
 | not simple | 1 |
 | Ookami to Koushinryou | 1 |
 | Onani Master Kurosawa | 1 |
 | Ritz | 1 |
+| Ryuushika Ryuushika | 1 |
 | Saikyou Densetsu Kurosawa | 1 |
 | Scientia | 1 |
 | Sekai no Owari to Yoake Mae | 1 |
@@ -119,15 +118,19 @@
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
 | How should length affect one's judgement of a piece of work. | 2 |
+| how well is lgbt portrayed in anime | 3
 | Is an animanga being different an inherently good thing? | 1 |
+| Is it possible for an "unbiased" review to exist? | 2 |
 | Is product placement in anime harmful? | 1 |
 | Love Triangles | 1 |
 | live action adaptations | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
+| [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657)
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
+| Storytelling in anime; does the show don't tell rule apply in anime as it does in novels, or is anime a medium that relies on exposition/something different entirely to gain an audience? | 1 |
 | [The Decline of Anime](http://myanimelist.net/forum/?topicid=714121#msg27358139) | 2 |
 | The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
@@ -136,7 +139,6 @@
 | [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=768457#msg28342313) | 3 |
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What does it mean to be a critic? How do you see criticism? | 1 |
-| What is it with Japanese people and cats? | 4 |
 | What makes a main character a main character? | 1 |
 | [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg29642361) | 1 |
 | What really defines "pandering"? | 1 |
