@@ -63,7 +63,6 @@
 | Toward the Terra (2007) | 1 |
 | Tsui no Sora | 1 |
 | Uchuu Kyoudai | 2 |
-| Uchuu Senkan Yamato | 4 |
 | Usagi Drop | 2 |
 | Yes! Precure 5 | 1 |
 
@@ -83,7 +82,6 @@
 | Le Théâtre de A | 2 |
 | Monster | 1 |
 | Mushishi | 1 |
-| Neon Genesis Evangelion | 2 |
 | Netsutai no Citron | 2 |
 | not simple | 1 |
 | Ookami to Koushinryou | 1 |
@@ -125,7 +123,6 @@
 | Love Triangles | 1 |
 | live action adaptations | 1 |
 | Perfect characters make the anime unlikable | 1 |
-| [Placing labels on Anime/Manga Titles](http://myanimelist.net/forum/?topicid=741459#msg27966661) | 4 |
 | [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657) | 1 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
