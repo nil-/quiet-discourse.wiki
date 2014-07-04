@@ -9,12 +9,15 @@
 | [Baccano!](http://myanimelist.net/forum/?topicid=866253) | 7 | 5 | 2/8/14 |
 | [Code Geass](http://myanimelist.net/forum/?topicid=1142955) | 17 | 10 | 4/11/14 |
 | [Dareka no Manazashi](http://myanimelist.net/forum/?topicid=1084053) | 10 | 8 | 2/28/14 |
+| [Durarara!!](http://myanimelist.net/forum/?topicid=1195339) | 4 | 4 | 06/06/14 |
 | [Eureka Seven](http://myanimelist.net/forum/?topicid=1115757) | 2 | 2 | 3/22/14 |
+| [FLCL](http://myanimelist.net/forum/?topicid=1204679) | 6 | 6 | 6/21/14 |
 | [Gatchaman Crowds](http://myanimelist.net/forum/?topicid=1095699) | 7 | 7 | 3/7/14 |
 | [Jojo's Bizarre Adventure (2012)](http://myanimelist.net/forum/?topicid=1170829) | 4 | 4 | 5/10/14 |
 | [Kaiba] (http://myanimelist.net/forum/?topicid=1164251) | 3 | 3 |  5/2/14 |
 | [Kino no Tabi: The Beautiful World ](http://myanimelist.net/forum/?topicid=732063) | 13 | 8 | 1/17/14 |
 | [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 7 | 12/18/13 |
+| [Madoka Movie 3](http://myanimelist.net/forum/?topicid=1199989) | 9 | 8 | 6/13/14 |
 | [Maria-sama ga Miteru 3rd](http://myanimelist.net/forum/?topicid=741619) | 3 | 2 | 1/24/13 |
 | [Mobile Suit Gundam](http://myanimelist.net/forum/?topicid=1152127) | 5 | 3 | 4/18/14 |
 | [Mushishi](http://myanimelist.net/forum/?topicid=933933) | 4 | 4 | 2/14/14 |
@@ -36,18 +39,21 @@
 | [Berserk](http://myanimelist.net/forum/?topicid=1164259) | 8 | 6 | 5/2/14 |
 | [Blame!](http://myanimelist.net/forum/?topicid=1184905) | 1 | 1 | 5/23/14 |
 | [Devilman](http://myanimelist.net/forum/?topicid=1158379) | 6 | 3 | 4/25/14 |
+| [Dorohedoro](http://myanimelist.net/forum/?topicid=1195331) | 1 | 1 | 6/6/14 |
 | [Eden: It's an Endless World!](http://myanimelist.net/forum/?topicid=1152129) | 2 | 2 | 4/18/14 |
 | [Eyeshield 21](http://myanimelist.net/forum/?topicid=866275) | 3 | 3 | 2/7/14 |
 | [Gogo Monster](http://myanimelist.net/forum/?topicid=933939) | 0 | 0 | 2/14/14 |
 | [Hotarubi no Mori e](http://myanimelist.net/forum/?topicid=1095719) | 3 | 3 | 3/7/14 |
 | [JoJo's Bizarre Adventure 7: Steel Ball Run](http://myanimelist.net/forum/?topicid=1095711) | 1 | 1 | 3/7/14 |
 | [Kaze no Tani no Nausicaa](http://myanimelist.net/forum/?topicid=1127251) | 0 | 0 | 3/29/14 |
+| [Marie no Kanaderu Ongaku](http://myanimelist.net/forum/?topicid=1204681) | 0 | 0 | 6/21/14 |
 | [Nijigahara Holograph](http://myanimelist.net/forum/?topicid=714125) | 3 | 3 | 12/27/13 |
 | [Nonnonba to Ore](http://myanimelist.net/forum/?topicid=768751) | 0 | 0 | 1/31/14 |
 | [Old Boy](http://myanimelist.net/forum/?topicid=1142959) | 1 | 1 | 4/11/14 |
 | [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | 3 | 12/18/13 |
 | [Oyasumi Punpun](http://myanimelist.net/forum/?topicid=732057) | 2 | 2 | 1/17/14 |
 | [Sanctuary](http://myanimelist.net/forum/?topicid=1135457) | 7 | 5 | 4/4/14 |
+| [Saturn Apartments](http://myanimelist.net/forum/?topicid=1199995) | 0 | 0 | 6/13/14 |
 | [Solanin](http://myanimelist.net/forum/?topicid=1190435) | 0 | 0 | 5/30/14 | 
 | [Sunny](http://myanimelist.net/forum/?topicid=741595) | 0 | 0 | 1/24/14 |
 | [Suzumiya Haruhi] (http://myanimelist.net/forum/?topicid=1164255) | 9 | 4 | 5/2/14 |
@@ -65,6 +71,8 @@
 | [Are Some Genres Inherently Bad?](http://myanimelist.net/forum/?topicid=732055) | 28 | 17 | 1/17/14 |
 | [Are the three great shounen worth the hype?](http://myanimelist.net/forum/?topicid=1084063) | 4 | 4 | 2/28/14 |
 | [azumanga-on! sketch trick: zenkoku-hen ♪♪ the origination: bois are (not) allowed](http://myanimelist.net/forum/?topicid=1178209) | 3 | 3 | 5/16/14 |
+| [Beep bop a boo bop a wam bam](http://myanimelist.net/forum/?topicid=1195333) | 9 | 8 | 6/6/14 |
+| [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1199999) | 5 | 5 | 6/14/14 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=1184909) | 9 | 8 | 5/23/14 |
 | [Can style be substance?](http://myanimelist.net/forum/?topicid=1158381) | 9 | 8 | 4/25/14 |
 | [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | 12/27/13 |
@@ -83,6 +91,7 @@
 | [THE VAGUENESS OF THE SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=1142961) | 12 | 8 | 4/11/14 |
 | [this anime was (not) made for you] (http://myanimelist.net/forum/?topicid=1164249) | 12 | 7 | 5/2/14 |
 | [Timeskips](http://myanimelist.net/forum/?topicid=1115759) | 3 | 3 | 3/22/14 |
+| [What is it with Japanese people and cats?](http://myanimelist.net/forum/?topicid=1204677) | 7 | 6 | 6/21/14 |
 | [What part do online communities play (for example MAL) in the anime industry?](http://myanimelist.net/forum/?topicid=1108961) | 4 | 3 | 3/14/14 |
 
 ### Events
