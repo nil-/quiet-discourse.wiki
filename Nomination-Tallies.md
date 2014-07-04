@@ -32,7 +32,6 @@
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
 | Kuuchuu Buranko | 2 |
-| Mahou Shoujo Madoka★Magica | 4 |
 | Mars of Destruction | 1 |
 | Mawaru Penguindrum | 2 |
 | Memories | 1 |
@@ -42,7 +41,7 @@
 | NHK ni Youkoso! | 1 |
 | Ojamajo Doremi | 3 |
 | One Outs | 1 |
-| Onii-sama e | 4 |
+| Onii-sama e | 5 |
 | Ookami to Koushinryou | 2 |
 | Panty & Stocking with Garterbelt | 1 |
 | Perfect Blue | 2 |
@@ -53,7 +52,7 @@
 | Shigurui | 1 |
 | Sora no Otoshimono | 1 |
 | Soredemo Machi wa Mawatteiru | 3 |
-| Suzumiya Haruhi no Yuuutsu | 2 |
+| Suzumiya Haruhi no Yuuutsu | 3 |
 | Tengen Toppa Gurren Lagann | 1 |
 | Tenshi no Tamago | 3 |
 | Texhnolyze | 1 |
@@ -87,7 +86,6 @@
 | Ookami to Koushinryou | 1 |
 | Onani Master Kurosawa | 1 |
 | Ritz | 1 |
-| Ryuushika Ryuushika | 1 |
 | Saikyou Densetsu Kurosawa | 1 |
 | Scientia | 1 |
 | Sekai no Owari to Yoake Mae | 1 |
@@ -116,13 +114,13 @@
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
 | How should length affect one's judgement of a piece of work. | 2 |
-| how well is lgbt portrayed in anime | 3
 | Is an animanga being different an inherently good thing? | 1 |
 | Is it possible for an "unbiased" review to exist? | 2 |
 | Is product placement in anime harmful? | 1 |
 | Love Triangles | 1 |
 | live action adaptations | 1 |
 | Perfect characters make the anime unlikable | 1 |
+| [Sanderson's Second Law of Magic - "Limitations are more important than powers."](http://myanimelist.net/forum/?topicid=1209197#msg32048565) | 2 |
 | [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657) | 1 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
@@ -141,6 +139,7 @@
 | What really defines "pandering"? | 1 |
 | [What's the best forum, site, blog for anime discussion that you've experienced?](http://myanimelist.net/forum/?topicid=1158363&show=0#msg30434467) | 1 |
 | What's with all the incest? | 1 |
+| When does “something for everyone” go from compliment to problem? | 1 |
 | Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
 
 [1] Any topic proposal with additional information—that is, a short description or a full prompt—has a link directing to it.
