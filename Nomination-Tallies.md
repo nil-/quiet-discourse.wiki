@@ -43,7 +43,6 @@
 | Mushishi Zoku Shou | 2 |
 | Ojamajo Doremi | 3 |
 | One Outs | 1 |
-| Onii-sama e | 6 |
 | Ookami to Koushinryou | 2 |
 | OreImo | 1 |
 | Panty & Stocking with Garterbelt | 1 |
@@ -78,7 +77,6 @@
 | Hitsuji no Uta | 2 |
 | Hotel | 1 |
 | Itou Junji no Neko Nikki: Yon & Mu | 1 |
-| Kayou Gogo 9-ji | 2 |
 | Kabu no Isaki | 1 |
 | Kare Kano | 1 |
 | Kiniro Mosaic | 1 |
@@ -121,7 +119,6 @@
 | Is an animanga being different an inherently good thing? | 1 |
 | Is it possible for an "unbiased" review to exist? | 2 |
 | Is product placement in anime harmful? | 1 |
-| Limitations are more important than powers. I'm digging this topic. | 3 |
 | live action adaptations | 1 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
