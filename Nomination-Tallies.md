@@ -6,6 +6,7 @@
 ### Anime
 | Title | Count |
 | :---- | :---: |
+| Acchi Kocchi | 1 |
 | Akage no Anne | 1 |
 | Aoki Honoo | 1 |
 | Area 88 | 2 |
@@ -39,10 +40,12 @@
 | Mobile Police Patlabor 2: The Movie | 1 |
 | Mobile Suit Zeta Gundam | 2 |
 | NHK ni Youkoso! | 1 |
+| Mushishi Zoku Shou | 2 |
 | Ojamajo Doremi | 3 |
 | One Outs | 1 |
-| Onii-sama e | 5 |
+| Onii-sama e | 6 |
 | Ookami to Koushinryou | 2 |
+| OreImo | 1 |
 | Panty & Stocking with Garterbelt | 1 |
 | Perfect Blue | 2 |
 | Princess Arete | 1 |
@@ -75,6 +78,7 @@
 | Hitsuji no Uta | 2 |
 | Hotel | 1 |
 | Itou Junji no Neko Nikki: Yon & Mu | 1 |
+| Kayou Gogo 9-ji | 2 |
 | Kabu no Isaki | 1 |
 | Kare Kano | 1 |
 | Kiniro Mosaic | 1 |
@@ -117,8 +121,9 @@
 | Is an animanga being different an inherently good thing? | 1 |
 | Is it possible for an "unbiased" review to exist? | 2 |
 | Is product placement in anime harmful? | 1 |
-| Love Triangles | 1 |
+| Limitations are more important than powers. I'm digging this topic. | 3 |
 | live action adaptations | 1 |
+| Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | [Sanderson's Second Law of Magic - "Limitations are more important than powers."](http://myanimelist.net/forum/?topicid=1209197#msg32048565) | 2 |
 | [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657) | 1 |
@@ -139,6 +144,7 @@
 | What really defines "pandering"? | 1 |
 | [What's the best forum, site, blog for anime discussion that you've experienced?](http://myanimelist.net/forum/?topicid=1158363&show=0#msg30434467) | 1 |
 | What's with all the incest? | 1 |
+| What's with Japan and imoutos? | 2 |
 | When does “something for everyone” go from compliment to problem? | 1 |
 | Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
 
