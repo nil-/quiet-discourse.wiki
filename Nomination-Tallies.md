@@ -22,12 +22,12 @@
 | Gankutsuou | 2 |
 | Ghost in the Shell: Stand Alone Complex | 3 |
 | Girls und Panzer | 1 |
+| Golden Boy | 1 |
 | Fuujin Monogatari | 1 |
 | Hana Yori Dango | 1 |
 | Haibane Renmei | 3 |
 | Hentai Ouji to Warawanai Neko | 2 |
 | High School DxD | 1 |
-| Hyouka | 4 |
 | Kimi to Boku | 2 |
 | Koi Kaze | 1 |
 | Kotonoha no Niwa | 1 |
@@ -74,13 +74,13 @@
 | Battle Royale | 1 |
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
-| Hitsuji no Uta | 2 |
 | Hotel | 1 |
 | Itou Junji no Neko Nikki: Yon & Mu | 1 |
 | Kabu no Isaki | 1 |
 | Kare Kano | 1 |
 | Kiniro Mosaic | 1 |
 | Le Théâtre de A | 2 |
+| Medaka Box | 1 |
 | Monster | 1 |
 | Mushishi | 1 |
 | Netsutai no Citron | 2 |
@@ -107,7 +107,6 @@
 | anime/manga and sexism | 1 |
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
 | Approaching anime that is not narrative-driven | 1 |
-| Are anime studios justified to remove content uploaded of their works on the internet? | 2 |
 | [Can "anime" come from outside of Japan?, aka ughism> "is rwby anime???"](http://myanimelist.net/forum/?topicid=1195319#msg31547389) | 2 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
@@ -119,12 +118,14 @@
 | Is an animanga being different an inherently good thing? | 1 |
 | Is it possible for an "unbiased" review to exist? | 2 |
 | Is product placement in anime harmful? | 1 |
+| [keikakucore (TL note: keikaku means plan)](http://myanimelist.net/forum/?topicid=1224495#msg32663747) | 1 |
 | live action adaptations | 1 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | [Sanderson's Second Law of Magic - "Limitations are more important than powers."](http://myanimelist.net/forum/?topicid=1209197#msg32048565) | 2 |
 | [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657) | 1 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
+| sexualised teens and children in anime what do you think | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
 | Storytelling in anime; does the show don't tell rule apply in anime as it does in novels, or is anime a medium that relies on exposition/something different entirely to gain an audience? | 1 |
