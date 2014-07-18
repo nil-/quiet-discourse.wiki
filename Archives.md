@@ -47,6 +47,7 @@
 | [JoJo's Bizarre Adventure 7: Steel Ball Run](http://myanimelist.net/forum/?topicid=1095711) | 1 | 1 | 3/7/14 |
 | [Kaze no Tani no Nausicaa](http://myanimelist.net/forum/?topicid=1127251) | 0 | 0 | 3/29/14 |
 | [Marie no Kanaderu Ongaku](http://myanimelist.net/forum/?topicid=1204681) | 0 | 0 | 6/21/14 |
+| [Neon Genesis Evangelion](http://myanimelist.net/forum/?topicid=1209211) | 3 | 3 | 6/28/14 |
 | [Nijigahara Holograph](http://myanimelist.net/forum/?topicid=714125) | 3 | 3 | 12/27/13 |
 | [Nonnonba to Ore](http://myanimelist.net/forum/?topicid=768751) | 0 | 0 | 1/31/14 |
 | [Old Boy](http://myanimelist.net/forum/?topicid=1142959) | 1 | 1 | 4/11/14 |
