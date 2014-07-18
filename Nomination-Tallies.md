@@ -122,7 +122,6 @@
 | live action adaptations | 1 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
-| [Sanderson's Second Law of Magic - "Limitations are more important than powers."](http://myanimelist.net/forum/?topicid=1209197#msg32048565) | 2 |
 | [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657) | 1 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | sexualised teens and children in anime what do you think | 1 |
