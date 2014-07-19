@@ -18,6 +18,7 @@
 | [Kino no Tabi: The Beautiful World ](http://myanimelist.net/forum/?topicid=732063) | 13 | 8 | 1/17/14 |
 | [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 7 | 12/18/13 |
 | [Madoka Movie 3](http://myanimelist.net/forum/?topicid=1199989) | 9 | 8 | 6/13/14 |
+| [Mahou Shoujo Madoka★Magica](http://myanimelist.net/forum/?topicid=1218617) | 1 | 1 | 7/5/14 |
 | [Maria-sama ga Miteru 3rd](http://myanimelist.net/forum/?topicid=741619) | 3 | 2 | 1/24/13 |
 | [Mobile Suit Gundam](http://myanimelist.net/forum/?topicid=1152127) | 5 | 3 | 4/18/14 |
 | [Mushishi](http://myanimelist.net/forum/?topicid=933933) | 4 | 4 | 2/14/14 |
@@ -28,6 +29,7 @@
 | [Sayonara Zetsubou Sensei](http://myanimelist.net/forum/?topicid=1190431) | 6 | 5 | 5/30/14 | 
 | [Seikai no Senki](http://myanimelist.net/forum/?topicid=1127241) | 0 | 0 | 3/29/14 |
 | [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 7 | 1/10/14 |
+| [Uchuu Senkan Yamato](http://myanimelist.net/forum/?topicid=1209215) | 0 | 0 | 6/28/14 |
 | [Uchuu Senkan Yamato 2199](http://myanimelist.net/forum/?topicid=1069173) | 0 | 0 | 2/21/14 |
 
 ### Manga & Light Novels
@@ -53,6 +55,7 @@
 | [Old Boy](http://myanimelist.net/forum/?topicid=1142959) | 1 | 1 | 4/11/14 |
 | [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | 3 | 12/18/13 |
 | [Oyasumi Punpun](http://myanimelist.net/forum/?topicid=732057) | 2 | 2 | 1/17/14 |
+| [Ryuushika Ryuushika](http://myanimelist.net/forum/?topicid=1218621) | 1 | 1 | 7/5/14 |
 | [Sanctuary](http://myanimelist.net/forum/?topicid=1135457) | 7 | 5 | 4/4/14 |
 | [Saturn Apartments](http://myanimelist.net/forum/?topicid=1199995) | 0 | 0 | 6/13/14 |
 | [Solanin](http://myanimelist.net/forum/?topicid=1190435) | 0 | 0 | 5/30/14 | 
@@ -81,12 +84,14 @@
 | [Directorial Influence When Adapting Works](http://myanimelist.net/forum/?topicid=933941) | 5 | 4 | 2/14/14 |
 | [Does an anime need strong characters in order to stand out?](http://myanimelist.net/forum/?topicid=1127257) | 4 | 4 | 3/29/14 |
 | [Escalating Sequels](http://myanimelist.net/forum/?topicid=1170851) | 7 | 5 | 5/10/14 |
+| [how well is lgbt portrayed in anime](http://myanimelist.net/forum/?topicid=1218625) | 9 | 7 | 7/5/14 |
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=1095703) | 12 | 7 | 3/7/14 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | 12/18/13 |
 | [Non-Sexual Fanservice](http://myanimelist.net/forum/?topicid=741547) | 6 | 6 | 12/24/14 |
 | [OP/EDs](http://myanimelist.net/forum/?topicid=708179) | 13 | 13 | 12/18/13 |
 | [Opinions on honorifics in anime/manga?](http://myanimelist.net/forum/?topicid=1190437) | 11 | 9 | 5/30/14 | 
 | [OVERANALYZING WORKS](http://myanimelist.net/forum/?topicid=768731) | 23 | 15 | 1/31/14 |
+| [Placing labels on Anime/Manga titles](http://myanimelist.net/forum/?topicid=1209217) | 6 | 6 | 6/28/14 |
 | [Plot Holes](http://myanimelist.net/forum/?topicid=1069175) | 9 | 8 | 2/21/14 |
 | [Self-insertion](http://myanimelist.net/forum/?topicid=1152133) | 10 | 7 | 4/18/14 |
 | [THE VAGUENESS OF THE SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=1142961) | 12 | 8 | 4/11/14 |
