@@ -58,7 +58,6 @@
 | Soredemo Machi wa Mawatteiru | 3 |
 | Suzumiya Haruhi no Yuuutsu | 3 |
 | Tengen Toppa Gurren Lagann | 1 |
-| Tenshi no Tamago | 3 |
 | Texhnolyze | 1 |
 | To LOVE-Ru Darkness | 2 |
 | Tonari no Kaibutsu-kun | 1 |
@@ -82,7 +81,6 @@
 | Kabu no Isaki | 1 |
 | Kare Kano | 1 |
 | Kiniro Mosaic | 1 |
-| Le Théâtre de A | 2 |
 | Medaka Box | 1 |
 | Monster | 1 |
 | Mushishi | 1 |
@@ -113,7 +111,6 @@
 | [Can "anime" come from outside of Japan?, aka ughism> "is rwby anime???"](http://myanimelist.net/forum/?topicid=1195319#msg31547389) | 2 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
-| [Deconstruction](http://myanimelist.net/forum/?topicid=1229129#msg32761399) | 3 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
