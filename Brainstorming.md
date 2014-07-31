@@ -41,7 +41,7 @@
 * official mumble server for group voice chat
 
 ## Cataloging
+* Club Comments: Make a python script to scrape all text from the club's Club Comments monthly, and push it as one file into this github repo.
+* Threads: Make a python script to scrape all text from each one of the club's threads, and push it as one separate file into this github repo.
 * Somehow bring more awareness of the use of the github repo's cataloging/libary benefits. Maybe include a small section about it in the Club Policies? Or should I simply let it be vaguely known through Club Comments as people get used to the club's system?
-* Club Comments: Figure out how to backup all text from the club's Club Comments monthly, and push it as one file into this github repo.
 * any better way to manage irc logs?
-* Threads: Figure out how to backup all text from each one of the club's threads, and push it as one separate file into this github repo. Make sure this is retrofitted to backup all threads since the forum's existence, e.g., if an older thread is updated with a new post, this backup system should include it.
