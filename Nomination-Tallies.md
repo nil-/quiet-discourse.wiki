@@ -28,6 +28,7 @@
 | Haibane Renmei | 3 |
 | Hentai Ouji to Warawanai Neko | 2 |
 | High School DxD | 1 |
+| Kaleido Star | 1 |
 | Kimi to Boku | 2 |
 | Koi Kaze | 1 |
 | Kotonoha no Niwa | 1 |
@@ -40,7 +41,7 @@
 | Mind Game | 2 |
 | Mobile Police Patlabor 2: The Movie | 1 |
 | Mobile Suit Zeta Gundam | 2 |
-| No Game No Life | 1 |
+| No Game No Life | 8 |
 | NHK ni Youkoso! | 1 |
 | Mushishi Zoku Shou | 2 |
 | Ojamajo Doremi | 3 |
@@ -65,7 +66,7 @@
 | Toward the Terra (2007) | 1 |
 | Tsui no Sora | 1 |
 | Uchuu Kyoudai | 2 |
-| Usagi Drop | 2 |
+| Usagi Drop | 3 |
 | Yes! Precure 5 | 1 |
 
 ### Manga & Light Novels
@@ -86,6 +87,7 @@
 | Mushishi | 1 |
 | Netsutai no Citron | 2 |
 | not simple | 1 |
+| One Outs | 2 |
 | Ookami to Koushinryou | 1 |
 | Onani Master Kurosawa | 1 |
 | Ritz | 1 |
