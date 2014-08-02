@@ -41,7 +41,6 @@
 | Mind Game | 2 |
 | Mobile Police Patlabor 2: The Movie | 1 |
 | Mobile Suit Zeta Gundam | 2 |
-| No Game No Life | 8 |
 | NHK ni Youkoso! | 1 |
 | Mushishi Zoku Shou | 2 |
 | Ojamajo Doremi | 3 |
@@ -90,6 +89,7 @@
 | One Outs | 2 |
 | Ookami to Koushinryou | 1 |
 | Onani Master Kurosawa | 1 |
+| Pandora Hearts | 1 |
 | Ritz | 1 |
 | Saikyou Densetsu Kurosawa | 1 |
 | Scientia | 1 |
@@ -125,7 +125,7 @@
 | live action adaptations | 1 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
-| [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657) | 1 |
+| [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657) | 2 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | sexualised teens and children in anime what do you think | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
