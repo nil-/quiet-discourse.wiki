@@ -96,7 +96,7 @@
 | [Self-insertion](http://myanimelist.net/forum/?topicid=1152133) | 10 | 7 | 4/18/14 |
 | [THE VAGUENESS OF THE SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=1142961) | 12 | 8 | 4/11/14 |
 | [this anime was (not) made for you] (http://myanimelist.net/forum/?topicid=1164249) | 12 | 7 | 5/2/14 |
-| [Timeskips](http://myanimelist.net/forum/?topicid=1115759) | 3 | 3 | 3/22/14 |
+| [Timeskips](http://myanimelist.net/forum/?topicid=1115759) | 7 | 7 | 3/22/14 |
 | [What is it with Japanese people and cats?](http://myanimelist.net/forum/?topicid=1204677) | 7 | 6 | 6/21/14 |
 | [What part do online communities play (for example MAL) in the anime industry?](http://myanimelist.net/forum/?topicid=1108961) | 4 | 3 | 3/14/14 |
 
