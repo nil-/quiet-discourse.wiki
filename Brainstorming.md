@@ -28,7 +28,7 @@
     * post a more official thread about the procedure around Winter season, so that we revive our TAKE OVER SEASONAL SHOWS plan
     * also reorganize Club Policies so that it appears as a subsection under "club community" and maybe change the previous section to simply advertising, with a small remark about club reviews helping this as well as archives showing the general quality
 
-## Misc
+## misc
 * quiet discourser
     * feature guest writers, and maybe short segment bits kind of like lucky star
 * events: what other things we can do? for example, holiday events where we simulwatch some horror anime on halloween? i dunno
@@ -45,5 +45,8 @@
 * Threads: Make a python script to scrape all text from each one of the club's threads, and push it as one separate file into this github repo.
 * Somehow bring more awareness of the use of the github repo's cataloging/libary benefits. Maybe include a small section about it in the Club Policies? Or should I simply let it be vaguely known through Club Comments as people get used to the club's system?
 * any better way to manage irc logs?
-* twitter bot! (called uwubot)
-* uwubot for posting automation
+
+## uwubot
+* twitter irc bot! (called uwubot)
+* also have uwubot irc do fake ai chat
+* uwubot for adminning tasks; when it's done updating threads have it post in irc and club comments
