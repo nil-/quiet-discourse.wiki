@@ -46,7 +46,12 @@
 * Somehow bring more awareness of the use of the github repo's cataloging/libary benefits. Maybe include a small section about it in the Club Policies? Or should I simply let it be vaguely known through Club Comments as people get used to the club's system?
 * any better way to manage irc logs?
 
-## uwubot
-* twitter irc bot! (called uwubot)
-* also have uwubot irc do fake ai chat
-* uwubot for adminning tasks; when it's done updating threads have it post in irc and club comments
+## yamakan
+* automate admin/thread tasks; when it's done updating threads have it post in irc and club comments
+* autoresponse to people who request access and dont send anything
+* irc bot
+    * twitter (send irc lines and also relay tweets from certain accounts)
+    * fake ai chat
+    * Internets capability
+    * trivia
+    * channel ops
