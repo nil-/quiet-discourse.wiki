@@ -13,6 +13,7 @@
 | [Eureka Seven](http://myanimelist.net/forum/?topicid=1115757) | 2 | 2 | 3/22/14 |
 | [FLCL](http://myanimelist.net/forum/?topicid=1204679) | 6 | 6 | 6/21/14 |
 | [Gatchaman Crowds](http://myanimelist.net/forum/?topicid=1095699) | 7 | 7 | 3/7/14 |
+| [Hyouka](http://myanimelist.net/forum/?topicid=1229135) | 4 | 4 | 7/19/14 |
 | [Jojo's Bizarre Adventure (2012)](http://myanimelist.net/forum/?topicid=1170829) | 4 | 4 | 5/10/14 |
 | [Kaiba] (http://myanimelist.net/forum/?topicid=1164251) | 3 | 3 |  5/2/14 |
 | [Kino no Tabi: The Beautiful World ](http://myanimelist.net/forum/?topicid=732063) | 13 | 8 | 1/17/14 |
@@ -24,6 +25,7 @@
 | [Mushishi](http://myanimelist.net/forum/?topicid=933933) | 4 | 4 | 2/14/14 |
 | [Mimi wo Sumaseba](http://myanimelist.net/forum/?topicid=768705) | 4 | 4 | 1/31/14 |
 | [Nichijou](http://myanimelist.net/forum/?topicid=714123) | 6 | 6 | 12/27/13 |
+| [Onii-sama e](http://myanimelist.net/forum/?topicid=1224725) | 1 | 1 | 7/12/14 |
 | [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | 12/18/13 |
 | [Princess Tutu](http://myanimelist.net/forum/?topicid=1158377) | 1 | 1 | 4/25/14 |
 | [Sayonara Zetsubou Sensei](http://myanimelist.net/forum/?topicid=1190431) | 6 | 5 | 5/30/14 | 
@@ -45,8 +47,10 @@
 | [Eden: It's an Endless World!](http://myanimelist.net/forum/?topicid=1152129) | 2 | 2 | 4/18/14 |
 | [Eyeshield 21](http://myanimelist.net/forum/?topicid=866275) | 3 | 3 | 2/7/14 |
 | [Gogo Monster](http://myanimelist.net/forum/?topicid=933939) | 0 | 0 | 2/14/14 |
+| [Hitsuji no Uta](http://myanimelist.net/forum/?topicid=1229137) | 0 | 0 | 7/19/14 |
 | [Hotarubi no Mori e](http://myanimelist.net/forum/?topicid=1095719) | 3 | 3 | 3/7/14 |
 | [JoJo's Bizarre Adventure 7: Steel Ball Run](http://myanimelist.net/forum/?topicid=1095711) | 1 | 1 | 3/7/14 |
+| [Kayou Gogo 9-ji](http://myanimelist.net/forum/?topicid=1224727) | 0 | 0 | 7/12/14 |
 | [Kaze no Tani no Nausicaa](http://myanimelist.net/forum/?topicid=1127251) | 0 | 0 | 3/29/14 |
 | [Marie no Kanaderu Ongaku](http://myanimelist.net/forum/?topicid=1204681) | 0 | 0 | 6/21/14 |
 | [Neon Genesis Evangelion](http://myanimelist.net/forum/?topicid=1209211) | 3 | 3 | 6/28/14 |
@@ -70,6 +74,7 @@
 
 | Title | # Replies | # Contributors | Thread Date |
 | :---- | :-------: | :-------------------: | :---------: |
+| [Are anime studios justified to remove content uploaded of their works on the internet?](http://myanimelist.net/forum/?topicid=1229139) | 20 | 13 | 7/19/14 |
 | [Are cats and dogs moe? And is moe a distillation of pet-like qualities?](http://myanimelist.net/forum/?topicid=1135461) | 5 | 5 | 4/4/14 |
 | [Are pacing issues more critical for anime than manga?](http://myanimelist.net/forum/?topicid=866319) | 12 | 10 | 2/7/14 |
 | [Are Some Genres Inherently Bad?](http://myanimelist.net/forum/?topicid=732055) | 28 | 17 | 1/17/14 |
@@ -93,6 +98,7 @@
 | [OVERANALYZING WORKS](http://myanimelist.net/forum/?topicid=768731) | 23 | 15 | 1/31/14 |
 | [Placing labels on Anime/Manga titles](http://myanimelist.net/forum/?topicid=1209217) | 6 | 6 | 6/28/14 |
 | [Plot Holes](http://myanimelist.net/forum/?topicid=1069175) | 9 | 8 | 2/21/14 |
+| [Sanderson's Second Law of Magic](http://myanimelist.net/forum/?topicid=1224729) | 11 | 8 | 7/12/14 |
 | [Self-insertion](http://myanimelist.net/forum/?topicid=1152133) | 10 | 7 | 4/18/14 |
 | [THE VAGUENESS OF THE SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=1142961) | 12 | 8 | 4/11/14 |
 | [this anime was (not) made for you] (http://myanimelist.net/forum/?topicid=1164249) | 12 | 7 | 5/2/14 |
