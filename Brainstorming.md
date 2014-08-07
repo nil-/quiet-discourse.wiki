@@ -63,7 +63,7 @@ http://a.pomf.se/cogoap.mp3
 * Club Comments: Make a python script to scrape all text from the club's Club Comments monthly, and push it as one file into this github repo.
 * Threads: Make a python script to scrape all text from each one of the club's threads, and push it as one separate file into this github repo.
 * Somehow bring more awareness of the use of the github repo's cataloging/libary benefits. Maybe include a small section about it in the Club Policies? Or should I simply let it be vaguely known through Club Comments as people get used to the club's system?
-* any better way to manage irc logs?
+* any better way to manage irc logs? [try #sakuga"s "!log" it looks cool]
 
 ## yamakan
 * automate admin/thread tasks; when it's done updating threads have it post in irc and club comments
