@@ -23,6 +23,25 @@
     13:37 @       lpf   l0l
     13:37         nil   ill write these stuff down so we dont 4get
 
+
+QD anime OST quiz!
+
+Listen to this collage of 10 tracks taken from anime previously nominated for discussion in the club. How many anime can you identify? Send your guesses to [url=http://myanimelist.net/mymessages.php?go=send&toname=lpf]lpf[/url] via PM using the format below. The deadline is on the 8/22/14, and the winner will earn [s]two months of adminship[/s] two nilcoins and one kiss on the cheek!
+
+http://a.pomf.se/cogoap.mp3
+
+[code]1. Barefoot Gen
+2. Fullmetal Alchemist
+3. etc..
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
+10.[/code]
+
+
 ## Writing
 * **Club reviews**
     * post a more official thread about the procedure around Winter season, so that we revive our TAKE OVER SEASONAL SHOWS plan
