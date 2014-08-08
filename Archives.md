@@ -30,6 +30,7 @@
 | [Princess Tutu](http://myanimelist.net/forum/?topicid=1158377) | 1 | 1 | 4/25/14 |
 | [Sayonara Zetsubou Sensei](http://myanimelist.net/forum/?topicid=1190431) | 6 | 5 | 5/30/14 | 
 | [Seikai no Senki](http://myanimelist.net/forum/?topicid=1127241) | 0 | 0 | 3/29/14 |
+| [Tenshi no Tamago](http://myanimelist.net/forum/?topicid=1234053) | 3 | 3 | 7/27/14 |
 | [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 7 | 1/10/14 |
 | [Uchuu Senkan Yamato](http://myanimelist.net/forum/?topicid=1209215) | 0 | 0 | 6/28/14 |
 | [Uchuu Senkan Yamato 2199](http://myanimelist.net/forum/?topicid=1069173) | 0 | 0 | 2/21/14 |
@@ -52,6 +53,7 @@
 | [JoJo's Bizarre Adventure 7: Steel Ball Run](http://myanimelist.net/forum/?topicid=1095711) | 1 | 1 | 3/7/14 |
 | [Kayou Gogo 9-ji](http://myanimelist.net/forum/?topicid=1224727) | 0 | 0 | 7/12/14 |
 | [Kaze no Tani no Nausicaa](http://myanimelist.net/forum/?topicid=1127251) | 0 | 0 | 3/29/14 |
+| [Le Théâtre de A](http://myanimelist.net/forum/?topicid=1234021) | 0 | 0 | 7/27/14 |
 | [Marie no Kanaderu Ongaku](http://myanimelist.net/forum/?topicid=1204681) | 0 | 0 | 6/21/14 |
 | [Neon Genesis Evangelion](http://myanimelist.net/forum/?topicid=1209211) | 3 | 3 | 6/28/14 |
 | [Nijigahara Holograph](http://myanimelist.net/forum/?topicid=714125) | 3 | 3 | 12/27/13 |
@@ -86,6 +88,7 @@
 | [Can style be substance?](http://myanimelist.net/forum/?topicid=1158381) | 9 | 8 | 4/25/14 |
 | [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | 12/27/13 |
 | [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | 1/10/14 |
+| [Deconstruction](http://myanimelist.net/forum/?topicid=1234063) | 9 | 8 | 7/27/14 |
 | [Directorial Influence When Adapting Works](http://myanimelist.net/forum/?topicid=933941) | 5 | 4 | 2/14/14 |
 | [Does an anime need strong characters in order to stand out?](http://myanimelist.net/forum/?topicid=1127257) | 4 | 4 | 3/29/14 |
 | [Escalating Sequels](http://myanimelist.net/forum/?topicid=1170851) | 7 | 5 | 5/10/14 |
