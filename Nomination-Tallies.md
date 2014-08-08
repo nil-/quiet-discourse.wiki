@@ -69,7 +69,6 @@
 | Toward the Terra (2007) | 1 |
 | Tsui no Sora | 1 |
 | Uchuu Kyoudai | 2 |
-| Usagi Drop | 3 |
 | Yes! Precure 5 | 1 |
 
 ### Manga & Light Novels
@@ -144,7 +143,6 @@
 | the rise of anime | 1 |
 | The length of anime series | 1 |
 | To what extent is creativity important in a story? | 1 |
-| [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=768457#msg28342313) | 3 |
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What does it mean to be a critic? How do you see criticism? | 1 |
 | What makes a main character a main character? | 1 |
