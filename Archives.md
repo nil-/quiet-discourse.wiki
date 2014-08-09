@@ -30,7 +30,7 @@
 | [Princess Tutu](http://myanimelist.net/forum/?topicid=1158377) | 1 | 1 | 4/25/14 |
 | [Sayonara Zetsubou Sensei](http://myanimelist.net/forum/?topicid=1190431) | 6 | 5 | 5/30/14 | 
 | [Seikai no Senki](http://myanimelist.net/forum/?topicid=1127241) | 0 | 0 | 3/29/14 |
-| [Tenshi no Tamago](http://myanimelist.net/forum/?topicid=1234053) | 3 | 3 | 7/27/14 |
+| [Tenshi no Tamago](http://myanimelist.net/forum/?topicid=1234053) | 4 | 4 | 7/27/14 |
 | [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 7 | 1/10/14 |
 | [Uchuu Senkan Yamato](http://myanimelist.net/forum/?topicid=1209215) | 0 | 0 | 6/28/14 |
 | [Uchuu Senkan Yamato 2199](http://myanimelist.net/forum/?topicid=1069173) | 0 | 0 | 2/21/14 |
