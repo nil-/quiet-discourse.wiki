@@ -25,6 +25,7 @@
 | [Mushishi](http://myanimelist.net/forum/?topicid=933933) | 4 | 4 | 2/14/14 |
 | [Mimi wo Sumaseba](http://myanimelist.net/forum/?topicid=768705) | 4 | 4 | 1/31/14 |
 | [Nichijou](http://myanimelist.net/forum/?topicid=714123) | 6 | 6 | 12/27/13 |
+| [No Game No Live](http://myanimelist.net/forum/?topicid=1238819) | 23 | 14 | 8/2/14 |
 | [Onii-sama e](http://myanimelist.net/forum/?topicid=1224725) | 1 | 1 | 7/12/14 |
 | [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | 12/18/13 |
 | [Princess Tutu](http://myanimelist.net/forum/?topicid=1158377) | 1 | 1 | 4/25/14 |
@@ -95,6 +96,7 @@
 | [how well is lgbt portrayed in anime](http://myanimelist.net/forum/?topicid=1218625) | 9 | 7 | 7/5/14 |
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=1095703) | 12 | 7 | 3/7/14 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | 12/18/13 |
+| [Melodrama](http://myanimelist.net/forum/?topicid=1238827) | 16 | 8 | 8/2/14 |
 | [Non-Sexual Fanservice](http://myanimelist.net/forum/?topicid=741547) | 6 | 6 | 12/24/14 |
 | [OP/EDs](http://myanimelist.net/forum/?topicid=708179) | 13 | 13 | 12/18/13 |
 | [Opinions on honorifics in anime/manga?](http://myanimelist.net/forum/?topicid=1190437) | 11 | 9 | 5/30/14 | 
