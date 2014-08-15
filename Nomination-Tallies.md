@@ -16,6 +16,7 @@
 | Bokurano | 1 |
 | Cowboy Bebop | 1 |
 | Danshi Koukousei no Nichijou | 1 |
+| Death Billiards | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
 | Ergo Proxy | 1 |
 | Fancy Lala | 1 |
@@ -29,21 +30,24 @@
 | Haibane Renmei | 3 |
 | Hentai Ouji to Warawanai Neko | 2 |
 | High School DxD | 1 |
+| Hourou Musuko | 1 |
 | Kaleido Star | 1 |
 | Inaka Inasha | 1 |
+| Kaleido Star | 1 |
+| Kaze Tachinu | 1 |
 | Kimi to Boku | 2 |
 | Koi Kaze | 1 |
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
-| Kuragehime | 2 |
+| Kuragehime | 3 |
 | Kuuchuu Buranko | 2 |
 | Maria-sama ga Miteru | 1 |
 | Mars of Destruction | 1 |
-| Mawaru Penguindrum | 2 |
 | Memories | 1 |
 | Mind Game | 2 |
 | Mobile Police Patlabor 2: The Movie | 1 |
 | Mobile Suit Zeta Gundam | 2 |
+| Mysterious Girlfriend X | 1 |
 | NHK ni Youkoso! | 1 |
 | Mushishi Zoku Shou | 2 |
 | Ojamajo Doremi | 3 |
@@ -53,6 +57,7 @@
 | Panty & Stocking with Garterbelt | 2 |
 | Perfect Blue | 2 |
 | Princess Arete | 1 |
+| Psycho Pass | 1 |
 | Sakura Trick | 1 |
 | Seirei no Moribito | 1 |
 | Sen to Chihiro no Kamikakushi | 1 |
@@ -66,6 +71,7 @@
 | To LOVE-Ru Darkness | 2 |
 | Tonari no Kaibutsu-kun | 1 |
 | Top wo Nerae! Gunbuster! | 1 |
+| Toradora | 1 |
 | Toward the Terra (2007) | 1 |
 | Tsui no Sora | 1 |
 | Uchuu Kyoudai | 2 |
@@ -79,6 +85,7 @@
 | Double Mints | 1 |
 | Girl Friends | 1 |
 | Hana Yori Dango | 1 |
+| Hellsing | 1 |
 | Hikaru no Go | 1 |
 | Hotel | 1 |
 | Itou Junji no Neko Nikki: Yon & Mu | 1 |
@@ -100,7 +107,6 @@
 | Scientia | 1 |
 | Sekai no Owari to Yoake Mae | 1 |
 | Shin Angyo Onshi | 2 |
-| Sora no Otoshimono | 1 |
 | Taiyou no Uta | 1 |
 | The World God Only Knows | 2 |
 | To LOVE-Ru Darkness | 1 |
@@ -114,12 +120,13 @@
 | Anime and Originality | 2 |
 | anime/manga and sexism | 1 |
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
-| Approaching anime that is not narrative-driven | 1 |
+| Approaching anime that is not narrative-driven | 3 |
 | [Can "anime" come from outside of Japan?, aka ughism> "is rwby anime???"](http://myanimelist.net/forum/?topicid=1195319#msg31547389) | 2 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
+| Fansubs | 1 |
 | [Goku vs Kirito ~ Who would win in a fight?](http://myanimelist.net/forum/?topicid=1238779#msg33276355) | 1 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
@@ -130,9 +137,8 @@
 | [keikakucore (TL note: keikaku means plan)](http://myanimelist.net/forum/?topicid=1224495#msg32663747) | 1 |
 | live action adaptations | 1 |
 | Love Triangles | 1 |
-| [noitaminA](http://myanimelist.net/forum/?topicid=1238779#msg33194393) | 2 |
 | Perfect characters make the anime unlikable | 1 |
-| [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657) | 2 |
+| [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657) | 3 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | sexualised teens and children in anime what do you think | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
