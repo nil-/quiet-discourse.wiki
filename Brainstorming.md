@@ -74,3 +74,4 @@ http://a.pomf.se/cogoap.mp3
     * Internets capability
     * trivia
     * channel ops
+* tracking members (by nick and id) to stalk who leaves the club and who stealth-joins
