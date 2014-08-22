@@ -35,6 +35,7 @@
 | [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 7 | 1/10/14 |
 | [Uchuu Senkan Yamato](http://myanimelist.net/forum/?topicid=1209215) | 0 | 0 | 6/28/14 |
 | [Uchuu Senkan Yamato 2199](http://myanimelist.net/forum/?topicid=1069173) | 0 | 0 | 2/21/14 |
+| [Usagi Drop](http://myanimelist.net/forum/?topicid=1245761) | 6 | 6 | 8/9/14 |
 
 ### Manga & Light Novels
 
@@ -62,6 +63,7 @@
 | [Old Boy](http://myanimelist.net/forum/?topicid=1142959) | 1 | 1 | 4/11/14 |
 | [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | 3 | 12/18/13 |
 | [Oyasumi Punpun](http://myanimelist.net/forum/?topicid=732057) | 2 | 2 | 1/17/14 |
+| [Psyren](http://myanimelist.net/forum/?topicid=1238821) | 0 | 0 | 8/2/14 |
 | [Ryuushika Ryuushika](http://myanimelist.net/forum/?topicid=1218621) | 1 | 1 | 7/5/14 |
 | [Sanctuary](http://myanimelist.net/forum/?topicid=1135457) | 7 | 5 | 4/4/14 |
 | [Saturn Apartments](http://myanimelist.net/forum/?topicid=1199995) | 0 | 0 | 6/13/14 |
@@ -108,6 +110,7 @@
 | [THE VAGUENESS OF THE SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=1142961) | 12 | 8 | 4/11/14 |
 | [this anime was (not) made for you] (http://myanimelist.net/forum/?topicid=1164249) | 12 | 7 | 5/2/14 |
 | [Timeskips](http://myanimelist.net/forum/?topicid=1115759) | 7 | 7 | 3/22/14 |
+| [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=1245763) | 15 | 7 | 8/9/14 |
 | [What is it with Japanese people and cats?](http://myanimelist.net/forum/?topicid=1204677) | 7 | 6 | 6/21/14 |
 | [What part do online communities play (for example MAL) in the anime industry?](http://myanimelist.net/forum/?topicid=1108961) | 4 | 3 | 3/14/14 |
 
