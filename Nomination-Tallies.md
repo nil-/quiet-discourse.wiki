@@ -159,7 +159,7 @@
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What does it mean to be a critic? How do you see criticism? | 1 |
 | What makes a main character a main character? | 1 |
-| [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg29642361) | 1 |
+| [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg=29642361) | 1 |
 | What really defines "pandering"? | 1 |
 | [What's the best forum, site, blog for anime discussion that you've experienced?](http://myanimelist.net/forum/?topicid=1158363&show=0#msg30434467) | 1 |
 | What's with all the incest? | 1 |
