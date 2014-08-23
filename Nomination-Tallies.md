@@ -146,7 +146,7 @@
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | sexualised teens and children in anime what do you think | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
-| ["Soft" and "hard" magic systems, and Sanderson's First Law](myanimelist.net/forum/?topicid=1251071#msg=33562847) | 1 |
+| ["Soft" and "hard" magic systems, and Sanderson's First Law](https://myanimelist.net/forum/?topicid=1251071#msg=33562847) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
 | Storytelling in anime; does the show don't tell rule apply in anime as it does in novels, or is anime a medium that relies on exposition/something different entirely to gain an audience? | 1 |
 | [The Decline of Anime](http://myanimelist.net/forum/?topicid=714121#msg27358139) | 2 |
@@ -155,7 +155,7 @@
 | The rise of dialogue-heavy anime | 1 |
 | The length of anime series | 1 |
 | To what extent is creativity important in a story? | 1 |
-| [Twists of the main point (the product is trying to come across through time)](myanimelist.net/forum/?topicid=1251071#msg=33698893) | 1 |
+| [Twists of the main point (the product is trying to come across through time)](https://myanimelist.net/forum/?topicid=1251071#msg=33698893) | 1 |
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What does it mean to be a critic? How do you see criticism? | 1 |
 | What makes a main character a main character? | 1 |
