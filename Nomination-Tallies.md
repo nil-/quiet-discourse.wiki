@@ -16,7 +16,7 @@
 | Bokurano | 1 |
 | Cowboy Bebop | 1 |
 | Danshi Koukousei no Nichijou | 1 |
-| Death Billiards | 1 |
+| Death Billiards | 5 |
 | Denpa Onna to Seishun Otoko | 1 |
 | Ergo Proxy | 1 |
 | Fancy Lala | 1 |
@@ -31,9 +31,10 @@
 | Hentai Ouji to Warawanai Neko | 2 |
 | High School DxD | 1 |
 | Hourou Musuko | 1 |
-| Kaleido Star | 1 |
 | Inaka Inasha | 1 |
 | Kaleido Star | 1 |
+| Kaleido Star | 1 |
+| Kara no Kyoukai | 1 |
 | Kaze Tachinu | 1 |
 | Kimi to Boku | 2 |
 | Koi Kaze | 1 |
@@ -54,10 +55,11 @@
 | One Outs | 1 |
 | Ookami to Koushinryou | 2 |
 | OreImo | 1 |
-| Panty & Stocking with Garterbelt | 2 |
+| Panty & Stocking with Garterbelt | 3 |
 | Perfect Blue | 2 |
 | Princess Arete | 1 |
 | Psycho Pass | 1 |
+| Rain Town | 1 |
 | Sakura Trick | 1 |
 | Seirei no Moribito | 1 |
 | Sen to Chihiro no Kamikakushi | 1 |
@@ -81,18 +83,19 @@
 | Title | Count |
 | :---- | :---: |
 | 7 Billion Needles | 1 |
+| Annarasumanara | 2 |
 | Battle Royale | 1 |
 | Double Mints | 1 |
 | Girl Friends | 1 |
 | Hana Yori Dango | 1 |
-| Hellsing | 1 |
+| Hellsing | 2 |
 | Hikaru no Go | 1 |
 | Hotel | 1 |
 | Itou Junji no Neko Nikki: Yon & Mu | 1 |
 | Kabu no Isaki | 1 |
 | Kare Kano | 1 |
 | Kiniro Mosaic | 1 |
-| Medaka Box | 1 |
+| Medaka Box | 3 |
 | Monster | 1 |
 | Mushishi | 1 |
 | Netsutai no Citron | 2 |
@@ -110,6 +113,7 @@
 | Taiyou no Uta | 1 |
 | The World God Only Knows | 2 |
 | To LOVE-Ru Darkness | 1 |
+| Utsuro no Hako to Zero no Maria | 2 |
 | Vinland Saga | 1 |
 | Yakitate!! Japan | 1 |
 | Zaregoto (LN) | 2 |
@@ -120,7 +124,7 @@
 | Anime and Originality | 2 |
 | anime/manga and sexism | 1 |
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
-| Approaching anime that is not narrative-driven | 3 |
+| Approaching anime that is not narrative-driven | 6 |
 | [Can "anime" come from outside of Japan?, aka ughism> "is rwby anime???"](http://myanimelist.net/forum/?topicid=1195319#msg31547389) | 2 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
@@ -138,17 +142,20 @@
 | live action adaptations | 1 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
-| [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657) | 3 |
+| [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657) | 4 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | sexualised teens and children in anime what do you think | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
+| ["Soft" and "hard" magic systems, and Sanderson's First Law](myanimelist.net/forum/?topicid=1251071#msg=33562847) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
 | Storytelling in anime; does the show don't tell rule apply in anime as it does in novels, or is anime a medium that relies on exposition/something different entirely to gain an audience? | 1 |
 | [The Decline of Anime](http://myanimelist.net/forum/?topicid=714121#msg27358139) | 2 |
 | The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
+| The rise of dialogue-heavy anime | 1 |
 | The length of anime series | 1 |
 | To what extent is creativity important in a story? | 1 |
+| [Twists of the main point (the product is trying to come across through time)](myanimelist.net/forum/?topicid=1251071#msg=33698893) | 1 |
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What does it mean to be a critic? How do you see criticism? | 1 |
 | What makes a main character a main character? | 1 |
