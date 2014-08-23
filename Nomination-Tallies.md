@@ -155,7 +155,7 @@
 | The rise of dialogue-heavy anime | 1 |
 | The length of anime series | 1 |
 | To what extent is creativity important in a story? | 1 |
-| [Twists of the main point (the product is trying to come across through time)](http://myanimelist.net/forum/?topicid=1251071#msg33698893) | 1 |
+| Twists of the main point (the product is trying to come across through time) | 1 |
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What does it mean to be a critic? How do you see criticism? | 1 |
 | What makes a main character a main character? | 1 |
