@@ -16,7 +16,6 @@
 | Bokurano | 1 |
 | Cowboy Bebop | 1 |
 | Danshi Koukousei no Nichijou | 1 |
-| Death Billiards | 5 |
 | Denpa Onna to Seishun Otoko | 1 |
 | Ergo Proxy | 1 |
 | Fancy Lala | 1 |
@@ -75,7 +74,6 @@
 | To LOVE-Ru Darkness | 2 |
 | Tonari no Kaibutsu-kun | 1 |
 | Top wo Nerae! Gunbuster! | 1 |
-| Toradora | 5 |
 | Toward the Terra (2007) | 1 |
 | Tsui no Sora | 1 |
 | Uchuu Kyoudai | 2 |
@@ -97,7 +95,6 @@
 | Kabu no Isaki | 1 |
 | Kare Kano | 1 |
 | Kiniro Mosaic | 1 |
-| Medaka Box | 3 |
 | Monster | 1 |
 | Mushishi | 1 |
 | Netsutai no Citron | 2 |
@@ -126,7 +123,6 @@
 | Anime and Originality | 2 |
 | anime/manga and sexism | 1 |
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
-| Approaching anime that is not narrative-driven | 6 |
 | [Can "anime" come from outside of Japan?, aka ughism> "is rwby anime???"](http://myanimelist.net/forum/?topicid=1195319#msg31547389) | 2 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
@@ -144,7 +140,6 @@
 | live action adaptations | 1 |
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
-| [say no to love(!)](http://myanimelist.net/forum/?topicid=1204665#msg31925657) | 4 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
 | sexualised teens and children in anime what do you think | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
