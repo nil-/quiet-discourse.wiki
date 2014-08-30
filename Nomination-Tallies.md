@@ -37,6 +37,7 @@
 | Kara no Kyoukai | 1 |
 | Kaze Tachinu | 1 |
 | Kimi to Boku | 2 |
+| Kiss x Sis| 1 |
 | Koi Kaze | 1 |
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
@@ -49,6 +50,7 @@
 | Mobile Police Patlabor 2: The Movie | 1 |
 | Mobile Suit Zeta Gundam | 2 |
 | Mysterious Girlfriend X | 1 |
+| Nakedyouth | 1 |
 | NHK ni Youkoso! | 1 |
 | Mushishi Zoku Shou | 2 |
 | Ojamajo Doremi | 3 |
@@ -73,7 +75,7 @@
 | To LOVE-Ru Darkness | 2 |
 | Tonari no Kaibutsu-kun | 1 |
 | Top wo Nerae! Gunbuster! | 1 |
-| Toradora | 1 |
+| Toradora | 5 |
 | Toward the Terra (2007) | 1 |
 | Tsui no Sora | 1 |
 | Uchuu Kyoudai | 2 |
