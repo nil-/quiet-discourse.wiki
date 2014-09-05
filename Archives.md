@@ -5,10 +5,11 @@
 | [Aikatsu!](http://myanimelist.net/forum/?topicid=1108947) | 0 | 0 | 3/14/14 |
 | [Anne no Nikki](http://myanimelist.net/forum/?topicid=1178139) | 2 | 2 | 5/16/14 |
 | [Arakawa Under the Bridge](http://myanimelist.net/forum/?topicid=1135449) | 5 | 5 | 4/4/14 |
-| [Aria](http://myanimelist.net/forum/?topicid=1184901) | 1 | 1 | 5/23/14 |
+| [Aria](http://myanimelist.net/forum/?topicid=1184901) | 1 | 1 | 5/23/14 | 8/25/14 |
 | [Baccano!](http://myanimelist.net/forum/?topicid=866253) | 7 | 5 | 2/8/14 |
 | [Code Geass](http://myanimelist.net/forum/?topicid=1142955) | 17 | 10 | 4/11/14 |
 | [Dareka no Manazashi](http://myanimelist.net/forum/?topicid=1084053) | 10 | 8 | 2/28/14 |
+| [Death Billiards](http://myanimelist.net/forum/?topicid=1257193) | 0 | 0 
 | [Durarara!!](http://myanimelist.net/forum/?topicid=1195339) | 4 | 4 | 06/06/14 |
 | [Eureka Seven](http://myanimelist.net/forum/?topicid=1115757) | 2 | 2 | 3/22/14 |
 | [FLCL](http://myanimelist.net/forum/?topicid=1204679) | 6 | 6 | 6/21/14 |
@@ -21,6 +22,7 @@
 | [Madoka Movie 3](http://myanimelist.net/forum/?topicid=1199989) | 9 | 8 | 6/13/14 |
 | [Mahou Shoujo Madoka★Magica](http://myanimelist.net/forum/?topicid=1218617) | 1 | 1 | 7/5/14 |
 | [Maria-sama ga Miteru 3rd](http://myanimelist.net/forum/?topicid=741619) | 3 | 2 | 1/24/13 |
+| [Mawaru Penguindrum](http://myanimelist.net/forum/?topicid=1251077) | 2 | 2 | 8/16/14 |
 | [Mobile Suit Gundam](http://myanimelist.net/forum/?topicid=1152127) | 5 | 3 | 4/18/14 |
 | [Mushishi](http://myanimelist.net/forum/?topicid=933933) | 4 | 4 | 2/14/14 |
 | [Mimi wo Sumaseba](http://myanimelist.net/forum/?topicid=768705) | 4 | 4 | 1/31/14 |
@@ -79,6 +81,7 @@
 
 | Title | # Replies | # Contributors | Thread Date |
 | :---- | :-------: | :-------------------: | :---------: |
+| [Approaching anime that isn't narrative-driven](http://myanimelist.net/forum/?topicid=1257195) | 0 | 0 | 8/25/14 
 | [Are anime studios justified to remove content uploaded of their works on the internet?](http://myanimelist.net/forum/?topicid=1229139) | 20 | 13 | 7/19/14 |
 | [Are cats and dogs moe? And is moe a distillation of pet-like qualities?](http://myanimelist.net/forum/?topicid=1135461) | 5 | 5 | 4/4/14 |
 | [Are pacing issues more critical for anime than manga?](http://myanimelist.net/forum/?topicid=866319) | 12 | 10 | 2/7/14 |
@@ -99,6 +102,7 @@
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=1095703) | 12 | 7 | 3/7/14 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | 12/18/13 |
 | [Melodrama](http://myanimelist.net/forum/?topicid=1238827) | 16 | 8 | 8/2/14 |
+| [noitaminA](http://myanimelist.net/forum/?topicid=1251075)
 | [Non-Sexual Fanservice](http://myanimelist.net/forum/?topicid=741547) | 6 | 6 | 12/24/14 |
 | [OP/EDs](http://myanimelist.net/forum/?topicid=708179) | 13 | 13 | 12/18/13 |
 | [Opinions on honorifics in anime/manga?](http://myanimelist.net/forum/?topicid=1190437) | 11 | 9 | 5/30/14 | 
