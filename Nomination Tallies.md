@@ -41,7 +41,6 @@
 | Koi Kaze | 1 |
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
-| Kuragehime | 3 |
 | Kuuchuu Buranko | 2 |
 | Maria-sama ga Miteru | 1 |
 | Mars of Destruction | 1 |
@@ -58,7 +57,6 @@
 | One Outs | 1 |
 | Ookami to Koushinryou | 2 |
 | OreImo | 1 |
-| Panty & Stocking with Garterbelt | 3 |
 | Perfect Blue | 2 |
 | Princess Arete | 1 |
 | Psycho Pass | 1 |
@@ -90,7 +88,6 @@
 | Double Mints | 1 |
 | Girl Friends | 1 |
 | Hana Yori Dango | 1 |
-| Hellsing | 2 |
 | Hikaru no Go | 1 |
 | Hotel | 1 |
 | Itou Junji no Neko Nikki: Yon & Mu | 1 |
@@ -131,7 +128,6 @@
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | Fansubs | 1 |
-| [Goku vs Kirito ~ Who would win in a fight?](http://myanimelist.net/forum/?topicid=1238779#msg33276355) | 1 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
 | How should length affect one's judgement of a piece of work. | 2 |
