@@ -71,6 +71,7 @@
 | Suzumiya Haruhi no Yuuutsu | 3 |
 | Tengen Toppa Gurren Lagann | 1 |
 | Texhnolyze | 1 |
+| The Wind Rises | 1 |
 | To LOVE-Ru Darkness | 2 |
 | Tonari no Kaibutsu-kun | 1 |
 | Top wo Nerae! Gunbuster! | 1 |
@@ -89,6 +90,7 @@
 | Girl Friends | 1 |
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
+| Homunculus | 1 |
 | Hotel | 1 |
 | Itou Junji no Neko Nikki: Yon & Mu | 1 |
 | Kabu no Isaki | 1 |
@@ -121,6 +123,7 @@
 | :----- | :---: |
 | Anime and Originality | 2 |
 | anime/manga and sexism | 1 |
+| anime, anime culture, and mental health | 1 |
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
 | [Can "anime" come from outside of Japan?, aka ughism> "is rwby anime???"](http://myanimelist.net/forum/?topicid=1195319#msg31547389) | 2 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
@@ -157,7 +160,7 @@
 | [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg=29642361) | 1 |
 | What really defines "pandering"? | 1 |
 | [What's the best forum, site, blog for anime discussion that you've experienced?](http://myanimelist.net/forum/?topicid=1158363&show=0#msg30434467) | 1 |
-| What's with all the incest? | 1 |
+| What's with all the incest? | 3 |
 | What's with Japan and imoutos? | 2 |
 | When does “something for everyone” go from compliment to problem? | 1 |
 | Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
