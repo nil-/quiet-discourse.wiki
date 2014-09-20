@@ -53,7 +53,6 @@
 | Nakedyouth | 1 |
 | NHK ni Youkoso! | 1 |
 | Mushishi Zoku Shou | 2 |
-| Ojamajo Doremi | 3 |
 | One Outs | 1 |
 | Ookami to Koushinryou | 2 |
 | OreImo | 1 |
@@ -98,7 +97,6 @@
 | Kiniro Mosaic | 1 |
 | Monster | 1 |
 | Mushishi | 1 |
-| Netsutai no Citron | 2 |
 | not simple | 1 |
 | Ookami to Koushinryou | 1 |
 | One Outs | 2 |
@@ -160,7 +158,6 @@
 | [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg=29642361) | 1 |
 | What really defines "pandering"? | 1 |
 | [What's the best forum, site, blog for anime discussion that you've experienced?](http://myanimelist.net/forum/?topicid=1158363&show=0#msg30434467) | 1 |
-| What's with all the incest? | 3 |
 | What's with Japan and imoutos? | 2 |
 | When does “something for everyone” go from compliment to problem? | 1 |
 | Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
