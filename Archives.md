@@ -9,7 +9,7 @@
 | [Baccano!](http://myanimelist.net/forum/?topicid=866253) | 7 | 5 | 2/8/14 |
 | [Code Geass](http://myanimelist.net/forum/?topicid=1142955) | 17 | 10 | 4/11/14 |
 | [Dareka no Manazashi](http://myanimelist.net/forum/?topicid=1084053) | 10 | 8 | 2/28/14 |
-| [Death Billiards](http://myanimelist.net/forum/?topicid=1257193) | 0 | 0 
+| [Death Billiards](http://myanimelist.net/forum/?topicid=1257193) | 0 | 0 | 8/25/14 |
 | [Durarara!!](http://myanimelist.net/forum/?topicid=1195339) | 4 | 4 | 06/06/14 |
 | [Eureka Seven](http://myanimelist.net/forum/?topicid=1115757) | 2 | 2 | 3/22/14 |
 | [FLCL](http://myanimelist.net/forum/?topicid=1204679) | 6 | 6 | 6/21/14 |
