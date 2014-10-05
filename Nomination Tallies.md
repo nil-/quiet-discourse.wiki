@@ -67,7 +67,6 @@
 | Shigurui | 1 |
 | Sora no Otoshimono | 1 |
 | Soredemo Machi wa Mawatteiru | 3 |
-| Suzumiya Haruhi no Yuuutsu | 3 |
 | Tengen Toppa Gurren Lagann | 1 |
 | Texhnolyze | 1 |
 | The Wind Rises | 2 |
@@ -99,7 +98,6 @@
 | Mushishi | 1 |
 | not simple | 1 |
 | Ookami to Koushinryou | 1 |
-| One Outs | 2 |
 | Onani Master Kurosawa | 1 |
 | Ore to Akuma no Blues | 1 |
 | Pandora Hearts | 1 |
@@ -146,7 +144,6 @@
 | ["Soft" and "hard" magic systems, and Sanderson's First Law](http://myanimelist.net/forum/?topicid=1251071#msg33562847) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
 | Storytelling in anime; does the show don't tell rule apply in anime as it does in novels, or is anime a medium that relies on exposition/something different entirely to gain an audience? | 1 |
-| [The Decline of Anime](http://myanimelist.net/forum/?topicid=714121#msg27358139) | 2 |
 | The importance of visuals/audio over script/story | 1 |
 | the rise of anime | 1 |
 | The rise of dialogue-heavy anime | 1 |
