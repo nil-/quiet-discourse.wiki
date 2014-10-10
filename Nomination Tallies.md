@@ -27,7 +27,6 @@
 | Golden Boy | 1 |
 | Fuujin Monogatari | 1 |
 | Hana Yori Dango | 1 |
-| Haibane Renmei | 3 |
 | Hentai Ouji to Warawanai Neko | 2 |
 | High School DxD | 1 |
 | Hourou Musuko | 1 |
@@ -57,6 +56,7 @@
 | Ookami to Koushinryou | 2 |
 | OreImo | 1 |
 | Perfect Blue | 2 |
+| Ping Pong the Animation | 3 |
 | Princess Arete | 1 |
 | Psycho Pass | 1 |
 | Rain Town | 1 |
@@ -82,7 +82,6 @@
 | Title | Count |
 | :---- | :---: |
 | 7 Billion Needles | 1 |
-| Annarasumanara | 2 |
 | Battle Royale | 1 |
 | Double Mints | 1 |
 | Girl Friends | 1 |
@@ -94,6 +93,7 @@
 | Kabu no Isaki | 1 |
 | Kare Kano | 1 |
 | Kiniro Mosaic | 1 |
+| L∞p | 1 |
 | Monster | 1 |
 | Mushishi | 1 |
 | not simple | 1 |
@@ -117,7 +117,6 @@
 ### Topics
 | Title¹ | Count |
 | :----- | :---: |
-| Anime and Originality | 2 |
 | anime/manga and sexism | 1 |
 | anime, anime culture, and mental health | 1 |
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
@@ -127,7 +126,7 @@
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | Fansubs | 1 |
-| Have you faced stigma because of your anime hobby? If so, how have you dealt with it? | 1 |
+| Have you faced stigma because of your anime hobby? If so, how have you dealt with it? | 2 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
 | How should length affect one's judgement of a piece of work. | 2 |
