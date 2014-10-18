@@ -28,6 +28,7 @@
 | Fuujin Monogatari | 1 |
 | Hana Yori Dango | 1 |
 | Hentai Ouji to Warawanai Neko | 2 |
+| Hidamari Sketch | 1 |
 | High School DxD | 1 |
 | Hourou Musuko | 1 |
 | Inaka Inasha | 1 |
@@ -56,7 +57,7 @@
 | Ookami to Koushinryou | 2 |
 | OreImo | 1 |
 | Perfect Blue | 2 |
-| Ping Pong the Animation | 3 |
+| Ping Pong the Animation | 4 |
 | Princess Arete | 1 |
 | Psycho Pass | 1 |
 | Rain Town | 1 |
@@ -93,7 +94,7 @@
 | Kabu no Isaki | 1 |
 | Kare Kano | 1 |
 | Kiniro Mosaic | 1 |
-| L∞p | 1 |
+| L∞p | 2 |
 | Monster | 1 |
 | Mushishi | 1 |
 | not simple | 1 |
@@ -129,6 +130,7 @@
 | Have you faced stigma because of your anime hobby? If so, how have you dealt with it? | 2 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
+| Have you faced stigma because of your anime hobby? If so, how have you dealt with it? | 4 |
 | How should length affect one's judgement of a piece of work. | 2 |
 | Is an animanga being different an inherently good thing? | 1 |
 | Is it possible for an "unbiased" review to exist? | 2 |
