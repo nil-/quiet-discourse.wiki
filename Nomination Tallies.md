@@ -57,7 +57,6 @@
 | Ookami to Koushinryou | 2 |
 | OreImo | 1 |
 | Perfect Blue | 2 |
-| Ping Pong the Animation | 4 |
 | Princess Arete | 1 |
 | Psycho Pass | 1 |
 | Rain Town | 1 |
@@ -127,7 +126,6 @@
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | Fansubs | 1 |
-| Have you faced stigma because of your anime hobby? If so, how have you dealt with it? | 2 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
 | Have you faced stigma because of your anime hobby? If so, how have you dealt with it? | 4 |
