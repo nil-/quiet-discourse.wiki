@@ -19,8 +19,9 @@
 | [Kaiba] (http://myanimelist.net/forum/?topicid=1164251) | 3 | 3 |  5/2/14 |
 | [Kino no Tabi: The Beautiful World ](http://myanimelist.net/forum/?topicid=732063) | 13 | 8 | 1/17/14 |
 | [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 7 | 12/18/13 |
+| [Kuragehime #2](http://myanimelist.net/forum/?topicid=1265501) | 4 | 2 | 9/6/14 |
 | [Madoka Movie 3](http://myanimelist.net/forum/?topicid=1199989) | 9 | 8 | 6/13/14 |
-| [Mahou Shoujo Madoka★Magica](http://myanimelist.net/forum/?topicid=1218617) | 1 | 1 | 7/5/14 |
+| [Mahou Shoujo Madoka★Magica](http://myanimelist.net/forum/?topicid=1218617) | 6 | 6 | 7/5/14 |
 | [Maria-sama ga Miteru 3rd](http://myanimelist.net/forum/?topicid=741619) | 3 | 2 | 1/24/13 |
 | [Mawaru Penguindrum](http://myanimelist.net/forum/?topicid=1251077) | 2 | 2 | 8/16/14 |
 | [Mobile Suit Gundam](http://myanimelist.net/forum/?topicid=1152127) | 5 | 3 | 4/18/14 |
@@ -28,13 +29,17 @@
 | [Mimi wo Sumaseba](http://myanimelist.net/forum/?topicid=768705) | 4 | 4 | 1/31/14 |
 | [Nichijou](http://myanimelist.net/forum/?topicid=714123) | 6 | 6 | 12/27/13 |
 | [No Game No Live](http://myanimelist.net/forum/?topicid=1238819) | 23 | 14 | 8/2/14 |
+| [Ojamajo Doremi](http://myanimelist.net/forum/?topicid=1274129) | 1 | 1 | 9/20/14 |
 | [Onii-sama e](http://myanimelist.net/forum/?topicid=1224725) | 1 | 1 | 7/12/14 |
 | [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | 12/18/13 |
+| [Panty & Stocking with Garterbelt](http://myanimelist.net/forum/?topicid=1269707) | 4 | 4 | 9/12/14 |
 | [Princess Tutu](http://myanimelist.net/forum/?topicid=1158377) | 1 | 1 | 4/25/14 |
 | [Sayonara Zetsubou Sensei](http://myanimelist.net/forum/?topicid=1190431) | 6 | 5 | 5/30/14 | 
 | [Seikai no Senki](http://myanimelist.net/forum/?topicid=1127241) | 0 | 0 | 3/29/14 |
+| [Suzumiya Haruhi no Yuuutsu](http://myanimelist.net/forum/?topicid=1283325) | 7 | 6 | 10/5/14 |
 | [Tenshi no Tamago](http://myanimelist.net/forum/?topicid=1234053) | 4 | 4 | 7/27/14 |
 | [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 7 | 1/10/14 |
+| [Toradora](http://myanimelist.net/forum/?topicid=1260429) | 1 | 1 | 8/30/14 |
 | [Uchuu Senkan Yamato](http://myanimelist.net/forum/?topicid=1209215) | 0 | 0 | 6/28/14 |
 | [Uchuu Senkan Yamato 2199](http://myanimelist.net/forum/?topicid=1069173) | 0 | 0 | 2/21/14 |
 | [Usagi Drop](http://myanimelist.net/forum/?topicid=1245761) | 6 | 6 | 8/9/14 |
@@ -52,6 +57,7 @@
 | [Eden: It's an Endless World!](http://myanimelist.net/forum/?topicid=1152129) | 2 | 2 | 4/18/14 |
 | [Eyeshield 21](http://myanimelist.net/forum/?topicid=866275) | 3 | 3 | 2/7/14 |
 | [Gogo Monster](http://myanimelist.net/forum/?topicid=933939) | 0 | 0 | 2/14/14 |
+| [Hellsing](http://myanimelist.net/forum/?topicid=1269713) | 0 | 0 | 9/12/14 |
 | [Hitsuji no Uta](http://myanimelist.net/forum/?topicid=1229137) | 0 | 0 | 7/19/14 |
 | [Hotarubi no Mori e](http://myanimelist.net/forum/?topicid=1095719) | 3 | 3 | 3/7/14 |
 | [JoJo's Bizarre Adventure 7: Steel Ball Run](http://myanimelist.net/forum/?topicid=1095711) | 1 | 1 | 3/7/14 |
@@ -59,7 +65,9 @@
 | [Kaze no Tani no Nausicaa](http://myanimelist.net/forum/?topicid=1127251) | 0 | 0 | 3/29/14 |
 | [Le Théâtre de A](http://myanimelist.net/forum/?topicid=1234021) | 0 | 0 | 7/27/14 |
 | [Marie no Kanaderu Ongaku](http://myanimelist.net/forum/?topicid=1204681) | 0 | 0 | 6/21/14 |
+| [Medaka Box](http://myanimelist.net/forum/?topicid=1260435) | 2 | 2 | 8/30/14 |
 | [Neon Genesis Evangelion](http://myanimelist.net/forum/?topicid=1209211) | 3 | 3 | 6/28/14 |
+| [Netsutai no Citron](http://myanimelist.net/forum/?topicid=1274133) | 0 | 0 | 9/20/14 |
 | [Nijigahara Holograph](http://myanimelist.net/forum/?topicid=714125) | 3 | 3 | 12/27/13 |
 | [Nonnonba to Ore](http://myanimelist.net/forum/?topicid=768751) | 0 | 0 | 1/31/14 |
 | [Old Boy](http://myanimelist.net/forum/?topicid=1142959) | 1 | 1 | 4/11/14 |
@@ -98,6 +106,8 @@
 | [Directorial Influence When Adapting Works](http://myanimelist.net/forum/?topicid=933941) | 5 | 4 | 2/14/14 |
 | [Does an anime need strong characters in order to stand out?](http://myanimelist.net/forum/?topicid=1127257) | 4 | 4 | 3/29/14 |
 | [Escalating Sequels](http://myanimelist.net/forum/?topicid=1170851) | 7 | 5 | 5/10/14 |
+| [Goku vs Kirito ~ Who would win in a fight?](http://myanimelist.net/forum/?topicid=1269711&show=0#post1) | 10 | 6 | 9/12/14 |
+| [How is the appreciation and evaluation of something affected by the way in which it is experienced?](http://myanimelist.net/forum/?topicid=1265485) | 0 | 0 | 9/6/14 |
 | [how well is lgbt portrayed in anime](http://myanimelist.net/forum/?topicid=1218625) | 9 | 7 | 7/5/14 |
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=1095703) | 12 | 7 | 3/7/14 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | 12/18/13 |
@@ -110,12 +120,15 @@
 | [Placing labels on Anime/Manga titles](http://myanimelist.net/forum/?topicid=1209217) | 6 | 6 | 6/28/14 |
 | [Plot Holes](http://myanimelist.net/forum/?topicid=1069175) | 9 | 8 | 2/21/14 |
 | [Sanderson's Second Law of Magic](http://myanimelist.net/forum/?topicid=1224729) | 11 | 8 | 7/12/14 |
+| [ say no to love(!)](http://myanimelist.net/forum/?topicid=1260439) | 1 | 1 | 8/30/14 |
 | [Self-insertion](http://myanimelist.net/forum/?topicid=1152133) | 10 | 7 | 4/18/14 |
+| [The Decline of Anime](http://myanimelist.net/forum/?topicid=1283339) | 59 | 12 | 10/5/14 |
 | [THE VAGUENESS OF THE SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=1142961) | 12 | 8 | 4/11/14 |
 | [this anime was (not) made for you] (http://myanimelist.net/forum/?topicid=1164249) | 12 | 7 | 5/2/14 |
 | [Timeskips](http://myanimelist.net/forum/?topicid=1115759) | 7 | 7 | 3/22/14 |
 | [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=1245763) | 15 | 7 | 8/9/14 |
 | [What is it with Japanese people and cats?](http://myanimelist.net/forum/?topicid=1204677) | 7 | 6 | 6/21/14 |
+| [What's with all the incest?](http://myanimelist.net/forum/?topicid=1274139) | 13 | 10 | 9/20/14 |
 | [What part do online communities play (for example MAL) in the anime industry?](http://myanimelist.net/forum/?topicid=1108961) | 4 | 3 | 3/14/14 |
 
 ### Events
