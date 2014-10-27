@@ -22,8 +22,7 @@
 | Fancy Lala | 1 |
 | Fate/Zero | 1 |
 | Gankutsuou | 2 |
-| Ghost in the Shell: Stand Alone Complex | 3 |
-| Girls und Panzer | 1 |
+| Girls und Panzer | 2 |
 | Golden Boy | 1 |
 | Fuujin Monogatari | 1 |
 | Hana Yori Dango | 1 |
@@ -35,7 +34,7 @@
 | Kaleido Star | 1 |
 | Kaleido Star | 1 |
 | Kara no Kyoukai | 1 |
-| Kaze Tachinu | 1 |
+| Kaze Tachinu | 3 |
 | Kimi to Boku | 2 |
 | Kiss x Sis| 1 |
 | Koi Kaze | 1 |
@@ -82,6 +81,7 @@
 | Title | Count |
 | :---- | :---: |
 | 7 Billion Needles | 1 |
+| Apollo no Uta | 1 |
 | Battle Royale | 1 |
 | Double Mints | 1 |
 | Girl Friends | 1 |
@@ -93,7 +93,6 @@
 | Kabu no Isaki | 1 |
 | Kare Kano | 1 |
 | Kiniro Mosaic | 1 |
-| L∞p | 2 |
 | Monster | 1 |
 | Mushishi | 1 |
 | not simple | 1 |
@@ -120,7 +119,6 @@
 | anime/manga and sexism | 1 |
 | anime, anime culture, and mental health | 1 |
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
-| [Can "anime" come from outside of Japan?, aka ughism> "is rwby anime???"](http://myanimelist.net/forum/?topicid=1195319#msg31547389) | 2 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
@@ -128,9 +126,9 @@
 | Fansubs | 1 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
-| Have you faced stigma because of your anime hobby? If so, how have you dealt with it? | 4 |
 | How should length affect one's judgement of a piece of work. | 2 |
 | Is an animanga being different an inherently good thing? | 1 |
+| [Is anime literacy a thing?](http://myanimelist.net/forum/?topicid=1291341#msg35370297) | 1 |
 | Is it possible for an "unbiased" review to exist? | 2 |
 | Is product placement in anime harmful? | 1 |
 | [keikakucore (TL note: keikaku means plan)](http://myanimelist.net/forum/?topicid=1224495#msg32663747) | 1 |
@@ -144,6 +142,7 @@
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
 | Storytelling in anime; does the show don't tell rule apply in anime as it does in novels, or is anime a medium that relies on exposition/something different entirely to gain an audience? | 1 |
 | The importance of visuals/audio over script/story | 1 |
+| [The irony of a critical community; do elitists dream of electric moéblobs?](http://myanimelist.net/forum/?topicid=1291341#msg35298599) | 1 |
 | the rise of anime | 1 |
 | The rise of dialogue-heavy anime | 1 |
 | The length of anime series | 1 |
@@ -151,6 +150,7 @@
 | Twists of the main point (the product is trying to come across through time) | 1 |
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What does it mean to be a critic? How do you see criticism? | 1 |
+| what heuristic do you use to pick ships for any given show?? | 1 |
 | What makes a main character a main character? | 1 |
 | [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg=29642361) | 1 |
 | What really defines "pandering"? | 1 |
