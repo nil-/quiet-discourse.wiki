@@ -14,6 +14,7 @@
 | [Eureka Seven](http://myanimelist.net/forum/?topicid=1115757) | 2 | 2 | 3/22/14 |
 | [FLCL](http://myanimelist.net/forum/?topicid=1204679) | 6 | 6 | 6/21/14 |
 | [Gatchaman Crowds](http://myanimelist.net/forum/?topicid=1095699) | 7 | 7 | 3/7/14 |
+| [Haibane Renmei](http://myanimelist.net/forum/?topicid=1286585) | 0 | 0 | 10/11/14 |
 | [Hyouka](http://myanimelist.net/forum/?topicid=1229135) | 4 | 4 | 7/19/14 |
 | [Jojo's Bizarre Adventure (2012)](http://myanimelist.net/forum/?topicid=1170829) | 4 | 4 | 5/10/14 |
 | [Kaiba] (http://myanimelist.net/forum/?topicid=1164251) | 3 | 3 |  5/2/14 |
@@ -72,6 +73,7 @@
 | [Nonnonba to Ore](http://myanimelist.net/forum/?topicid=768751) | 0 | 0 | 1/31/14 |
 | [Old Boy](http://myanimelist.net/forum/?topicid=1142959) | 1 | 1 | 4/11/14 |
 | [Onanie Master Kurosawa](http://myanimelist.net/forum/?topicid=708183) | 3 | 3 | 12/18/13 |
+| [One Outs](http://myanimelist.net/forum/?topicid=1283333) | 0 | 0 | 10/5/14 |
 | [Oyasumi Punpun](http://myanimelist.net/forum/?topicid=732057) | 2 | 2 | 1/17/14 |
 | [Psyren](http://myanimelist.net/forum/?topicid=1238821) | 0 | 0 | 8/2/14 |
 | [Ryuushika Ryuushika](http://myanimelist.net/forum/?topicid=1218621) | 1 | 1 | 7/5/14 |
@@ -89,6 +91,7 @@
 
 | Title | # Replies | # Contributors | Thread Date |
 | :---- | :-------: | :-------------------: | :---------: |
+| [Anime and originality](http://myanimelist.net/forum/?topicid=1286589) | 2 | 2 | 10/11/14 |
 | [Approaching anime that isn't narrative-driven](http://myanimelist.net/forum/?topicid=1257195) | 0 | 0 | 8/25/14 
 | [Are anime studios justified to remove content uploaded of their works on the internet?](http://myanimelist.net/forum/?topicid=1229139) | 20 | 13 | 7/19/14 |
 | [Are cats and dogs moe? And is moe a distillation of pet-like qualities?](http://myanimelist.net/forum/?topicid=1135461) | 5 | 5 | 4/4/14 |
