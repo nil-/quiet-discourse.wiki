@@ -34,6 +34,7 @@
 | [Onii-sama e](http://myanimelist.net/forum/?topicid=1224725) | 1 | 1 | 7/12/14 |
 | [Ookami Kodomo no Ame to Yuki](http://myanimelist.net/forum/?topicid=708227) | 4 | 3 | 12/18/13 |
 | [Panty & Stocking with Garterbelt](http://myanimelist.net/forum/?topicid=1269707) | 4 | 4 | 9/12/14 |
+| [Ping Pong the Animation](http://myanimelist.net/forum/?topicid=1291349) | 4 | 4 | 10/18/14 |
 | [Princess Tutu](http://myanimelist.net/forum/?topicid=1158377) | 1 | 1 | 4/25/14 |
 | [Sayonara Zetsubou Sensei](http://myanimelist.net/forum/?topicid=1190431) | 6 | 5 | 5/30/14 | 
 | [Seikai no Senki](http://myanimelist.net/forum/?topicid=1127241) | 0 | 0 | 3/29/14 |
@@ -110,6 +111,7 @@
 | [Does an anime need strong characters in order to stand out?](http://myanimelist.net/forum/?topicid=1127257) | 4 | 4 | 3/29/14 |
 | [Escalating Sequels](http://myanimelist.net/forum/?topicid=1170851) | 7 | 5 | 5/10/14 |
 | [Goku vs Kirito ~ Who would win in a fight?](http://myanimelist.net/forum/?topicid=1269711&show=0#post1) | 10 | 6 | 9/12/14 |
+| [Have you faced stigma because of your anime hobby? If so, how have you dealt with it?](http://myanimelist.net/forum/?topicid=1291353) | 33 | 21 | 10/18/14 |
 | [How is the appreciation and evaluation of something affected by the way in which it is experienced?](http://myanimelist.net/forum/?topicid=1265485) | 0 | 0 | 9/6/14 |
 | [how well is lgbt portrayed in anime](http://myanimelist.net/forum/?topicid=1218625) | 9 | 7 | 7/5/14 |
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=1095703) | 12 | 7 | 3/7/14 |
