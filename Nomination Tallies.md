@@ -68,7 +68,6 @@
 | Soredemo Machi wa Mawatteiru | 3 |
 | Tengen Toppa Gurren Lagann | 1 |
 | Texhnolyze | 1 |
-| The Wind Rises | 4 |
 | To LOVE-Ru Darkness | 2 |
 | Tonari no Kaibutsu-kun | 1 |
 | Top wo Nerae! Gunbuster! | 2 |
@@ -130,7 +129,6 @@
 | [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
 | How should length affect one's judgement of a piece of work. | 2 |
 | Is an animanga being different an inherently good thing? | 1 |
-| [Is anime literacy a thing?](http://myanimelist.net/forum/?topicid=1291341#msg35370297) | 2 |
 | Is it possible for an "unbiased" review to exist? | 2 |
 | Is product placement in anime harmful? | 1 |
 | [keikakucore (TL note: keikaku means plan)](http://myanimelist.net/forum/?topicid=1224495#msg32663747) | 1 |
