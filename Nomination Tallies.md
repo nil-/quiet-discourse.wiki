@@ -68,10 +68,10 @@
 | Soredemo Machi wa Mawatteiru | 3 |
 | Tengen Toppa Gurren Lagann | 1 |
 | Texhnolyze | 1 |
-| The Wind Rises | 2 |
+| The Wind Rises | 4 |
 | To LOVE-Ru Darkness | 2 |
 | Tonari no Kaibutsu-kun | 1 |
-| Top wo Nerae! Gunbuster! | 1 |
+| Top wo Nerae! Gunbuster! | 2 |
 | Toward the Terra (2007) | 1 |
 | Tsui no Sora | 1 |
 | Uchuu Kyoudai | 2 |
@@ -81,7 +81,7 @@
 | Title | Count |
 | :---- | :---: |
 | 7 Billion Needles | 1 |
-| Apollo no Uta | 1 |
+| Apollo no Uta | 2 |
 | Battle Royale | 1 |
 | Double Mints | 1 |
 | Girl Friends | 1 |
@@ -124,11 +124,13 @@
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | Fansubs | 1 |
+| [Do elitists dream of electric moéblobs?](http://myanimelist.net/forum/?topicid=1296577#msg35485331) | 1 |
+| Hayao Miyazaki: A critical analysis of his works and impact on the anime industry. Are his works the Cat Bus's meow? | 1 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
 | How should length affect one's judgement of a piece of work. | 2 |
 | Is an animanga being different an inherently good thing? | 1 |
-| [Is anime literacy a thing?](http://myanimelist.net/forum/?topicid=1291341#msg35370297) | 1 |
+| [Is anime literacy a thing?](http://myanimelist.net/forum/?topicid=1291341#msg35370297) | 2 |
 | Is it possible for an "unbiased" review to exist? | 2 |
 | Is product placement in anime harmful? | 1 |
 | [keikakucore (TL note: keikaku means plan)](http://myanimelist.net/forum/?topicid=1224495#msg32663747) | 1 |
