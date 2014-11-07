@@ -8,6 +8,7 @@
 | :---- | :---: |
 | Acchi Kocchi | 1 |
 | Akage no Anne | 1 |
+| Aldnoah Zero
 | Aoki Honoo | 1 |
 | Area 88 | 2 |
 | Aru Tabibito no Nikki | 2 |
@@ -41,6 +42,7 @@
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
 | Kuuchuu Buranko | 2 |
+| Mahouka onii-sama show| 1 |
 | Maria-sama ga Miteru | 1 |
 | Mars of Destruction | 1 |
 | Memories | 1 |
@@ -70,7 +72,7 @@
 | Texhnolyze | 1 |
 | To LOVE-Ru Darkness | 2 |
 | Tonari no Kaibutsu-kun | 1 |
-| Top wo Nerae! Gunbuster! | 2 |
+| Top wo Nerae! Gunbuster! | 3 |
 | Toward the Terra (2007) | 1 |
 | Tsui no Sora | 1 |
 | Uchuu Kyoudai | 2 |
@@ -80,7 +82,6 @@
 | Title | Count |
 | :---- | :---: |
 | 7 Billion Needles | 1 |
-| Apollo no Uta | 2 |
 | Battle Royale | 1 |
 | Double Mints | 1 |
 | Girl Friends | 1 |
@@ -123,7 +124,7 @@
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | Fansubs | 1 |
-| [Do elitists dream of electric moéblobs?](http://myanimelist.net/forum/?topicid=1296577#msg35485331) | 1 |
+| [Do elitists dream of electric moéblobs?](http://myanimelist.net/forum/?topicid=1296577#msg35485331) | 2 |
 | Hayao Miyazaki: A critical analysis of his works and impact on the anime industry. Are his works the Cat Bus's meow? | 1 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
@@ -150,7 +151,6 @@
 | Twists of the main point (the product is trying to come across through time) | 1 |
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What does it mean to be a critic? How do you see criticism? | 1 |
-| what heuristic do you use to pick ships for any given show?? | 1 |
 | What makes a main character a main character? | 1 |
 | [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg=29642361) | 1 |
 | What really defines "pandering"? | 1 |
