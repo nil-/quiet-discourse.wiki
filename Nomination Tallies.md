@@ -8,7 +8,7 @@
 | :---- | :---: |
 | Acchi Kocchi | 1 |
 | Akage no Anne | 1 |
-| Aldnoah Zero
+| Aldnoah Zero | 1 |
 | Aoki Honoo | 1 |
 | Area 88 | 2 |
 | Aru Tabibito no Nikki | 2 |
@@ -42,7 +42,8 @@
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
 | Kuuchuu Buranko | 2 |
-| Mahouka onii-sama show | 2 |
+| Kuroko no Basket | 1 |
+| Mahouka onii-sama show | 3 |
 | Maria-sama ga Miteru | 1 |
 | Mars of Destruction | 1 |
 | Memories | 1 |
@@ -59,7 +60,6 @@
 | OreImo | 1 |
 | Perfect Blue | 2 |
 | Princess Arete | 1 |
-| Psycho Pass | 1 |
 | Rain Town | 1 |
 | Sakura Trick | 1 |
 | Seirei no Moribito | 1 |
@@ -103,13 +103,13 @@
 | Saikyou Densetsu Kurosawa | 1 |
 | Scientia | 1 |
 | Sekai no Owari to Yoake Mae | 1 |
-| Shin Angyo Onshi | 2 |
 | Taiyou no Uta | 1 |
 | The World God Only Knows | 2 |
 | To LOVE-Ru Darkness | 1 |
 | Utsuro no Hako to Zero no Maria | 2 |
 | Vinland Saga | 1 |
 | Yakitate!! Japan | 1 |
+| Yokohama Kaidashi Kikou | 1 |
 | Zaregoto (LN) | 2 |
 
 ### Topics
@@ -145,6 +145,7 @@
 | the rise of anime | 1 |
 | The rise of dialogue-heavy anime | 1 |
 | The length of anime series | 1 |
+| The works of Urobuchi Gen | 1 |
 | To what extent is creativity important in a story? | 1 |
 | Twists of the main point (the product is trying to come across through time) | 1 |
 | What anime deserves to be in the Big Three but is not? | 1 |
