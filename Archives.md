@@ -51,6 +51,7 @@
 | Title | # Replies | # Contributors | Thread Date |
 | :---- | :-------: | :-------------------: | :---------: |
 | [Aku no Hana](http://myanimelist.net/forum/?topicid=725995) | 7 | 6 | 1/10/14 |
+| [Annarasumanara](http://myanimelist.net/forum/?topicid=1286587) | 1 | 1 | 10/11/14 | 
 | [Becchin to Mandala](http://myanimelist.net/forum/?topicid=1084055)| 0 | 0 | 2/28/14 |
 | [Berserk](http://myanimelist.net/forum/?topicid=1164259) | 8 | 6 | 5/2/14 |
 | [Blame!](http://myanimelist.net/forum/?topicid=1184905) | 1 | 1 | 5/23/14 |
@@ -103,6 +104,7 @@
 | [Beep bop a boo bop a wam bam](http://myanimelist.net/forum/?topicid=1195333) | 9 | 8 | 6/6/14 |
 | [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1199999) | 5 | 5 | 6/14/14 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=1184909) | 9 | 8 | 5/23/14 |
+| [Can "anime" come from outside of Japan?, aka ughism> "is rwby anime???"](http://myanimelist.net/forum/?topicid=1296575) | 12 | 10 | 10/27/14 |
 | [Can style be substance?](http://myanimelist.net/forum/?topicid=1158381) | 9 | 8 | 4/25/14 |
 | [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | 12/27/13 |
 | [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | 1/10/14 |
