@@ -14,10 +14,12 @@
 | [Eureka Seven](http://myanimelist.net/forum/?topicid=1115757) | 2 | 2 | 3/22/14 |
 | [FLCL](http://myanimelist.net/forum/?topicid=1204679) | 6 | 6 | 6/21/14 |
 | [Gatchaman Crowds](http://myanimelist.net/forum/?topicid=1095699) | 7 | 7 | 3/7/14 |
+| [Ghost in the Shell: Stand Alone Complex](http://myanimelist.net/forum/?topicid=1296567) | 1 | 1 | 10/27/14 |
 | [Haibane Renmei](http://myanimelist.net/forum/?topicid=1286585) | 0 | 0 | 10/11/14 |
 | [Hyouka](http://myanimelist.net/forum/?topicid=1229135) | 4 | 4 | 7/19/14 |
 | [Jojo's Bizarre Adventure (2012)](http://myanimelist.net/forum/?topicid=1170829) | 4 | 4 | 5/10/14 |
 | [Kaiba] (http://myanimelist.net/forum/?topicid=1164251) | 3 | 3 |  5/2/14 |
+| [Kaze Tachinu](http://myanimelist.net/forum/?topicid=1299767) | 1 | 1 | 11/1/14 |
 | [Kino no Tabi: The Beautiful World ](http://myanimelist.net/forum/?topicid=732063) | 13 | 8 | 1/17/14 |
 | [Kuragehime](http://myanimelist.net/forum/?topicid=708185) | 8 | 7 | 12/18/13 |
 | [Kuragehime #2](http://myanimelist.net/forum/?topicid=1265501) | 4 | 2 | 9/6/14 |
@@ -39,8 +41,10 @@
 | [Sayonara Zetsubou Sensei](http://myanimelist.net/forum/?topicid=1190431) | 6 | 5 | 5/30/14 | 
 | [Seikai no Senki](http://myanimelist.net/forum/?topicid=1127241) | 0 | 0 | 3/29/14 |
 | [Suzumiya Haruhi no Yuuutsu](http://myanimelist.net/forum/?topicid=1283325) | 7 | 6 | 10/5/14 |
+| [Tamako Love Story](http://myanimelist.net/forum/?topicid=1303789) | 8 | 6 | 11/7/14 |
 | [Tenshi no Tamago](http://myanimelist.net/forum/?topicid=1234053) | 4 | 4 | 7/27/14 |
 | [Tokyo Godfathers](http://myanimelist.net/forum/?topicid=725983) | 8 | 7 | 1/10/14 |
+| [Top wo Nerae! Gunbuster](http://myanimelist.net/forum/?topicid=1307635) | 2 | 2 | 11/14/14 | 
 | [Toradora](http://myanimelist.net/forum/?topicid=1260429) | 1 | 1 | 8/30/14 |
 | [Uchuu Senkan Yamato](http://myanimelist.net/forum/?topicid=1209215) | 0 | 0 | 6/28/14 |
 | [Uchuu Senkan Yamato 2199](http://myanimelist.net/forum/?topicid=1069173) | 0 | 0 | 2/21/14 |
@@ -67,6 +71,7 @@
 | [Kayou Gogo 9-ji](http://myanimelist.net/forum/?topicid=1224727) | 0 | 0 | 7/12/14 |
 | [Kaze no Tani no Nausicaa](http://myanimelist.net/forum/?topicid=1127251) | 0 | 0 | 3/29/14 |
 | [Le Théâtre de A](http://myanimelist.net/forum/?topicid=1234021) | 0 | 0 | 7/27/14 |
+| [L∞p](http://myanimelist.net/forum/?topicid=1296571) | 2 | 2 | 10/27/14 |
 | [Marie no Kanaderu Ongaku](http://myanimelist.net/forum/?topicid=1204681) | 0 | 0 | 6/21/14 |
 | [Medaka Box](http://myanimelist.net/forum/?topicid=1260435) | 2 | 2 | 8/30/14 |
 | [Neon Genesis Evangelion](http://myanimelist.net/forum/?topicid=1209211) | 3 | 3 | 6/28/14 |
@@ -81,6 +86,7 @@
 | [Ryuushika Ryuushika](http://myanimelist.net/forum/?topicid=1218621) | 1 | 1 | 7/5/14 |
 | [Sanctuary](http://myanimelist.net/forum/?topicid=1135457) | 7 | 5 | 4/4/14 |
 | [Saturn Apartments](http://myanimelist.net/forum/?topicid=1199995) | 0 | 0 | 6/13/14 |
+| [Shin Angyo Onshi](http://myanimelist.net/forum/?topicid=1311569) | 0 | 0 | 11/21/14 |
 | [Solanin](http://myanimelist.net/forum/?topicid=1190435) | 0 | 0 | 5/30/14 | 
 | [Sunny](http://myanimelist.net/forum/?topicid=741595) | 0 | 0 | 1/24/14 |
 | [Suzumiya Haruhi] (http://myanimelist.net/forum/?topicid=1164255) | 9 | 4 | 5/2/14 |
@@ -106,10 +112,12 @@
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=1184909) | 9 | 8 | 5/23/14 |
 | [Can "anime" come from outside of Japan?, aka ughism> "is rwby anime???"](http://myanimelist.net/forum/?topicid=1296575) | 12 | 10 | 10/27/14 |
 | [Can style be substance?](http://myanimelist.net/forum/?topicid=1158381) | 9 | 8 | 4/25/14 |
+| [cargo, freight, shipments: all about shipping](http://myanimelist.net/forum/?topicid=1303803) | 18 | 15 | 11/8/14 |
 | [CGI](http://myanimelist.net/forum/?topicid=714127) | 14 | 12 | 12/27/13 |
 | [Conventional Mahou Shoujo Titles](http://myanimelist.net/forum/?topicid=725985) | 3 | 3 | 1/10/14 |
 | [Deconstruction](http://myanimelist.net/forum/?topicid=1234063) | 9 | 8 | 7/27/14 |
 | [Directorial Influence When Adapting Works](http://myanimelist.net/forum/?topicid=933941) | 5 | 4 | 2/14/14 |
+| [Do elitists dream of electric moéblobs?](http://myanimelist.net/forum/?topicid=1307637) | 5 | 3 | 11/14/14 |
 | [Does an anime need strong characters in order to stand out?](http://myanimelist.net/forum/?topicid=1127257) | 4 | 4 | 3/29/14 |
 | [Escalating Sequels](http://myanimelist.net/forum/?topicid=1170851) | 7 | 5 | 5/10/14 |
 | [Goku vs Kirito ~ Who would win in a fight?](http://myanimelist.net/forum/?topicid=1269711&show=0#post1) | 10 | 6 | 9/12/14 |
@@ -117,6 +125,7 @@
 | [How is the appreciation and evaluation of something affected by the way in which it is experienced?](http://myanimelist.net/forum/?topicid=1265485) | 0 | 0 | 9/6/14 |
 | [how well is lgbt portrayed in anime](http://myanimelist.net/forum/?topicid=1218625) | 9 | 7 | 7/5/14 |
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=1095703) | 12 | 7 | 3/7/14 |
+| [Is anime literacy a thing?](http://myanimelist.net/forum/?topicid=1299753) | 9 | 6 | 11/1/14 |
 | [Length vs Depth](http://myanimelist.net/forum/?topicid=708235) | 12 | 9 | 12/18/13 |
 | [Melodrama](http://myanimelist.net/forum/?topicid=1238827) | 16 | 8 | 8/2/14 |
 | [noitaminA](http://myanimelist.net/forum/?topicid=1251075) | 1 | 1 | 8/16/14|
