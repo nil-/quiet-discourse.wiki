@@ -23,6 +23,7 @@
 | Fancy Lala | 1 |
 | Fate/Zero | 1 |
 | Gankutsuou | 2 |
+| Ghost in the Shell | 1 |
 | Girls und Panzer | 2 |
 | Golden Boy | 1 |
 | Fuujin Monogatari | 1 |
