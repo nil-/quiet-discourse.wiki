@@ -11,7 +11,6 @@
 | Aldnoah Zero | 1 |
 | Aoki Honoo | 1 |
 | Area 88 | 2 |
-| Aru Tabibito no Nikki | 2 |
 | Berserk | 1 |
 | Black Lagoon | 1 |
 | Bokurano | 1 |
@@ -139,7 +138,6 @@
 | ["Soft" and "hard" magic systems, and Sanderson's First Law](http://myanimelist.net/forum/?topicid=1251071#msg33562847) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
 | Storytelling in anime; does the show don't tell rule apply in anime as it does in novels, or is anime a medium that relies on exposition/something different entirely to gain an audience? | 1 |
-| symbolism, when is it appropriate? | 1 |
 | The importance of visuals/audio over script/story | 1 |
 | [The irony of a critical community; do elitists dream of electric moéblobs?](http://myanimelist.net/forum/?topicid=1291341#msg35298599) | 1 |
 | the rise of anime | 1 |
