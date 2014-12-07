@@ -44,7 +44,6 @@
 | Koushoku Ichidai Otoko | 2 |
 | Kuuchuu Buranko | 2 |
 | Kuroko no Basket | 1 |
-| Mahouka onii-sama show | 4 |
 | Maria-sama ga Miteru | 1 |
 | Mars of Destruction | 1 |
 | Memories | 1 |
@@ -110,7 +109,6 @@
 | Utsuro no Hako to Zero no Maria | 2 |
 | Vinland Saga | 1 |
 | Yakitate!! Japan | 1 |
-| Yokohama Kaidashi Kikou | 2 |
 | Zaregoto (LN) | 2 |
 
 ### Topics
@@ -147,7 +145,6 @@
 | the rise of anime | 1 |
 | The rise of dialogue-heavy anime | 1 |
 | The length of anime series | 1 |
-| The works of Urobuchi Gen | 1 |
 | To what extent is creativity important in a story? | 1 |
 | Twists of the main point (the product is trying to come across through time) | 1 |
 | What anime deserves to be in the Big Three but is not? | 1 |
