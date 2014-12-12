@@ -22,7 +22,7 @@
 | Fancy Lala | 1 |
 | Fate/Zero | 1 |
 | Gankutsuou | 2 |
-| Ghost in the Shell | 1 |
+| Ghost in the Shell | 2 |
 | Girls und Panzer | 2 |
 | Golden Boy | 1 |
 | Fuujin Monogatari | 1 |
@@ -38,7 +38,7 @@
 | Kaze Tachinu | 3 |
 | Kimi to Boku | 2 |
 | Kiss x Sis| 1 |
-| Koi Kaze | 1 |
+| Koi Kaze | 2 |
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
 | Kuuchuu Buranko | 2 |
@@ -122,6 +122,7 @@
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | Fansubs | 1 |
 | Hayao Miyazaki: A critical analysis of his works and impact on the anime industry. Are his works the Cat Bus's meow? | 1 |
+| How does the media portray anime? What do news stations say about the community? | 1 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 1 |
 | How should length affect one's judgement of a piece of work. | 2 |
