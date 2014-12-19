@@ -23,7 +23,6 @@
 | Fancy Lala | 1 |
 | Fate/Zero | 1 |
 | Gankutsuou | 2 |
-| Ghost in the Shell | 3 |
 | Girls und Panzer | 2 |
 | Golden Boy | 1 |
 | Fuujin Monogatari | 1 |
@@ -107,7 +106,6 @@
 | The World God Only Knows | 2 |
 | To LOVE-Ru Darkness | 1 |
 | Utsuro no Hako to Zero no Maria | 2 |
-| Vinland Saga | 3 |
 | Yakitate!! Japan | 1 |
 | Zaregoto (LN) | 2 |
 
@@ -125,7 +123,6 @@
 | Hayao Miyazaki: A critical analysis of his works and impact on the anime industry. Are his works the Cat Bus's meow? | 1 |
 | How does the media portray anime? What do news stations say about the community? | 2 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
-| [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1170699#msg30703819) | 3 |
 | How should length affect one's judgement of a piece of work. | 2 |
 | Is an animanga being different an inherently good thing? | 1 |
 | Is it possible for an "unbiased" review to exist? | 2 |
