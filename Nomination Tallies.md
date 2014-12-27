@@ -118,7 +118,6 @@
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
-| Topic: Explain your favourite moe archetypes! | 2 |
 | Fansubs | 1 |
 | Hayao Miyazaki: A critical analysis of his works and impact on the anime industry. Are his works the Cat Bus's meow? | 1 |
 | How does the media portray anime? What do news stations say about the community? | 2 |
