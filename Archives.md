@@ -179,4 +179,4 @@
 | Title | Date |
 | :---- | :--: |
 | [Fall 2014](http://myanimelist.net/forum/?topicid=1279315) | 9/28/14 |
-| [Winter 2015](http://myanimelist.net/forum/?topicid=1328553) | 12/21|14 |
+| [Winter 2015](http://myanimelist.net/forum/?topicid=1328553) | 12/21/14 |
