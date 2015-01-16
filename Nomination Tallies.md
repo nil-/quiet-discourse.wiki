@@ -36,7 +36,6 @@
 | Kaleido Star | 1 |
 | Kaleido Star | 1 |
 | Kara no Kyoukai | 1 |
-| Kaze Tachinu | 3 |
 | Kimi to Boku | 2 |
 | Kiss x Sis| 1 |
 | Koi Kaze | 2 |
@@ -150,7 +149,6 @@
 | [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg=29642361) | 1 |
 | What really defines "pandering"? | 1 |
 | [What's the best forum, site, blog for anime discussion that you've experienced?](http://myanimelist.net/forum/?topicid=1158363&show=0#msg30434467) | 1 |
-| What's with Japan and imoutos? | 2 |
 | When does “something for everyone” go from compliment to problem? | 1 |
 | Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
 
