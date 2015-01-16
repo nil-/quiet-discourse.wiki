@@ -15,7 +15,7 @@
 | [Eureka Seven](http://myanimelist.net/forum/?topicid=1115757) | 2 | 2 | 3/22/14 |
 | [FLCL](http://myanimelist.net/forum/?topicid=1204679) | 6 | 6 | 6/21/14 |
 | [Gatchaman Crowds](http://myanimelist.net/forum/?topicid=1095699) | 7 | 7 | 3/7/14 |
-| [Ghost in the Shell](http://myanimelist.net/forum/?topicid=1327305) | 0 | 0 | 12/29/14 |
+| [Ghost in the Shell](http://myanimelist.net/forum/?topicid=1327305) | 0 | 0 | 12/19/14 |
 | [Ghost in the Shell: Stand Alone Complex](http://myanimelist.net/forum/?topicid=1296567) | 1 | 1 | 10/27/14 |
 | [Haibane Renmei](http://myanimelist.net/forum/?topicid=1286585) | 0 | 0 | 10/11/14 |
 | [Hyouka](http://myanimelist.net/forum/?topicid=1229135) | 4 | 4 | 7/19/14 |
