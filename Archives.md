@@ -56,6 +56,7 @@
 | :---- | :-------: | :-------------------: | :---------: |
 | [Aku no Hana](http://myanimelist.net/forum/?topicid=725995) | 7 | 6 | 1/10/14 |
 | [Annarasumanara](http://myanimelist.net/forum/?topicid=1286587) | 1 | 1 | 10/11/14 | 
+| [Apollo no Uta](http://myanimelist.net/forum/?topicid=1303797) | 1 | 1 | 11/7/14 |
 | [Becchin to Mandala](http://myanimelist.net/forum/?topicid=1084055)| 0 | 0 | 2/28/14 |
 | [Berserk](http://myanimelist.net/forum/?topicid=1164259) | 8 | 6 | 5/2/14 |
 | [Blame!](http://myanimelist.net/forum/?topicid=1184905) | 1 | 1 | 5/23/14 |
