@@ -67,6 +67,7 @@
 | Serial Experiments Lain | 1 |
 | Shigurui | 1 |
 | Sora no Otoshimono | 1 |
+| Tantei Opera Milky Holmes | 1 |
 | Tengen Toppa Gurren Lagann | 1 |
 | Texhnolyze | 1 |
 | To LOVE-Ru Darkness | 2 |
