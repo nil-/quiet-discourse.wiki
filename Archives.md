@@ -177,6 +177,5 @@
 
 ### Seasonal Discussions
 
-| [Fall 2014](http://myanimelist.net/forum/?topicid=1279315) |  
-
-| [Winter 2015](http://myanimelist.net/forum/?topicid=1328553) |
+[Fall 2014](http://myanimelist.net/forum/?topicid=1279315) 
+[Winter 2015](http://myanimelist.net/forum/?topicid=1328553)
