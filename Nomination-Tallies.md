@@ -41,7 +41,6 @@
 | Koi Kaze | 2 |
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
-| Kuuchuu Buranko | 2 |
 | Kuroko no Basket | 1 |
 | Maria-sama ga Miteru | 1 |
 | Mars of Destruction | 1 |
