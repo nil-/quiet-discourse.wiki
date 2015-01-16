@@ -6,6 +6,7 @@
 | [Anne no Nikki](http://myanimelist.net/forum/?topicid=1178139) | 2 | 2 | 5/16/14 |
 | [Arakawa Under the Bridge](http://myanimelist.net/forum/?topicid=1135449) | 5 | 5 | 4/4/14 |
 | [Aria](http://myanimelist.net/forum/?topicid=1184901) | 1 | 1 | 5/23/14 | 8/25/14 |
+| [Aru Tabibito no Nikki](http://myanimelist.net/forum/?topicid=1320179) | 0 | 0 | 12/7/14 |
 | [Baccano!](http://myanimelist.net/forum/?topicid=866253) | 7 | 5 | 2/8/14 |
 | [Code Geass](http://myanimelist.net/forum/?topicid=1142955) | 17 | 10 | 4/11/14 |
 | [Dareka no Manazashi](http://myanimelist.net/forum/?topicid=1084053) | 10 | 8 | 2/28/14 |
@@ -14,10 +15,12 @@
 | [Eureka Seven](http://myanimelist.net/forum/?topicid=1115757) | 2 | 2 | 3/22/14 |
 | [FLCL](http://myanimelist.net/forum/?topicid=1204679) | 6 | 6 | 6/21/14 |
 | [Gatchaman Crowds](http://myanimelist.net/forum/?topicid=1095699) | 7 | 7 | 3/7/14 |
+| [Ghost in the Shell](http://myanimelist.net/forum/?topicid=1327305) | 0 | 0 | 12/29/14 |
 | [Ghost in the Shell: Stand Alone Complex](http://myanimelist.net/forum/?topicid=1296567) | 1 | 1 | 10/27/14 |
 | [Haibane Renmei](http://myanimelist.net/forum/?topicid=1286585) | 0 | 0 | 10/11/14 |
 | [Hyouka](http://myanimelist.net/forum/?topicid=1229135) | 4 | 4 | 7/19/14 |
 | [Jojo's Bizarre Adventure (2012)](http://myanimelist.net/forum/?topicid=1170829) | 4 | 4 | 5/10/14 |
+| [Kaguya-hime no Monogatari](http://myanimelist.net/forum/?topicid=1323261) | 2 | 2 | 12/12/14 |
 | [Kaiba] (http://myanimelist.net/forum/?topicid=1164251) | 3 | 3 |  5/2/14 |
 | [Kaze Tachinu](http://myanimelist.net/forum/?topicid=1299767) | 1 | 1 | 11/1/14 |
 | [Kino no Tabi: The Beautiful World ](http://myanimelist.net/forum/?topicid=732063) | 13 | 8 | 1/17/14 |
@@ -25,6 +28,7 @@
 | [Kuragehime #2](http://myanimelist.net/forum/?topicid=1265501) | 4 | 2 | 9/6/14 |
 | [Madoka Movie 3](http://myanimelist.net/forum/?topicid=1199989) | 9 | 8 | 6/13/14 |
 | [Mahou Shoujo Madoka★Magica](http://myanimelist.net/forum/?topicid=1218617) | 6 | 6 | 7/5/14 |
+| [Mahouka Koukou no Rettousei](http://myanimelist.net/forum/?topicid=1315983) | 7 | 7 | 11/29/14 |
 | [Maria-sama ga Miteru 3rd](http://myanimelist.net/forum/?topicid=741619) | 3 | 2 | 1/24/13 |
 | [Mawaru Penguindrum](http://myanimelist.net/forum/?topicid=1251077) | 2 | 2 | 8/16/14 |
 | [Mobile Suit Gundam](http://myanimelist.net/forum/?topicid=1152127) | 5 | 3 | 4/18/14 |
@@ -38,6 +42,7 @@
 | [Panty & Stocking with Garterbelt](http://myanimelist.net/forum/?topicid=1269707) | 4 | 4 | 9/12/14 |
 | [Ping Pong the Animation](http://myanimelist.net/forum/?topicid=1291349) | 4 | 4 | 10/18/14 |
 | [Princess Tutu](http://myanimelist.net/forum/?topicid=1158377) | 1 | 1 | 4/25/14 |
+| [Psycho-Pass](http://myanimelist.net/forum/?topicid=1311567) | 6 | 6 | 11/21/14 |
 | [Sayonara Zetsubou Sensei](http://myanimelist.net/forum/?topicid=1190431) | 6 | 5 | 5/30/14 | 
 | [Seikai no Senki](http://myanimelist.net/forum/?topicid=1127241) | 0 | 0 | 3/29/14 |
 | [Suzumiya Haruhi no Yuuutsu](http://myanimelist.net/forum/?topicid=1283325) | 7 | 6 | 10/5/14 |
@@ -87,13 +92,14 @@
 | [Ryuushika Ryuushika](http://myanimelist.net/forum/?topicid=1218621) | 1 | 1 | 7/5/14 |
 | [Sanctuary](http://myanimelist.net/forum/?topicid=1135457) | 7 | 5 | 4/4/14 |
 | [Saturn Apartments](http://myanimelist.net/forum/?topicid=1199995) | 0 | 0 | 6/13/14 |
-| [Shin Angyo Onshi](http://myanimelist.net/forum/?topicid=1311569) | 0 | 0 | 11/21/14 |
+| [Shin Angyo Onshi](http://myanimelist.net/forum/?topicid=1311569) | 1 | 1 | 11/21/14 |
 | [Solanin](http://myanimelist.net/forum/?topicid=1190435) | 0 | 0 | 5/30/14 | 
 | [Sunny](http://myanimelist.net/forum/?topicid=741595) | 0 | 0 | 1/24/14 |
 | [Suzumiya Haruhi] (http://myanimelist.net/forum/?topicid=1164255) | 9 | 4 | 5/2/14 |
 | [Uzumaki](http://myanimelist.net/forum/?topicid=866303) | 4 | 4 | 2/7/14 |
 | [Watashitachi no Shiawase na Jikan](http://myanimelist.net/forum/?topicid=708231) | 7 | 7 | 12/18/13 |
 | [Yokohama Kaidashi Kikou](http://myanimelist.net/forum/?topicid=1084059) | 2 | 2 | 2/28/14 |
+| [Yokohama Kaidashi Kikou #2](http://myanimelist.net/forum/?topicid=1320177) | 3 | 3 | 12/7/14 |
 | [Yuunagi no Machi Sakura no Kuni](http://myanimelist.net/forum/?topicid=1170843) | 3 | 3 | 5/10/14 |
 
 ### Topics
@@ -110,6 +116,7 @@
 | [azumanga-on! sketch trick: zenkoku-hen ♪♪ the origination: bois are (not) allowed](http://myanimelist.net/forum/?topicid=1178209) | 3 | 3 | 5/16/14 |
 | [Beep bop a boo bop a wam bam](http://myanimelist.net/forum/?topicid=1195333) | 9 | 8 | 6/6/14 |
 | [Budget constraints in animation](http://myanimelist.net/forum/?topicid=1199999) | 5 | 5 | 6/14/14 |
+| ["Buzzwords" and popular words/phrases you'd rather not see in critical discourse ](http://myanimelist.net/forum/?topicid=1323259) | 14 | 8 | 12/12/14 |
 | [Can 3DPD be moe?](http://myanimelist.net/forum/?topicid=1184909) | 9 | 8 | 5/23/14 |
 | [Can "anime" come from outside of Japan?, aka ughism> "is rwby anime???"](http://myanimelist.net/forum/?topicid=1296575) | 12 | 10 | 10/27/14 |
 | [Can style be substance?](http://myanimelist.net/forum/?topicid=1158381) | 9 | 8 | 4/25/14 |
@@ -120,10 +127,12 @@
 | [Directorial Influence When Adapting Works](http://myanimelist.net/forum/?topicid=933941) | 5 | 4 | 2/14/14 |
 | [Do elitists dream of electric moéblobs?](http://myanimelist.net/forum/?topicid=1307637) | 5 | 3 | 11/14/14 |
 | [Does an anime need strong characters in order to stand out?](http://myanimelist.net/forum/?topicid=1127257) | 4 | 4 | 3/29/14 |
+| [Emotional moments from anime and manga](http://myanimelist.net/forum/?topicid=1311571) | 17 | 12 | 11/21/14 |
 | [Escalating Sequels](http://myanimelist.net/forum/?topicid=1170851) | 7 | 5 | 5/10/14 |
 | [Goku vs Kirito ~ Who would win in a fight?](http://myanimelist.net/forum/?topicid=1269711&show=0#post1) | 10 | 6 | 9/12/14 |
 | [Have you faced stigma because of your anime hobby? If so, how have you dealt with it?](http://myanimelist.net/forum/?topicid=1291353) | 33 | 21 | 10/18/14 |
 | [How is the appreciation and evaluation of something affected by the way in which it is experienced?](http://myanimelist.net/forum/?topicid=1265485) | 0 | 0 | 9/6/14 |
+| [How Japanese works depict non-Japanese cultures](http://myanimelist.net/forum/?topicid=1327315) | 6 | 4 | 12/19/14 |
 | [how well is lgbt portrayed in anime](http://myanimelist.net/forum/?topicid=1218625) | 9 | 7 | 7/5/14 |
 | [Interpreting Classics](http://myanimelist.net/forum/?topicid=1095703) | 12 | 7 | 3/7/14 |
 | [Is anime literacy a thing?](http://myanimelist.net/forum/?topicid=1299753) | 9 | 6 | 11/1/14 |
@@ -139,8 +148,10 @@
 | [Sanderson's Second Law of Magic](http://myanimelist.net/forum/?topicid=1224729) | 11 | 8 | 7/12/14 |
 | [ say no to love(!)](http://myanimelist.net/forum/?topicid=1260439) | 1 | 1 | 8/30/14 |
 | [Self-insertion](http://myanimelist.net/forum/?topicid=1152133) | 10 | 7 | 4/18/14 |
+| [symbolism, when is it appropriate?](http://myanimelist.net/forum/?topicid=1315985) | 1 | 1 | 11/29/14 |
 | [The Decline of Anime](http://myanimelist.net/forum/?topicid=1283339) | 59 | 12 | 10/5/14 |
 | [THE VAGUENESS OF THE SLICE OF LIFE GENRE](http://myanimelist.net/forum/?topicid=1142961) | 12 | 8 | 4/11/14 |
+| [The Works of Urobuchi Gen](http://myanimelist.net/forum/?topicid=1320183) | 4 | 2 | 12/7/14 |
 | [this anime was (not) made for you] (http://myanimelist.net/forum/?topicid=1164249) | 12 | 7 | 5/2/14 |
 | [Timeskips](http://myanimelist.net/forum/?topicid=1115759) | 7 | 7 | 3/22/14 |
 | [Translations and How It Affects Reading/Watching](http://myanimelist.net/forum/?topicid=1245763) | 15 | 7 | 8/9/14 |
