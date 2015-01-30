@@ -78,6 +78,7 @@
 | Title | Count |
 | :---- | :---: |
 | 7 Billion Needles | 1 |
+| Ansatsu Kyoushitsu | 1 |
 | Battle Royale | 1 |
 | Double Mints | 1 |
 | Hana Yori Dango | 1 |
