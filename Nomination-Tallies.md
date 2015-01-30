@@ -56,7 +56,6 @@
 | One Outs | 1 |
 | Ookami to Koushinryou | 2 |
 | OreImo | 1 |
-| Perfect Blue | 2 |
 | Princess Arete | 1 |
 | Rain Town | 1 |
 | Sakura Trick | 1 |
@@ -81,7 +80,6 @@
 | 7 Billion Needles | 1 |
 | Battle Royale | 1 |
 | Double Mints | 1 |
-| Girl Friends | 1 |
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
 | Homunculus | 1 |
@@ -113,6 +111,7 @@
 | anime/manga and sexism | 1 |
 | anime, anime culture, and mental health | 1 |
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
+| [Aesthetics and you; Legend of the Halation Heroes](http://myanimelist.net/forum/?topicid=1344467#msg37856682) | 1 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
@@ -143,7 +142,6 @@
 | To what extent is creativity important in a story? | 1 |
 | Twists of the main point (the product is trying to come across through time) | 1 |
 | What anime deserves to be in the Big Three but is not? | 1 |
-| What does it mean to be a critic? How do you see criticism? | 1 |
 | What makes a main character a main character? | 1 |
 | [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg=29642361) | 1 |
 | What really defines "pandering"? | 1 |
