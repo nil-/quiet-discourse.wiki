@@ -51,8 +51,8 @@
 | Monogatari series | 1 |
 | Mysterious Girlfriend X | 1 |
 | Nakedyouth | 1 |
+| Nihonbashi Koukashita R Keikaku | 2 |
 | NHK ni Youkoso! | 1 |
-| Mushishi Zoku Shou | 2 |
 | One Outs | 1 |
 | Ookami to Koushinryou | 2 |
 | OreImo | 1 |
@@ -78,7 +78,7 @@
 | Title | Count |
 | :---- | :---: |
 | 7 Billion Needles | 1 |
-| Ansatsu Kyoushitsu | 1 |
+| Ansatsu Kyoushitsu | 2 |
 | Battle Royale | 1 |
 | Double Mints | 1 |
 | Hana Yori Dango | 1 |
@@ -112,14 +112,13 @@
 | anime/manga and sexism | 1 |
 | anime, anime culture, and mental health | 1 |
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
-| [Aesthetics and you; Legend of the Halation Heroes](http://myanimelist.net/forum/?topicid=1344467#msg37856682) | 1 |
+| [Aesthetics and you; Legend of the Halation Heroes](http://myanimelist.net/forum/?topicid=1344467#msg37856682) | 2 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | Fansubs | 1 |
 | Hayao Miyazaki: A critical analysis of his works and impact on the anime industry. Are his works the Cat Bus's meow? | 1 |
-| How does the media portray anime? What do news stations say about the community? | 2 |
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | How should length affect one's judgement of a piece of work. | 2 |
 | Is an animanga being different an inherently good thing? | 1 |
