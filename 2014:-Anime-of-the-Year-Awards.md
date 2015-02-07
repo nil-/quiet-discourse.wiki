@@ -8,7 +8,7 @@
 ![](http://a.pomf.se/dxarsi.png)
 * **Winner**: *Tie*: Mushishi Zoku Shou, Ping Pong The Animation
 * **Runner-up**: Hunter X Hunter (2011)
-* **2nd Runner-up**: Hanamonagatari
+* **2nd Runner-up**: Hanamonogatari
 
 ## [best cast](http://myanimelist.net/forum/?topicid=1335365)
 ![](http://a.pomf.se/dutnbc.png)
