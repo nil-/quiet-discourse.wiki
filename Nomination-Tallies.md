@@ -48,7 +48,6 @@
 | Memories | 1 |
 | Mind Game | 2 |
 | Mobile Police Patlabor 2: The Movie | 1 |
-| Mobile Suit Zeta Gundam | 2 |
 | Monogatari series | 1 |
 | Mysterious Girlfriend X | 1 |
 | Nakedyouth | 1 |
@@ -79,7 +78,6 @@
 | Title | Count |
 | :---- | :---: |
 | 7 Billion Needles | 1 |
-| Ansatsu Kyoushitsu | 2 |
 | Battle Royale | 1 |
 | Double Mints | 1 |
 | Hana Yori Dango | 1 |
@@ -113,7 +111,6 @@
 | anime/manga and sexism | 1 |
 | anime, anime culture, and mental health | 1 |
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
-| [Aesthetics and you; Legend of the Halation Heroes](http://myanimelist.net/forum/?topicid=1344467#msg37856682) | 3 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
