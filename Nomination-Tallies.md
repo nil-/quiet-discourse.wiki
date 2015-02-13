@@ -15,7 +15,7 @@
 | Black Lagoon | 1 |
 | Black Rock Shooter TV | 2 |
 | Bokurano | 1 |
-| Cowboy Bebop | 1 |
+| Cowboy Bebop | 2 |
 | Danshi Koukousei no Nichijou | 1 |
 | Death Note | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
@@ -42,6 +42,7 @@
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
 | Kuroko no Basket | 1 |
+| Little Busters | 1 |
 | Maria-sama ga Miteru | 1 |
 | Mars of Destruction | 1 |
 | Memories | 1 |
@@ -64,7 +65,7 @@
 | Serial Experiments Lain | 1 |
 | Shigurui | 1 |
 | Sora no Otoshimono | 1 |
-| Tantei Opera Milky Holmes | 1 |
+| Tantei Opera Milky Holmes | 2 |
 | Tengen Toppa Gurren Lagann | 1 |
 | Texhnolyze | 1 |
 | To LOVE-Ru Darkness | 2 |
@@ -112,7 +113,7 @@
 | anime/manga and sexism | 1 |
 | anime, anime culture, and mental health | 1 |
 | [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
-| [Aesthetics and you; Legend of the Halation Heroes](http://myanimelist.net/forum/?topicid=1344467#msg37856682) | 2 |
+| [Aesthetics and you; Legend of the Halation Heroes](http://myanimelist.net/forum/?topicid=1344467#msg37856682) | 3 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
