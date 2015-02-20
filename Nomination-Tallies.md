@@ -46,7 +46,6 @@
 | Maria-sama ga Miteru | 1 |
 | Mars of Destruction | 1 |
 | Memories | 1 |
-| Mind Game | 2 |
 | Mobile Police Patlabor 2: The Movie | 1 |
 | Monogatari series | 1 |
 | Mysterious Girlfriend X | 1 |
@@ -145,6 +144,5 @@
 | What really defines "pandering"? | 1 |
 | [What's the best forum, site, blog for anime discussion that you've experienced?](http://myanimelist.net/forum/?topicid=1158363&show=0#msg30434467) | 1 |
 | When does “something for everyone” go from compliment to problem? | 1 |
-| Why are people interested in discussing about how much otaku like (or dislike) sex? | 2 |
 
 [1] Any topic proposal with additional information—that is, a short description or a full prompt—has a link directing to it.
