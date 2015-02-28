@@ -50,7 +50,6 @@
 | Monogatari series | 1 |
 | Mysterious Girlfriend X | 1 |
 | Nakedyouth | 1 |
-| Nihonbashi Koukashita R Keikaku | 2 |
 | NHK ni Youkoso! | 1 |
 | One Outs | 1 |
 | Ookami to Koushinryou | 2 |
@@ -87,7 +86,6 @@
 | Kabu no Isaki | 1 |
 | Kare Kano | 1 |
 | Kiniro Mosaic | 1 |
-| Monster | 1 |
 | Mushishi | 1 |
 | not simple | 1 |
 | Ookami to Koushinryou | 1 |
@@ -126,7 +124,6 @@
 | Love Triangles | 1 |
 | Perfect characters make the anime unlikable | 1 |
 | Series that explore and comment on the emotions relating to human sexuality. | 1 |
-| sexualised teens and children in anime what do you think | 1 |
 | [Shounen](http://myanimelist.net/forum/?topicid=708153#msg27073705) | 1 |
 | ["Soft" and "hard" magic systems, and Sanderson's First Law](http://myanimelist.net/forum/?topicid=1251071#msg33562847) | 1 |
 | [Source Material Adaptations](http://myanimelist.net/forum/?topicid=708153#msg27062407) | 1 |
