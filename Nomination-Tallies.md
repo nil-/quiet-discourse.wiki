@@ -15,7 +15,6 @@
 | Black Lagoon | 1 |
 | Black Rock Shooter TV | 2 |
 | Bokurano | 1 |
-| Cowboy Bebop | 2 |
 | Danshi Koukousei no Nichijou | 1 |
 | Death Note | 1 |
 | Denpa Onna to Seishun Otoko | 1 |
@@ -37,6 +36,7 @@
 | Kaleido Star | 1 |
 | Kara no Kyoukai | 1 |
 | Kimi to Boku | 2 |
+| Kiseijuu: Sei no Kakuritsu | 2 |
 | Kiss x Sis| 1 |
 | Koi Kaze | 2 |
 | Kotonoha no Niwa | 1 |
@@ -59,6 +59,7 @@
 | Sakura Trick | 1 |
 | Seirei no Moribito | 1 |
 | Sen to Chihiro no Kamikakushi | 1 |
+| Senki Zesshou Symphogear: Meteoroid-Falling, Burning, and Disappear, Then... | 1 |
 | Serial Experiments Lain | 1 |
 | Shigurui | 1 |
 | Sora no Otoshimono | 1 |
