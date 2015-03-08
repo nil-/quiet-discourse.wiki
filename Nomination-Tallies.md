@@ -118,7 +118,6 @@
 | How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | How should length affect one's judgement of a piece of work. | 2 |
 | Is an animanga being different an inherently good thing? | 1 |
-| Is it possible for an "unbiased" review to exist? | 2 |
 | Is product placement in anime harmful? | 1 |
 | [keikakucore (TL note: keikaku means plan)](http://myanimelist.net/forum/?topicid=1224495#msg32663747) | 1 |
 | live action adaptations | 1 |
