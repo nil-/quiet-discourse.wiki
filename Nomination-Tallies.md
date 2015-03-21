@@ -36,7 +36,7 @@
 | Kara no Kyoukai | 1 |
 | Kimi to Boku | 2 |
 | Kiseijuu: Sei no Kakuritsu | 2 |
-| Kiss x Sis| 1 |
+| Kiss x Sis | 1 |
 | Koi Kaze | 2 |
 | Kotonoha no Niwa | 1 |
 | Koushoku Ichidai Otoko | 2 |
@@ -46,12 +46,11 @@
 | Mars of Destruction | 1 |
 | Memories | 1 |
 | Mobile Police Patlabor 2: The Movie | 1 |
-| Monogatari series | 1 |
+| Monogatari Series | 1 |
 | Mysterious Girlfriend X | 1 |
 | Nakedyouth | 1 |
 | NHK ni Youkoso! | 1 |
 | One Outs | 1 |
-| Ookami to Koushinryou | 2 |
 | OreImo | 1 |
 | Princess Arete | 1 |
 | Rain Town | 1 |
@@ -113,7 +112,6 @@
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | Fansubs | 1 |
 | Hayao Miyazaki: A critical analysis of his works and impact on the anime industry. Are his works the Cat Bus's meow? | 1 |
-| How is the appreciation and evaluation of something affected by the way in which it is experienced? | 2 |
 | Is an animanga being different an inherently good thing? | 1 |
 | Is product placement in anime harmful? | 1 |
 | [keikakucore (TL note: keikaku means plan)](http://myanimelist.net/forum/?topicid=1224495#msg32663747) | 1 |
