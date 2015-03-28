@@ -35,7 +35,6 @@
 | Kaleido Star | 1 |
 | Kara no Kyoukai | 1 |
 | Kimi to Boku | 2 |
-| Kiseijuu: Sei no Kakuritsu | 2 |
 | Kiss x Sis | 1 |
 | Koi Kaze | 2 |
 | Kotonoha no Niwa | 1 |
@@ -50,6 +49,7 @@
 | Mysterious Girlfriend X | 1 |
 | Nakedyouth | 1 |
 | NHK ni Youkoso! | 1 |
+| Omoide no Marnie | 1 |
 | One Outs | 1 |
 | OreImo | 1 |
 | Princess Arete | 1 |
@@ -86,7 +86,6 @@
 | Kare Kano | 1 |
 | Kiniro Mosaic | 1 |
 | Mushishi | 1 |
-| not simple | 1 |
 | Ookami to Koushinryou | 1 |
 | Onani Master Kurosawa | 1 |
 | Ore to Akuma no Blues | 1 |
@@ -105,13 +104,13 @@
 | :----- | :---: |
 | anime/manga and sexism | 1 |
 | anime, anime culture, and mental health | 1 |
-| [Anime in Western Culture](http://myanimelist.net/forum/?topicid=741459#msg28045855) | 1 |
 | [Cell Shading](http://myanimelist.net/forum/?topicid=714121#msg27297095) | 1 |
 | [Comedies being judged Objectively](http://myanimelist.net/forum/?topicid=719549#msg27431781) | 1 |
 | [Demographic Groups as Genres](http://myanimelist.net/forum/?topicid=714121#msg27273389) | 1 |
 | Do detective stories need to have a complex idea behind the mystery to make it good? | 1 |
 | Fansubs | 1 |
 | Hayao Miyazaki: A critical analysis of his works and impact on the anime industry. Are his works the Cat Bus's meow? | 1 |
+| Ironically liking a thing | 1 |
 | Is an animanga being different an inherently good thing? | 1 |
 | Is product placement in anime harmful? | 1 |
 | [keikakucore (TL note: keikaku means plan)](http://myanimelist.net/forum/?topicid=1224495#msg32663747) | 1 |
