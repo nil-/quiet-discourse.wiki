@@ -49,7 +49,7 @@
 | Mysterious Girlfriend X | 1 |
 | Nakedyouth | 1 |
 | NHK ni Youkoso! | 1 |
-| Omoide no Marnie | 1 |
+| Omoide no Marnie | 2 |
 | One Outs | 1 |
 | OreImo | 1 |
 | Princess Arete | 1 |
@@ -87,7 +87,6 @@
 | Kiniro Mosaic | 1 |
 | Mushishi | 1 |
 | Ookami to Koushinryou | 1 |
-| Onani Master Kurosawa | 1 |
 | Ore to Akuma no Blues | 1 |
 | Pandora Hearts | 1 |
 | Ritz | 1 |
@@ -130,6 +129,7 @@
 | To what extent is creativity important in a story? | 1 |
 | Twists of the main point (the product is trying to come across through time) | 1 |
 | What anime deserves to be in the Big Three but is not? | 1 |
+| What makes a good anime? | 1 |
 | What makes a main character a main character? | 1 |
 | [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg=29642361) | 1 |
 | What really defines "pandering"? | 1 |
