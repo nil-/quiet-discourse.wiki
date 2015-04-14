@@ -49,7 +49,6 @@
 | Mysterious Girlfriend X | 1 |
 | Nakedyouth | 1 |
 | NHK ni Youkoso! | 1 |
-| Omoide no Marnie | 2 |
 | One Outs | 1 |
 | OreImo | 1 |
 | Princess Arete | 1 |
@@ -132,7 +131,6 @@
 | What makes a good anime? | 1 |
 | What makes a main character a main character? | 1 |
 | [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg=29642361) | 1 |
-| What really defines "pandering"? | 1 |
 | [What's the best forum, site, blog for anime discussion that you've experienced?](http://myanimelist.net/forum/?topicid=1158363&show=0#msg30434467) | 1 |
 | When does “something for everyone” go from compliment to problem? | 1 |
 
