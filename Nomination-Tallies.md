@@ -21,7 +21,6 @@
 | Ergo Proxy | 1 |
 | Fancy Lala | 1 |
 | Fate/Zero | 1 |
-| Gankutsuou | 2 |
 | Golden Boy | 1 |
 | Fuujin Monogatari | 1 |
 | Hana Yori Dango | 1 |
@@ -79,7 +78,6 @@
 | Hana Yori Dango | 1 |
 | Hikaru no Go | 1 |
 | Homunculus | 1 |
-| Hotel | 1 |
 | Itou Junji no Neko Nikki: Yon & Mu | 1 |
 | Kabu no Isaki | 1 |
 | Kare Kano | 1 |
@@ -130,7 +128,6 @@
 | What anime deserves to be in the Big Three but is not? | 1 |
 | What makes a good anime? | 1 |
 | What makes a main character a main character? | 1 |
-| [What Makes a "Good" Supporting Character?](http://myanimelist.net/forum/?topicid=1127225#msg=29642361) | 1 |
 | [What's the best forum, site, blog for anime discussion that you've experienced?](http://myanimelist.net/forum/?topicid=1158363&show=0#msg30434467) | 1 |
 | When does “something for everyone” go from compliment to problem? | 1 |
 
